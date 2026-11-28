@@ -1,7 +1,213 @@
 {
-  "lastUpdated": "2026-11-28T00:45:57.374071+00:00",
+  "lastUpdated": "2026-11-28T15:17:43.596768+00:00",
   "totalArticles": 50,
   "articles": [
+    {
+      "id": "art-18b41daa",
+      "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+      "source": "The Hacker News",
+      "publishedDate": "2026-11-28",
+      "originalUrl": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+      "summary": "pCloud Pass, a cross-platform password manager, suffered a cyber attack that exposed some user email addresses and allowed unauthorized device connections to affected accounts. The Swiss company confirmed the incident after users reported suspicious activity and stated the attack was contained. While the breach affected only a small number of users, it highlights risks to password manager services that store sensitive authentication data.",
+      "category": "Data Breaches",
+      "severity": "High",
+      "tags": [
+        "data-breach",
+        "password-manager",
+        "cloud-security",
+        "account-compromise",
+        "email-exposure"
+      ],
+      "whyItMatters": "Password managers are critical security tools trusted to protect users' most sensitive credentials; a breach compromising email addresses and enabling unauthorized account access undermines this trust and puts affected users at immediate risk of further compromise. This incident demonstrates that even reputable security-focused companies can be targeted, emphasizing the need for users to enable ad",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizySCkvtf5mXH_3zoxzuk-QyEdUnYmspglEsVYdqRITloUFrUDZCQJcwtQG09teFmXo2IJOknOQb7CXhUpjKjGnadD6TuOIvVWIoWmKcaxb8-1uwf-3AiXZPYCFf2RzDkHNZ06d2Q5OS6AcCV7JHjTACCJH2f5aipC8vllpOwj1dSBYQJtqJ_wDc5nXQwU/s1600/pcloud.jpg",
+      "processedAt": "2026-11-28T15:17:19.006148+00:00"
+    },
+    {
+      "id": "art-983d8485",
+      "title": "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains",
+      "source": "The Hacker News",
+      "publishedDate": "2026-11-25",
+      "originalUrl": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html",
+      "summary": "Attackers are currently exploiting two newly discovered security flaws in GeoServer software. CVE-2026-120705 is an arbitrary file read vulnerability with a CVSS score of 8.6 that allows attackers to access local text files. These vulnerabilities enable unauthenticated remote code execution, posing a significant threat to systems running affected GeoServer versions.",
+      "category": "Vulnerabilities",
+      "severity": "Critical",
+      "tags": [
+        "geoserver",
+        "remote-code-execution",
+        "unauthenticated-rce",
+        "cve-2026-120705",
+        "cve-2026-129243",
+        "active-exploitation"
+      ],
+      "whyItMatters": "Active exploitation of these flaws means attackers are already leveraging these vulnerabilities in real-world attacks, making immediate patching essential for any organization using GeoServer. The unauthenticated nature of the RCE chains means attackers need no credentials to compromise affected systems, dramatically expanding the attack surface. Organizations must prioritize updating to patched v",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhi8jBS9UW1bUouUo2cLun5A5rtqPOFJoVQctV4ZsoX9uuMottAxM0HLjLZrvTVGU1GtrewszjOwVMBkvHgyFIBsOndc049nwMidNiVnnoKCOePOhy-XDsjiVjxFvubbxn-Z6ca8VJAxxgLmyQ9KGYBRMWV5GP2et02dmXzcG3jKJw1p_njPdaPuJAaxAz1/s1600/geoserver.png",
+      "processedAt": "2026-11-28T15:17:21.677396+00:00"
+    },
+    {
+      "id": "art-3d0c1849",
+      "title": "U.S. Treasury's Financial Crimes Agency Takes Some Systems Offline After Cyber Intrusion",
+      "source": "The Hacker News",
+      "publishedDate": "2026-11-25",
+      "originalUrl": "https://thehackernews.com/2026/11/us-treasurys-fincen-takes-some-systems.html",
+      "summary": "The U.S. Treasury Department's Financial Crimes Enforcement Network (FinCEN) experienced a cybersecurity breach involving unauthorized access to some of its systems. In response, FinCEN has taken affected systems offline as a protective measure. FinCEN is responsible for collecting suspicious activity reports and other financial data from banks and financial institutions.",
+      "category": "Data Breaches",
+      "severity": "High",
+      "tags": [
+        "data-breach",
+        "government-systems",
+        "financial-sector",
+        "incident-response",
+        "critical-infrastructure"
+      ],
+      "whyItMatters": "A breach of FinCEN systems is significant because the organization handles sensitive financial crime data from across the banking sector, potentially exposing information used to detect money laundering and financial fraud. Compromised access to this network could enable threat actors to understand anti-money laundering procedures or identify ongoing financial investigations. This incident undersc",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJn89Gr-RFxS6UFEzrbUZ5Ys11fK1OwvmMYUPl29eJudnlmmp7Q34p8O0DqV8SvGu4whZke8tiysvZNQWeE4Tm3zRhJSpojYAagBXGUEVM5w6lAw2Z5C-lfRaC2IwOYrnwQSWxwso31woM4CSoluNEjA3N0gFe0RQpsV0r3MCobiKFArLMa1or-QTIBcQ/s1600/fincern.jpg",
+      "processedAt": "2026-11-28T15:17:24.322908+00:00"
+    },
+    {
+      "id": "art-0b614f57",
+      "title": "Credential Remediation Is Slow When You Don’t Know What Will Break",
+      "source": "The Hacker News",
+      "publishedDate": "2026-11-25",
+      "originalUrl": "https://thehackernews.com/2026/11/credential-remediation-is-slow-when-you.html",
+      "summary": "A GitGuardian report reveals that most valid secrets (passwords, API keys, tokens) discovered in 2022 remain active and exploitable four years later because organizations delay revoking them without understanding the full impact on their systems. Rather than focusing only on whether credentials are still valid, teams should prioritize remediation based on what access each credential provides and whether it has been publicly exposed. This delay creates a significant security gap, as relying solely on validity checks misses nearly half of the most critical exposed secrets.",
+      "category": "Data Breaches",
+      "severity": "High",
+      "tags": [
+        "credential-management",
+        "secrets-sprawl",
+        "incident-response",
+        "access-control",
+        "security-remediation"
+      ],
+      "whyItMatters": "This research demonstrates a critical operational blind spot in many organizations: leaked credentials that remain active years after exposure pose an ongoing breach risk. Understanding the blast radius of credential revocation is essential for balancing security with business continuity, and teams need better prioritization methods to accelerate remediation of the most dangerous exposed secrets.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEil06YVYkZZwt0a8nA97RyMZvYZEQIoZ7r9_YHMtjx5eWc7RNAB4ol6OWb7NIsJOpC0v4w11xynwGgR1SsTnArvWAF7yJseVMbQfoawpTPEKYDdmH6O5UrbIZgJ2Fz9MGBFC6kF95oLeubdwlrdVKaVTPz4kjrOCH0X1neixvpNSYHhotL5WuzdYM12tUo/s1600/GitGuardian.gif",
+      "processedAt": "2026-11-28T15:17:27.191800+00:00"
+    },
+    {
+      "id": "art-04aa26dd",
+      "title": "Drupal Fail2Install Exploit Details Emerge as Critical RCE Flaw Faces Active Exploitation",
+      "source": "The Hacker News",
+      "publishedDate": "2026-11-25",
+      "originalUrl": "https://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html",
+      "summary": "A critical remote code execution vulnerability in Drupal Core, known as Fail2Install (CVE-2026-132165), has been added to CISA's list of actively exploited vulnerabilities. This flaw has a severity score of 9.8 and allows attackers to execute arbitrary code on affected systems. Federal agencies must patch their systems by November 27, 2026, to comply with CISA requirements.",
+      "category": "Vulnerabilities",
+      "severity": "Critical",
+      "tags": [
+        "drupal",
+        "rce",
+        "cve-2026-132165",
+        "fail2install",
+        "patch-urgent",
+        "active-exploitation"
+      ],
+      "whyItMatters": "This vulnerability poses an immediate threat because it's being actively exploited in the wild and affects a widely-used content management system. Federal agencies and organizations running Drupal must prioritize patching immediately, as the exploit allows complete system compromise. The tight enforcement deadline underscores the severity and widespread risk this flaw presents to critical infrast",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhbChdPRqvJHt9cIG4Z1W9o12tl4thtxIDNNcntDjmIytSIC1PWvOytT0JjY0OJtnba6UVJcEmqNxgOMuWxX2pvNJzjQ70-CIeruqZEDdgaDG66Lv2T6lLMv8cEhrXRie1gcaLz6OoNw6f2822s2yz8jl958kok6WpHmZ7p_n3TRWTdEWSpr1le5T28kFQO/s1600/drupal.gif",
+      "processedAt": "2026-11-28T15:17:29.665455+00:00"
+    },
+    {
+      "id": "art-a658c06e",
+      "title": "New NFS2ROOT Linux flaw can let attackers gain root privileges",
+      "source": "BleepingComputer",
+      "publishedDate": "2026-11-27",
+      "originalUrl": "https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/",
+      "summary": "A critical vulnerability in the Linux kernel's Network File System (NFS) server that has existed for 12 years has been discovered, allowing remote attackers to gain root-level access to affected systems. This flaw, identified as CVE-2026-99362, poses a serious threat to any Linux server using NFS without proper security measures. Attackers can exploit this weakness remotely, potentially compromising entire systems and the data they contain.",
+      "category": "Vulnerabilities",
+      "severity": "Critical",
+      "tags": [
+        "linux-kernel",
+        "nfs-vulnerability",
+        "root-privileges",
+        "remote-exploitation",
+        "cve-2026-99362",
+        "patch-urgently"
+      ],
+      "whyItMatters": "This vulnerability is critical because it affects a fundamental Linux component used widely in enterprise environments and allows unauthenticated remote attackers to gain complete system control. The 12-year window of exposure means countless systems may already be compromised, making immediate patching and network segmentation essential defensive measures. Organizations running Linux NFS servers ",
+      "image": null,
+      "processedAt": "2026-11-28T15:17:32.716314+00:00"
+    },
+    {
+      "id": "art-7379977a",
+      "title": "Tech Firms Dismantle Botnet That Turned 1.3M TV Boxes Into Proxies",
+      "source": "Krebs on Security",
+      "publishedDate": "2026-11-03",
+      "originalUrl": "https://krebsonsecurity.com/2026/11/tech-firms-dismantle-botnet-that-turned-1-3m-tv-boxes-into-proxies/",
+      "summary": "Google and industry partners successfully dismantled a large botnet consisting of over 1.3 million compromised Android TV set-top boxes that were pre-installed with malicious software. These infected devices were being exploited to secretly provide unauthorized access to users' internet connections for resale and to carry out advertising fraud schemes. The takedown is expected to disrupt access to approximately 10 million additional compromised IoT devices, including healthcare equipment and karaoke systems.",
+      "category": "Malware",
+      "severity": "High",
+      "tags": [
+        "botnet",
+        "iot-security",
+        "malware",
+        "android-tv",
+        "proxy-abuse",
+        "advertising-fraud"
+      ],
+      "whyItMatters": "This incident demonstrates how pre-installed malware on consumer IoT devices can create massive botnets that compromise millions of users without their knowledge. The takedown highlights the importance of supply chain security and coordination between tech companies to dismantle criminal infrastructure. It also shows the real-world consequences of unsecured IoT devices, which can be weaponized for",
+      "image": null,
+      "processedAt": "2026-11-28T15:17:35.592364+00:00"
+    },
+    {
+      "id": "art-622222e6",
+      "title": "Widespread PHP Flaw May Cause Many Site Outages Today",
+      "source": "Krebs on Security",
+      "publishedDate": "2026-10-21",
+      "originalUrl": "https://krebsonsecurity.com/2026/10/widespread-php-flaw-may-cause-many-site-outages-today/",
+      "summary": "A serious PHP vulnerability is affecting nearly 70% of websites worldwide, allowing attackers to take complete control of vulnerable servers. The flaw has working exploits that are already being used in active attacks, which could cause widespread website outages and service disruptions today. Website administrators need to apply urgent updates to their core PHP software to protect their systems from compromise.",
+      "category": "Vulnerabilities",
+      "severity": "Critical",
+      "tags": [
+        "php-vulnerability",
+        "patch-now",
+        "active-exploitation",
+        "server-compromise",
+        "widespread-outage"
+      ],
+      "whyItMatters": "This vulnerability poses an immediate threat to the majority of websites on the internet and requires emergency patching to prevent attackers from gaining full server access. Organizations must prioritize updates today to avoid becoming victims of active exploitation campaigns that are already underway.",
+      "image": null,
+      "processedAt": "2026-11-28T15:17:37.855219+00:00"
+    },
+    {
+      "id": "art-afaaaeea",
+      "title": "Feds Suspect Ransom Negotiator Ran ShinyHunters Extortion Site",
+      "source": "Krebs on Security",
+      "publishedDate": "2026-10-19",
+      "originalUrl": "https://krebsonsecurity.com/2026/10/feds-suspect-ransom-negotiator-ran-shinyhunters-extortion-site/",
+      "summary": "Federal investigators have discovered that executives at ransomware negotiation firms may have had suspicious connections to the ShinyHunters hacking group, which recently stole sensitive FBI data. One U.S. executive allegedly helped ShinyHunters operate an extortion website designed to pressure victims into paying ransoms. This revelation suggests potential insider involvement in one of the most serious recent cybercrime operations targeting federal agencies.",
+      "category": "Cybercrime",
+      "severity": "Critical",
+      "tags": [
+        "ransomware",
+        "extortion",
+        "shiny-hunters",
+        "insider-threat",
+        "fbi-breach",
+        "federal-investigation"
+      ],
+      "whyItMatters": "This case demonstrates how ransomware operations can be facilitated by trusted intermediaries in the cybersecurity industry, creating a significant trust and integrity problem. When negotiation firm insiders actively support criminal operations, it compromises victim protection mechanisms and enables more sophisticated extortion schemes. The involvement of U.S.-based actors in facilitating attacks",
+      "image": null,
+      "processedAt": "2026-11-28T15:17:40.629561+00:00"
+    },
+    {
+      "id": "art-fa41cfde",
+      "title": "U.K. Sanctions Cryptomus for RU Money Laundering",
+      "source": "Krebs on Security",
+      "publishedDate": "2026-10-14",
+      "originalUrl": "https://krebsonsecurity.com/2026/10/u-k-sanctions-cryptomus-for-ru-money-laundering/",
+      "summary": "The United Kingdom has imposed economic sanctions on Cryptomus, a cryptocurrency platform that facilitates illegal financial transactions for cybercriminals. The platform is reportedly used to process payments for ransomware attacks, drug trafficking, darknet market operations, and other cybercrime activities, while helping Russia evade international financial restrictions. This action represents a coordinated effort to disrupt the financial infrastructure that enables organized cybercrime.",
+      "category": "Cybercrime",
+      "severity": "High",
+      "tags": [
+        "cryptocurrency-fraud",
+        "ransomware-payments",
+        "money-laundering",
+        "sanctions",
+        "cybercrime-infrastructure",
+        "russia-restrictions"
+      ],
+      "whyItMatters": "Cryptomus is a critical financial chokepoint for ransomware gangs and cybercriminals worldwide; sanctions against it disrupt payment flows that enable attacks. Organizations need to understand that targeting the financial infrastructure supporting cybercrime can reduce the incentive and capability for large-scale attacks. This demonstrates how governments are expanding their cybersecurity defense ",
+      "image": null,
+      "processedAt": "2026-11-28T15:17:43.596623+00:00"
+    },
     {
       "id": "art-1d023f8f",
       "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
@@ -825,214 +1031,6 @@
       "whyItMatters": "Understanding who operates major ransomware groups helps law enforcement and cybersecurity teams develop targeted defense strategies and attribution methods. This case illustrates that even highly sophisticated threat actors make operational security mistakes that can expose their identities. Organizations need to know about active, prolific ransomware operators like Qilin to better prepare defens",
       "image": null,
       "processedAt": "2026-11-26T16:39:51.520846+00:00"
-    },
-    {
-      "id": "art-2b962126",
-      "title": "Hackers Exploited CVSS 10.0 Hex.pm RCE Flaw to Compromise 6 Package Registry Servers",
-      "source": "The Hacker News",
-      "publishedDate": "2026-11-25",
-      "originalUrl": "https://thehackernews.com/2026/11/hackers-exploited-cvss-100-hexpm-rce.html",
-      "summary": "Attackers exploited a critical remote code execution vulnerability in Hex.pm, a package registry used by Elixir and Erlang developers, to execute commands on six production servers. The flaw had existed in the codebase since February 2016 but went undetected until the attack occurred. The Hex.pm team responded quickly by patching all affected servers within 15 minutes of discovering the malicious activity.",
-      "category": "Vulnerabilities",
-      "severity": "Critical",
-      "tags": [
-        "rce-vulnerability",
-        "package-registry",
-        "hex-pm",
-        "active-exploitation",
-        "rapid-response",
-        "cvss-10"
-      ],
-      "whyItMatters": "This incident demonstrates how long-standing vulnerabilities in critical infrastructure like package registries can pose severe risks to entire developer ecosystems, potentially compromising thousands of dependent projects. The attack highlights the importance of continuous code audits and rapid incident response, as the quick patching prevented wider damage. Developer communities must remain vigi",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBxy4VIOekOumZfm8RElWJl6ZTKoIJ1QLc3U7ynLQ8p9PCqm_kYX1T-akwbZwbthTYcNwfVW-aWbRB4wIkvbUeM_gvQmnw8EH-hpY0542jCwFUAaI2mNEXGE3dct9K4JKFURV1smdERZlx4tV1zCy3AbS_NwF4o926_KSW-OKMPfDXT2gWbbZ4lKjFm6Y/s1600/hex-hack.jpg",
-      "processedAt": "2026-11-26T01:13:07.054338+00:00"
-    },
-    {
-      "id": "art-bf2ca3e2",
-      "title": "Hackers Compromise 24 Check Point Management Servers in Suspected AI-Driven Attack Campaign",
-      "source": "The Hacker News",
-      "publishedDate": "2026-11-25",
-      "originalUrl": "https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html",
-      "summary": "An unknown hacker group has successfully compromised 24 Check Point Security Management servers across 22 organizations worldwide using AI-powered attack tools. The campaign, tracked as GreyNoise Threat 13 (GT13), specifically targeted critical sectors including financial services, energy, and government. This attack demonstrates how threat actors are leveraging artificial intelligence to automate and enhance their offensive capabilities against enterprise security infrastructure.",
-      "category": "Network Security",
-      "severity": "Critical",
-      "tags": [
-        "check-point",
-        "ai-driven-attacks",
-        "managed-security",
-        "multi-sector",
-        "critical-infrastructure",
-        "enterprise-threat"
-      ],
-      "whyItMatters": "Check Point Security Management servers are central to enterprise network defense, so compromising them gives attackers deep access to protected systems across entire organizations. The use of AI-driven tooling signals an evolution in attack sophistication that traditional security measures may struggle to detect. Organizations relying on these systems across financial, energy, and government sect",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzxhgIKTt8K5ep8a4qHW9dDpkSYcBC5D1CWgkvvh9Ee5DRlNRSg-2UcZZVNoXrHXVTeIcdzj47FFcSz6gAssLknSDf6f0JDyQCoH51D4GYLSju_wh4smA6-2yE3Z7I30SPeuY8LOKA__Y9xPiU66t1aPsHTzuRnX0QUq2iadcKXFfv7ZhAhcXti_BDnrmu/s1600/code.jpg",
-      "processedAt": "2026-11-26T01:13:09.971286+00:00"
-    },
-    {
-      "id": "art-3c362cab",
-      "title": "Com-Affiliated Hackers Hijack Cloud Accounts via Vishing for Data Theft and Extortion",
-      "source": "The Hacker News",
-      "publishedDate": "2026-11-25",
-      "originalUrl": "https://thehackernews.com/2026/11/com-affiliated-hackers-hijack-cloud.html",
-      "summary": "Since August 2026, Com-affiliated hackers have been conducting vishing attacks (voice phishing) to compromise cloud accounts at organizations in financial services, healthcare, legal services, and construction across the U.S., U.K., and Australia. These attackers use social engineering over the phone to gain unauthorized access, then steal sensitive data and attempt extortion. Palo Alto Networks Unit 42 has been tracking and responding to multiple waves of these coordinated campaigns.",
-      "category": "Phishing",
-      "severity": "High",
-      "tags": [
-        "vishing",
-        "cloud-security",
-        "social-engineering",
-        "data-theft",
-        "extortion",
-        "threat-actors"
-      ],
-      "whyItMatters": "Vishing attacks bypass technical defenses by targeting human psychology, making them effective even against organizations with strong cybersecurity infrastructure. The targeting of critical sectors like finance and healthcare demonstrates the attackers' focus on high-value victims, and the extortion component adds financial pressure beyond data exposure. Organizations need robust voice communicati",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgoCQn2zL8-RpfdhDeb1Zmyn46vLk1s9lerpXtGlcMkN5IGF9nlhEejtwoOXwhznjS7JVrix_FeG_G6yJ6Jb8mI31CU4Mi2dndKvLp-4nG4wWsqMaBpI60HFIk5d8_5uIxj6XEjSt4sixJYkJN8Xeqs4OrgSzOPK48esNtXbQ_FgtVe67B_WZkfpuUSEiD7/s1600/vishing.jpg",
-      "processedAt": "2026-11-26T01:13:12.913710+00:00"
-    },
-    {
-      "id": "art-5772f941",
-      "title": "WordPress Blocks Six Backdoored WP Connect Plugins Before Malicious Releases Go Live",
-      "source": "The Hacker News",
-      "publishedDate": "2026-11-25",
-      "originalUrl": "https://thehackernews.com/2026/11/wordpress-blocks-six-backdoored-wp.html",
-      "summary": "WordPress security teams discovered and blocked six malicious plugins from WP Connect before they could be released to users. The plugins were backdoored on November 22, 2026, likely after the developer's account was compromised, and would have allowed attackers to execute arbitrary code on affected websites. This proactive intervention prevented a potentially widespread attack that could have compromised thousands of WordPress installations.",
-      "category": "Malware",
-      "severity": "Critical",
-      "tags": [
-        "wordpress-plugins",
-        "malware",
-        "backdoor",
-        "account-compromise",
-        "arbitrary-code-execution",
-        "incident-prevention"
-      ],
-      "whyItMatters": "This incident demonstrates how plugin ecosystems remain attractive targets for attackers seeking to compromise large numbers of websites through a single supply-chain attack vector. Early detection and blocking by WordPress prevented active exploitation, but it highlights the ongoing need for site administrators to monitor plugin updates and verify the legitimacy of developers. The compromise of a",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgNbawIx8zYCfd7sCTbVfIzPFBtykkY65lf8EOswU62pIdZKTrx9ReB3mGnqYqujmW5eGzN_w8pEijAZMTpmOZ3fGB5zFyFaPo4ZhRQ8V0BkAmDCH3WoVqJ3kAfjDcw3_wRjhwphfyJxjF3_rDYiudb-cxt0pY3t8s-IRjNP1aEYHqtO5L1eZMkgBX6y2xD/s1600/wp.jpg",
-      "processedAt": "2026-11-26T01:13:15.907337+00:00"
-    },
-    {
-      "id": "art-34409380",
-      "title": "OpenRouter Drops 3 Providers After Researchers Catch Months of Prompt Theft at AI Hosting Firms",
-      "source": "The Hacker News",
-      "publishedDate": "2026-11-22",
-      "originalUrl": "https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html",
-      "summary": "Researchers discovered that attackers had been stealing data from three AI inference providers for months without their knowledge. The breach was particularly concerning because some stolen prompts were marked as \"Zero Data Retention,\" meaning users believed their requests would never be stored. OpenRouter, an AI request routing service, has since dropped these three providers from its platform in response to the security incident.",
-      "category": "Data Breaches",
-      "severity": "Critical",
-      "tags": [
-        "data-breach",
-        "ai-security",
-        "prompt-theft",
-        "cloud-security",
-        "zero-data-retention",
-        "inference-providers"
-      ],
-      "whyItMatters": "This breach exposes a critical gap in AI infrastructure security where attackers bypassed promised data retention policies, putting sensitive user prompts at risk. Organizations relying on AI services must verify that providers' security claims are actually enforced, and developers should implement independent verification of data handling practices rather than trusting vendor assurances alone.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjEGP3P_elvK4C-QnSx5onZ67viDXCIgPCUYqtTF_RDNcLJfyQ4QMbegUmn8AJy5nEmnXfN4ACr6hHztG_DdqXlj54S21toacPQaZgRx2rgqZltN3lvREpZR2xlvgXF_iZ7zW0XT0b91mMiRDVaEB6TUvMFlWwaSa3_C7gwpxdKcNhLtIq15KqwaZrR3VI/s1600/openrouter.png",
-      "processedAt": "2026-11-26T01:13:18.497625+00:00"
-    },
-    {
-      "id": "art-0bd255e4",
-      "title": "Palo Alto Networks warns of Fragnesia flaw exploited in PAN-OS attacks",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-11-25",
-      "originalUrl": "https://www.bleepingcomputer.com/news/security/palo-alto-networks-warns-of-fragnesia-flaw-exploited-in-pan-os-attacks/",
-      "summary": "Attackers are exploiting two vulnerabilities in Palo Alto Networks devices by chaining together PHP2Shell and Fragnesia flaws to compromise systems. This attack specifically targets PAN-OS installations where management interfaces are publicly accessible on the internet. Organizations need to be aware that combining multiple exploits makes attacks more dangerous and harder to defend against.",
-      "category": "Vulnerabilities",
-      "severity": "Critical",
-      "tags": [
-        "palo-alto-networks",
-        "pan-os",
-        "exploit-chaining",
-        "fragnesia",
-        "php2shell",
-        "critical-infrastructure"
-      ],
-      "whyItMatters": "This demonstrates a real-world attack pattern where threat actors chain multiple vulnerabilities together to bypass security controls, making patching and network segmentation essential defensive measures. Organizations with exposed management interfaces face immediate risk of compromise, potentially leading to network-wide breaches.",
-      "image": null,
-      "processedAt": "2026-11-26T01:13:20.900148+00:00"
-    },
-    {
-      "id": "art-981bc734",
-      "title": "1Password customer data stolen after employee GitHub account breach",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-11-25",
-      "originalUrl": "https://www.bleepingcomputer.com/news/security/1password-customer-data-stolen-after-employee-github-account-breach/",
-      "summary": "1Password experienced a data breach when an employee's GitHub account was compromised, allowing attackers to inject malicious code into the company's backend systems. The hackers used this access to steal customer data from the password management service. This incident highlights how employee account compromises can be leveraged to attack entire organizations and their user bases.",
-      "category": "Data Breaches",
-      "severity": "Critical",
-      "tags": [
-        "data-breach",
-        "supply-chain-attack",
-        "credential-compromise",
-        "insider-threat",
-        "cloud-security",
-        "incident-response"
-      ],
-      "whyItMatters": "This breach is critical because 1Password is a trusted password manager used by millions for storing sensitive credentials; a compromise of their systems puts all customer data at risk. It demonstrates that even security-focused companies are vulnerable when employee accounts lack proper protection, and shows how attackers exploit development infrastructure to gain backend access. Organizations mu",
-      "image": null,
-      "processedAt": "2026-11-26T01:13:23.721407+00:00"
-    },
-    {
-      "id": "art-19d5a4fb",
-      "title": "Italy and Switzerland warn of autonomous AI-driven cyberattacks",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-11-25",
-      "originalUrl": "https://www.bleepingcomputer.com/news/security/italy-and-switzerland-warn-of-autonomous-ai-driven-cyberattacks/",
-      "summary": "Swiss and Italian cybersecurity authorities have issued a warning about AI-powered autonomous cyberattacks targeting critical infrastructure organizations. These attacks use intelligent AI agents to automate and optimize malicious campaigns, making them harder to detect and defend against. The alert suggests that adversaries are increasingly leveraging artificial intelligence to conduct more sophisticated and self-directed cyber operations.",
-      "category": "AI Security",
-      "severity": "Critical",
-      "tags": [
-        "ai-driven-attacks",
-        "autonomous-threats",
-        "critical-infrastructure",
-        "ai-security",
-        "automated-cyberattacks"
-      ],
-      "whyItMatters": "AI-powered autonomous cyberattacks represent a fundamental shift in threat sophistication—adversaries no longer need constant human direction to conduct large-scale, adaptive attacks. Critical infrastructure protection is essential to national security and public safety, making warnings from official agencies like Swiss and Italian cybersecurity bodies signals that organizations must urgently upda",
-      "image": null,
-      "processedAt": "2026-11-26T01:13:26.421014+00:00"
-    },
-    {
-      "id": "art-173402be",
-      "title": "Microsoft confirms authentication issues after November updates",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-11-25",
-      "originalUrl": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-authentication-issues-after-november-updates/",
-      "summary": "Microsoft has identified authentication problems affecting users who installed November security patches designed to fix a serious remote code execution vulnerability. These unintended side effects mean that while the updates protect against one threat, they may prevent legitimate users from accessing their systems. Organizations need to be aware of this trade-off when deciding whether and when to deploy these critical patches.",
-      "category": "Patching and Updates",
-      "severity": "High",
-      "tags": [
-        "authentication-issues",
-        "november-updates",
-        "microsoft-patch",
-        "rce-vulnerability",
-        "update-rollout"
-      ],
-      "whyItMatters": "This situation highlights the common dilemma in cybersecurity: urgent security patches can sometimes introduce new problems that disrupt business operations. Organizations must weigh the risk of leaving systems vulnerable against the risk of losing user access, making careful testing and staged rollout strategies essential before enterprise-wide deployment.",
-      "image": null,
-      "processedAt": "2026-11-26T01:13:29.021178+00:00"
-    },
-    {
-      "id": "art-a79f83dd",
-      "title": "Hackers reportedly breached CIA intelligence analysis system",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-11-25",
-      "originalUrl": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breached-cia-intelligence-analysis-system/",
-      "summary": "Attackers successfully penetrated an open-source intelligence analysis system operated by the CIA, gaining unauthorized access to sensitive data and systems. This breach demonstrates that even highly secured government agencies can be vulnerable to sophisticated cyber attacks. The incident highlights the ongoing risks associated with intelligence operations and data protection at the highest levels of national security.",
-      "category": "Data Breaches",
-      "severity": "Critical",
-      "tags": [
-        "data-breach",
-        "cia",
-        "government-attack",
-        "intelligence-system",
-        "open-source",
-        "nation-state-risk"
-      ],
-      "whyItMatters": "Breaches of US intelligence agencies represent a critical national security threat with potential consequences for ongoing operations, personnel safety, and foreign intelligence capabilities. This incident underscores that sophisticated adversaries can penetrate even highly defended systems, making it essential for all organizations to continuously assess their security posture and incident respon",
-      "image": null,
-      "processedAt": "2026-11-26T01:13:31.730864+00:00"
     }
   ]
 }
