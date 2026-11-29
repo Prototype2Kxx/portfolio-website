@@ -1,7 +1,212 @@
 {
-  "lastUpdated": "2026-11-29T15:19:58.390526+00:00",
+  "lastUpdated": "2026-11-29T23:25:10.314909+00:00",
   "totalArticles": 50,
   "articles": [
+    {
+      "id": "art-b43c4304",
+      "title": "ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories",
+      "source": "The Hacker News",
+      "publishedDate": "2026-11-26",
+      "originalUrl": "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html",
+      "summary": "This article highlights multiple cybersecurity threats discovered on ThreatsDay, including vulnerabilities affecting 10 million NGINX services, over 250 malicious browser extensions that can behave differently depending on user permissions, and AI server hijacking incidents. The report also covers stolen login credentials being exploited to gain unauthorized access, demonstrating how attackers exploit multiple attack vectors simultaneously.",
+      "category": "Vulnerabilities",
+      "severity": "Critical",
+      "tags": [
+        "nginx-vulnerability",
+        "malicious-extensions",
+        "ai-security",
+        "credential-theft",
+        "server-hijacking",
+        "widespread-risk"
+      ],
+      "whyItMatters": "With 10 million NGINX services potentially at risk and 250+ malicious extensions actively distributed, this represents a massive attack surface affecting infrastructure and end users simultaneously. Understanding how attackers disguise malicious software and exploit stolen credentials is essential for organizations to prioritize patching, review browser extensions, and implement strong access cont",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhlwb4cL2xbF38yynT-hp8rHaGntsYzuQwL4-68g3SxEW4Taw6_Kl4WFfL4CuNRNXGxO_KS9prZaqk0A6SA6fib3k8j9miTymP8PzABv9OA21eSDsRv1j9NEgbIEVMR7u1C7VmFyFxdBf0Zcj2sckIyHDkRSjm76oFMDd10drUHa1ctv6190vdYHhuVuRPk/s1600/thday.jpg",
+      "processedAt": "2026-11-29T23:24:45.787534+00:00"
+    },
+    {
+      "id": "art-72783710",
+      "title": "13 Malicious NuGet Packages Turn Fake .NET Job Assessments Into Malware Delivery Traps",
+      "source": "The Hacker News",
+      "publishedDate": "2026-11-26",
+      "originalUrl": "https://thehackernews.com/2026/11/13-malicious-nuget-packages-turn-fake.html",
+      "summary": "Researchers discovered 13 malicious packages on NuGet, a popular repository for .NET developers, that disguise themselves as legitimate UI controls but actually deliver malware. These packages target developers by posing as fake job assessment tools, tricking them into downloading and running infected code. This supply chain attack exploits developers' trust in package repositories to compromise Windows systems.",
+      "category": "Malware",
+      "severity": "High",
+      "tags": [
+        "supply-chain-attack",
+        "nuget-packages",
+        "malware-delivery",
+        ".net-developers",
+        "fake-job-assessment",
+        "code-repository"
+      ],
+      "whyItMatters": "This attack demonstrates how threat actors exploit trusted software repositories and social engineering to compromise developer machines at scale, potentially affecting multiple organizations downstream. Developers must verify package sources and verify dependencies carefully, as malicious code in widely-used repositories can propagate rapidly through the software supply chain.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjt0w3YJQrn6VoUVUTTj46NLfeL_JJE-sDoxKsuBe-_OxBtQ3iX8AZTZ1CEn39-N5TGKYd-0ZKdOT43UwAWUbpIXlFdDwhyphenhyphenEKpkQVVJYJVodQRHyz0pJeKEvJIJgUpAEQqXizajmrriq9Mj1aqioeK1Zug__X26Ra4HwzFg8ImTajGc6b7Ck9LW2OCIpPoa/s1600/dotnet.jpg",
+      "processedAt": "2026-11-29T23:24:48.455734+00:00"
+    },
+    {
+      "id": "art-c2dfa6b1",
+      "title": "Google Researcher Shows How a Single Bit Change in .NET Files Bypassed Windows Code Integrity",
+      "source": "The Hacker News",
+      "publishedDate": "2026-11-24",
+      "originalUrl": "https://thehackernews.com/2026/11/google-researcher-shows-how-single-bit.html",
+      "summary": "A Google Project Zero researcher discovered a vulnerability in how the .NET Framework loads program files, allowing attackers to bypass Windows code integrity protections and run untrusted code with local access. This same flaw also affected Oracle VirtualBox's security hardening on Windows systems. The vulnerability demonstrates how a minimal change—just a single bit—in a file can circumvent multiple security layers designed to prevent unauthorized code execution.",
+      "category": "Vulnerabilities",
+      "severity": "High",
+      "tags": [
+        "dot-net-framework",
+        "code-integrity-bypass",
+        "windows-security",
+        "local-privilege-escalation",
+        "virtualbox-cve"
+      ],
+      "whyItMatters": "This vulnerability is significant because it shows how attackers with local system access can defeat two independent Windows security mechanisms using a simple file manipulation technique, affecting both the operating system and virtualization software. Organizations running .NET applications and VirtualBox on Windows need to understand this attack vector to properly secure their systems against l",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiiOJqhOn7t8wd3NeMCWVCg9xmusuRJmZuaePaCbKTif2XsPpPhu0fR1NwQncA4y-wAMmLOzylBZ3ebd9f4G8F6K54sUdnZ2cTn6yPq1RgAKrh4lSX3y1Ll8LIywXkDyVXItUuUGS4sy0BVUMhwXPvOZGdxhvwnd55_OvjOVnh2CfnAeURMVcmafuFgJlQ/s1600/windows.net.jpg",
+      "processedAt": "2026-11-29T23:24:51.467008+00:00"
+    },
+    {
+      "id": "art-4371fd3d",
+      "title": "2027 SOC Budget Reset: 5 Priorities to Cut Costs and Reduce Cyber Risk",
+      "source": "The Hacker News",
+      "publishedDate": "2026-11-24",
+      "originalUrl": "https://thehackernews.com/2026/11/2027-soc-budget-reset-5-priorities-to.html",
+      "summary": "Security Operations Centers (SOCs) are losing significant productivity through manual investigation processes, with estimates suggesting teams could recover 450 analyst hours per 1,000 alerts by streamlining threat analysis and research. The article discusses how budget optimization for SOCs in 2027 should focus on reducing wasted analyst time rather than simply cutting spending. By addressing inefficiencies in alert handling and investigation workflows, organizations can improve both cost management and cybersecurity effectiveness.",
+      "category": "Other",
+      "severity": "Medium",
+      "tags": [
+        "soc-efficiency",
+        "cost-optimization",
+        "threat-analysis",
+        "alert-management",
+        "analyst-productivity"
+      ],
+      "whyItMatters": "This article is practically important because it highlights how SOCs can achieve better security outcomes while reducing operational costs by eliminating manual inefficiencies rather than cutting corners on actual security measures. Organizations implementing these budget priorities can free up experienced analysts to focus on complex threats instead of routine tasks, directly improving incident r",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifgNbpx-KISiy12Rp8KNb5ElWQADJtyC7fLFuLFCc7WzbOjCP5CmU2dPyuwhq5kRSQP5lOuwwFhvZovILCzeMgaSes8APbVabNVpJB71EC56WrojqqLU-tjIr2MFDPK8fMHnu-dx35G-p6btlQb1xU16c8IPrY4cs0k8t1pufSHgp74Y5HtqiAVk4A1QI/s1600/2027.jpg",
+      "processedAt": "2026-11-29T23:24:54.396833+00:00"
+    },
+    {
+      "id": "art-ec52654b",
+      "title": "Microsoft Fixes Azure API Management Classic Flaw as Actor Targets Customer Secrets",
+      "source": "The Hacker News",
+      "publishedDate": "2026-11-24",
+      "originalUrl": "https://thehackernews.com/2026/11/microsoft-fixes-azure-api-management.html",
+      "summary": "Microsoft's Azure API Management (APIM) Classic service has a security vulnerability that attackers are actively exploiting to steal access tokens, secrets, and sensitive configuration values. Norway's National Security Authority discovered the flaw affecting major organizations including energy companies like Equinor and Skagerak Energi. Microsoft has released a fix, but organizations need to act quickly to patch their systems and check for unauthorized access.",
+      "category": "Cloud Security",
+      "severity": "Critical",
+      "tags": [
+        "azure-vulnerability",
+        "cloud-security",
+        "api-management",
+        "credential-theft",
+        "patch-now",
+        "active-exploitation"
+      ],
+      "whyItMatters": "This vulnerability directly threatens organizations' most sensitive secrets—API tokens and credentials that attackers can use to gain persistent access to critical systems and data. Active exploitation by unknown threat actors means this is an immediate threat requiring urgent patching and security reviews. For cloud-dependent organizations, especially in critical infrastructure like energy, this ",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgSM2FAnf9UEb3Do4v-r8AEBpoI8byXOrHgng-eRjEyudSf0hiKMpymmDiK_NLTxYuzXdtrWvMrBzY9qmLqDo31r3JOpVefOQxLE77gdkoOAYMkCK__-Bc-AJoWg-8nEOEVjcY6SswkzLbCfYl6kK9clg6xXw3xginWqIwnMxBUaS6wgPKVVwXZNhZA5G85/s1600/azure-ms.jpg",
+      "processedAt": "2026-11-29T23:24:57.220306+00:00"
+    },
+    {
+      "id": "art-64995ce4",
+      "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+      "source": "BleepingComputer",
+      "publishedDate": "2026-11-29",
+      "originalUrl": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+      "summary": "New Balance Japan experienced a data breach through a third-party service that compromised approximately 3.74 million customer records from its online store. The breach exposed sensitive personal information belonging to millions of shoppers. This incident highlights the risks companies face when relying on external vendors and services for business operations.",
+      "category": "Data Breaches",
+      "severity": "High",
+      "tags": [
+        "data-breach",
+        "third-party-breach",
+        "customer-data",
+        "online-retail",
+        "privacy-incident"
+      ],
+      "whyItMatters": "Large-scale breaches like this demonstrate that even established brands are vulnerable to supply chain attacks through third-party services. Customers affected face identity theft and fraud risks, while companies must manage regulatory compliance, notification requirements, and reputational damage. This underscores the importance of vendor security assessments and incident response planning for an",
+      "image": null,
+      "processedAt": "2026-11-29T23:24:59.730265+00:00"
+    },
+    {
+      "id": "art-e162e51d",
+      "title": "Microsoft Fixes Nearly 1,100 Security Vulnerabilities",
+      "source": "Krebs on Security",
+      "publishedDate": "2026-11-10",
+      "originalUrl": "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/",
+      "summary": "Microsoft released patches for nearly 1,100 security vulnerabilities across its Windows and software products during this month's Patch Tuesday update. The release addresses 63 critical flaws, including a dangerous zero-day vulnerability in Microsoft Outlook that could be actively exploited. This large-scale patching effort is part of a broader industry-wide security push that also includes updates from Adobe, Apple, Google, and Mozilla.",
+      "category": "Patching and Updates",
+      "severity": "Critical",
+      "tags": [
+        "patch-tuesday",
+        "zero-day",
+        "microsoft-outlook",
+        "windows-security",
+        "critical-vulnerabilities",
+        "patch-now"
+      ],
+      "whyItMatters": "With 63 critical vulnerabilities and an active zero-day in widely-used Outlook software, users and organizations face immediate exploitation risks if systems are not patched promptly. This highlights the ongoing importance of applying security updates quickly and maintaining vigilant patch management practices to prevent cyber attacks at scale.",
+      "image": null,
+      "processedAt": "2026-11-29T23:25:02.358290+00:00"
+    },
+    {
+      "id": "art-46aba7db",
+      "title": "Want to Rent an Internet Address at the White House?",
+      "source": "Krebs on Security",
+      "publishedDate": "2026-11-05",
+      "originalUrl": "https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/",
+      "summary": "White House staff members are using residential proxy services that allow their internet addresses to be rented out to others, creating a significant security vulnerability. One of these proxy services is operated by a Russian company with a history of involvement in cyberattacks against U.S. election infrastructure. This situation exposes government networks to potential misuse and compromises the integrity of official communications.",
+      "category": "Network Security",
+      "severity": "Critical",
+      "tags": [
+        "government-security",
+        "proxy-vulnerabilities",
+        "insider-risk",
+        "nation-state-threat",
+        "infrastructure-protection"
+      ],
+      "whyItMatters": "When government officials unknowingly expose their internet addresses through third-party proxy services—especially those connected to foreign entities with hostile cyber histories—it creates direct pathways for adversaries to infiltrate critical infrastructure, intercept communications, and conduct advanced persistent threats. This vulnerability undermines national security and demonstrates how e",
+      "image": null,
+      "processedAt": "2026-11-29T23:25:05.166609+00:00"
+    },
+    {
+      "id": "art-862fa096",
+      "title": "Attackers Target .NET Developers With Poisoned Job Assessments",
+      "source": "Dark Reading",
+      "publishedDate": "2026-11-25",
+      "originalUrl": "https://www.darkreading.com/threat-intelligence/attackers-net-developers-poisoned-job-assessments",
+      "summary": "Cybersecurity researchers uncovered a sophisticated attack where hackers created fake job recruitment campaigns to distribute 13 malicious NuGet packages targeting .NET developers. By disguising malware as legitimate development tools, attackers were able to compromise developers' machines and gain unauthorized access. This supply chain attack demonstrates how threat actors exploit the trust developers place in package repositories and hiring processes.",
+      "category": "Malware",
+      "severity": "Critical",
+      "tags": [
+        "supply-chain-attack",
+        "nuget-packages",
+        "malware",
+        "developer-targeting",
+        "fake-recruitment",
+        "malicious-packages"
+      ],
+      "whyItMatters": "This attack is critical because it compromises developers at the source, potentially allowing attackers to inject malicious code into software products used by millions of end-users. The use of social engineering through fake job postings makes this particularly dangerous as it exploits human trust rather than technical vulnerabilities. Organizations must implement strict package verification prac",
+      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt62eb1a39d76dff3b/6b06d44d51725d29015e8423/Gorodenkoff-developer-coding-shutterstock.png?width=720&quality=80&disable=upscale",
+      "processedAt": "2026-11-29T23:25:07.986317+00:00"
+    },
+    {
+      "id": "art-1caae8ec",
+      "title": "It's a Bot World. We're Just Living in It",
+      "source": "Dark Reading",
+      "publishedDate": "2026-11-25",
+      "originalUrl": "https://www.darkreading.com/cyber-risk/bot-world-just-living",
+      "summary": "Bot detection systems are becoming increasingly ineffective as attackers deploy more sophisticated automated threats. Security teams must adopt a more balanced approach by applying strict access controls to both human users and automated systems to reduce overall security risk. The article emphasizes that treating bots and humans with equal privilege restrictions is essential in modern cybersecurity defense.",
+      "category": "AI Security",
+      "severity": "High",
+      "tags": [
+        "bot-detection",
+        "access-control",
+        "privileged-access",
+        "automated-threats",
+        "security-strategy"
+      ],
+      "whyItMatters": "As bot-based attacks become more prevalent and harder to detect, organizations that fail to implement equal access restrictions for both humans and machines face significantly higher breach risks. This guidance is critical for security teams designing effective defenses and access management policies in an increasingly automated threat landscape.",
+      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltd16db4afaa70e4cc/6a91d9495d308674a5d86232/Bots-MASTER-Getty.jpg?width=720&quality=80&disable=upscale",
+      "processedAt": "2026-11-29T23:25:10.314749+00:00"
+    },
     {
       "id": "art-2767934b",
       "title": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
@@ -822,211 +1027,6 @@
       "whyItMatters": "Emergency patches to critical infrastructure like Windows Server represent a significant operational risk when they introduce new problems, as they can cascade failures across multiple systems and disrupt business continuity. Organizations need to carefully evaluate and test such updates before deployment to avoid unplanned downtime. This incident underscores the importance of staged rollout strat",
       "image": null,
       "processedAt": "2026-11-28T00:45:57.373907+00:00"
-    },
-    {
-      "id": "art-5b38895c",
-      "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
-      "source": "The Hacker News",
-      "publishedDate": "2026-11-27",
-      "originalUrl": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
-      "summary": "Attackers distributed a dangerous remote access trojan called Vinci RAT through a fake Microsoft Store application, tricking users into downloading a malicious installer disguised as a legitimate snipping tool. The threat actor used a deceptive website and a Microsoft-signed executable to gain remote control over infected systems. This attack demonstrates how even trusted platforms like the Microsoft Store can be exploited to deliver serious malware to unsuspecting users.",
-      "category": "Malware",
-      "severity": "Critical",
-      "tags": [
-        "rat-malware",
-        "microsoft-store",
-        "remote-access-trojan",
-        "social-engineering",
-        "malicious-installer",
-        "supply-chain-attack"
-      ],
-      "whyItMatters": "This incident is critical because it shows attackers can compromise legitimate distribution channels to deliver remote access trojans, allowing them to control systems completely. Users who trust official-looking Microsoft applications are at high risk of infection, making this a widespread threat that could affect many organizations and individuals. Organizations must implement application whitel",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjpD815FTK1v-12AKbFYOz3fplAY5EWVRrb1mh5LOUSmUmG7u7mdgGnppCpL9-ZaG-3CyWm_2KP4icW3UY1Q3AYG6lEe03ezqY9Jx49mW9SC4D0JqiUhT-Rmet7lin7u1bHdyppzeay-bTKDty53IDUI_P9md3iUp5xaY-ko1U2uBRTkNdPhAVTYuW9hDmO/s1600/ms-store.png",
-      "processedAt": "2026-11-27T16:24:45.301998+00:00"
-    },
-    {
-      "id": "art-4f50ecd5",
-      "title": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
-      "source": "The Hacker News",
-      "publishedDate": "2026-11-27",
-      "originalUrl": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
-      "summary": "Security teams often create metrics that look good in reports but fail to reflect actual security conditions in real-time environments. As attackers increasingly use AI to operate faster, traditional quarterly security reviews become outdated before they're even presented. The article highlights the critical gap between static security dashboards and the dynamic threat landscape organizations face today.",
-      "category": "Security Awareness",
-      "severity": "High",
-      "tags": [
-        "security-metrics",
-        "real-time-monitoring",
-        "ai-threats",
-        "security-reporting",
-        "threat-detection"
-      ],
-      "whyItMatters": "Organizations relying on outdated security metrics cannot respond effectively to AI-accelerated attacks that evolve faster than quarterly reporting cycles. Real-time visibility into security posture is now essential for detecting and responding to threats before they cause significant damage.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivjmF6SycZfBA1Red5jxgerBNr4pe7i8jIwZyZkF20Kxvw__-2oD3cO1hKSCGGQRqncukvouxIx-6KBQdRf5jz9eXb80yFmNyTo2sOsmW2TEXS4irdH7uPvWfZh66zxIa9h0RixfLZtaKO3rSo_riHT9hfbyBGC1m_Y0_FWRu_M0EADEFFZmXFB_NG72Q/s1600/anecdotes.jpg",
-      "processedAt": "2026-11-27T16:24:47.721239+00:00"
-    },
-    {
-      "id": "art-7c72db9a",
-      "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
-      "source": "The Hacker News",
-      "publishedDate": "2026-11-27",
-      "originalUrl": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
-      "summary": "Attackers compromised the official download servers for Q-Dir and DesktopOK software, injecting remote access malware into legitimate installation files and updates. Users who downloaded or updated these programs from the SoftwareOK website were unknowingly infected with malicious code. This attack demonstrates how hackers can infiltrate trusted software distribution channels to reach a wide audience.",
-      "category": "Malware",
-      "severity": "Critical",
-      "tags": [
-        "supply-chain-attack",
-        "malware-distribution",
-        "software-compromise",
-        "remote-access-trojan",
-        "update-compromise"
-      ],
-      "whyItMatters": "Supply chain attacks targeting legitimate software downloads are particularly dangerous because users trust official sources and are unlikely to suspect infection. This incident shows that even reputable software vendors can be compromised, making it critical for organizations to monitor for unusual behavior in recently updated applications and maintain robust endpoint detection systems.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhSXVfewkMqSKHEHRrAVXFHFOsMisOpBVnJ_sWbNNQQXuSWTHU5Y8AZW18gdQq7eI5N4l1dXoeBXVuqGGNClEK0U55LHgLYUxmopN9JHaMrYtrt4QrtWmk3uIvX8FzE2jL7Rf-oOG2fiDzj4g99wYn1Ih9uAOmyD0DtWN7ZqkG5UTd3xRYSRnIurQuT437O/s1600/trojan.jpg",
-      "processedAt": "2026-11-27T16:24:50.244021+00:00"
-    },
-    {
-      "id": "art-c51c109c",
-      "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
-      "source": "The Hacker News",
-      "publishedDate": "2026-11-27",
-      "originalUrl": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
-      "summary": "Switzerland's cybersecurity agency reported the first confirmed cases of AI-assisted cyberattacks targeting Swiss organizations, with four out of five attacks succeeding. Three attacks specifically focused on critical infrastructure operators, and two of those breaches were successful, though no major disruptions were reported. The identities of the attacked organizations and attackers remain undisclosed.",
-      "category": "AI Security",
-      "severity": "High",
-      "tags": [
-        "ai-assisted-attacks",
-        "critical-infrastructure",
-        "switzerland",
-        "cyberattack",
-        "breach"
-      ],
-      "whyItMatters": "This marks a significant escalation in threat sophistication, demonstrating that AI-augmented attack techniques are now being deployed against real-world critical infrastructure in developed nations. Organizations need to understand that AI-driven attacks may be harder to detect and respond to, requiring updated defensive strategies and monitoring capabilities. This represents an emerging threat c",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjviiPK0v6Kpjxjo_jDNE9vaZ8-JKiq6Oct4uU6qPDfTXq66QnxuV2iExRo2Rx2FyHhyphenhyphenDquMIoxmlfo5GwxfKoEXRG8Pj38FDOzEKitDdhXBNOGN7b6sddsMozMuhI44c-3mimoE4OxU-Xg7h8IzhDiyrXmP6qBO-wW6xmitkIEv_EkU-FJUJBTNtQ8uY/s1600/swiss.jpg",
-      "processedAt": "2026-11-27T16:24:53.019884+00:00"
-    },
-    {
-      "id": "art-82a86580",
-      "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
-      "source": "The Hacker News",
-      "publishedDate": "2026-11-27",
-      "originalUrl": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
-      "summary": "A newly discovered zero-day vulnerability in Cacti, a popular open-source network monitoring tool, allows attackers to execute remote commands on affected servers using just four HTTP requests without needing any authentication. The exploit, tracked as 4HTTP2SHELL and 4HTTP2ROOT, has not yet been assigned a CVE identifier. This vulnerability poses an immediate threat to organizations running unpatched versions of Cacti, as it can be exploited by unauthenticated attackers to gain complete control of the monitoring system.",
-      "category": "Zero-Day Exploits",
-      "severity": "Critical",
-      "tags": [
-        "zero-day",
-        "remote-code-execution",
-        "cacti",
-        "unpatched",
-        "guest-access",
-        "network-monitoring"
-      ],
-      "whyItMatters": "This vulnerability is critical because it allows complete system compromise without requiring authentication, making it immediately exploitable by attackers. Organizations relying on Cacti for network monitoring face urgent risk until patches are released, and the simplicity of exploitation (just four HTTP requests) means attacks could be automated at scale. The lack of a CVE assignment suggests t",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgy4kFFGLYGbyvO7M_M1gKBjBUm5TF_eT6dIHtCmXKz_cGyC6orRw9XupBLbcQlJTQEEqjZ3q73Cv_Sn9ncPKxOJYU8Poi8Q54-bWKIro4Sp4JYi9hjUjYy71OR1LOV6B5nX8dHK0jYSRJ1p4O1pdMWomZGhCiTKE7MkvrC-gfeINrM-GOab64Bw_MzxA6Z/s1600/cacti.png",
-      "processedAt": "2026-11-27T16:24:56.168812+00:00"
-    },
-    {
-      "id": "art-b3d068e7",
-      "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-11-27",
-      "originalUrl": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
-      "summary": "Attackers have successfully compromised the US Air Force's Cloud One platform, marking another significant cybersecurity incident targeting federal agencies. This breach is part of an ongoing pattern of cyberattacks affecting multiple US government organizations including the FBI, CIA, and Treasury Department. The incident highlights growing vulnerabilities in government cloud infrastructure and the escalating threat landscape facing national security systems.",
-      "category": "Cloud Security",
-      "severity": "Critical",
-      "tags": [
-        "cloud-breach",
-        "us-military",
-        "government-cybersecurity",
-        "data-breach",
-        "critical-infrastructure",
-        "federal-agencies"
-      ],
-      "whyItMatters": "Breaches of military cloud platforms pose direct threats to national security operations and sensitive defense information. The pattern of coordinated attacks across multiple federal agencies suggests a sophisticated threat actor with significant capability, requiring immediate response and elevated awareness across all government IT systems. This incident demonstrates that even highly secured gov",
-      "image": null,
-      "processedAt": "2026-11-27T16:24:58.847874+00:00"
-    },
-    {
-      "id": "art-995143d5",
-      "title": "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-11-27",
-      "originalUrl": "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/",
-      "summary": "Organizations often overlook virtual machines that are no longer actively managed, leaving them unpatched and exposed to attacks. When these forgotten systems aren't properly monitored or controlled, they become weak points in a company's security defenses. The article emphasizes that firewalls alone cannot protect infrastructure; instead, centralized management, proper access controls, and automated lifecycle management are essential for closing these security gaps.",
-      "category": "Network Security",
-      "severity": "High",
-      "tags": [
-        "vm-management",
-        "unpatched-systems",
-        "infrastructure-security",
-        "access-control",
-        "security-blind-spots",
-        "lifecycle-automation"
-      ],
-      "whyItMatters": "Unmanaged virtual machines represent a significant real-world vulnerability that many organizations unknowingly maintain in their environments. Attackers actively target forgotten systems because they typically lack security updates and monitoring, making them easier entry points for lateral movement and compromise. Addressing this risk requires fundamental changes to how organizations track and m",
-      "image": null,
-      "processedAt": "2026-11-27T16:25:01.664970+00:00"
-    },
-    {
-      "id": "art-00f9c54b",
-      "title": "Malwarebytes Antivirus: Get 50% off during Black Friday 2026",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-11-27",
-      "originalUrl": "https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/",
-      "summary": "Malwarebytes is running a Black Friday and Cyber Monday promotion in 2026, offering half-off discounts on its security products for individuals, families, and businesses. The sale covers multiple services including antivirus software, VPN, identity theft protection, and personal data removal tools. This is a commercial announcement about discounted cybersecurity subscriptions available during the holiday shopping season.",
-      "category": "Other",
-      "severity": "Low",
-      "tags": [
-        "antivirus",
-        "black-friday",
-        "promotion",
-        "identity-protection",
-        "vpn"
-      ],
-      "whyItMatters": "While this is primarily a sales announcement rather than a security threat, it matters because it reminds users of affordable opportunities to strengthen their personal cybersecurity posture during peak promotional periods. Increased adoption of antivirus and identity protection tools can help reduce overall vulnerability to cyber threats across consumer populations.",
-      "image": null,
-      "processedAt": "2026-11-27T16:25:04.082346+00:00"
-    },
-    {
-      "id": "art-7897dd04",
-      "title": "Microsoft removes WSUS server role in Windows Server 2028",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-11-27",
-      "originalUrl": "https://www.bleepingcomputer.com/news/microsoft/microsoft-removes-wsus-server-role-in-windows-server-2028/",
-      "summary": "Microsoft will discontinue the Windows Server Update Services (WSUS) server role in Windows Server 2028. This removal means organizations currently using WSUS for patch management will need to transition to alternative update solutions. The change reflects Microsoft's shift toward cloud-based and modern update delivery methods.",
-      "category": "Patching and Updates",
-      "severity": "Medium",
-      "tags": [
-        "wsus-deprecation",
-        "windows-server",
-        "patch-management",
-        "update-strategy",
-        "server-maintenance"
-      ],
-      "whyItMatters": "Organizations relying on WSUS for patch management must plan migration strategies well in advance to maintain security patch continuity and avoid operational disruptions. This impacts IT infrastructure planning and requires evaluation of alternative update mechanisms like Windows Update for Business or cloud-based solutions before support ends.",
-      "image": null,
-      "processedAt": "2026-11-27T16:25:06.440640+00:00"
-    },
-    {
-      "id": "art-06a117b5",
-      "title": "Drupal warns of new site takeover flaw exploited in attacks",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-11-27",
-      "originalUrl": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/",
-      "summary": "Drupal has identified a second critical vulnerability that attackers are actively exploiting to take over websites. This flaw allows threat actors to breach and hijack Drupal sites that haven't applied security patches. Website administrators running unpatched Drupal installations are at immediate risk of complete site compromise.",
-      "category": "Vulnerabilities",
-      "severity": "Critical",
-      "tags": [
-        "drupal",
-        "site-takeover",
-        "critical-vulnerability",
-        "patch-now",
-        "active-exploitation",
-        "cms-security"
-      ],
-      "whyItMatters": "Active exploitation of this vulnerability means attackers are actively compromising Drupal sites right now, making patching urgent for all site owners. A site takeover vulnerability gives attackers complete control, potentially leading to data theft, malware distribution, and loss of business continuity. This highlights why timely patching of content management systems is essential to prevent full",
-      "image": null,
-      "processedAt": "2026-11-27T16:25:09.071788+00:00"
     }
   ]
 }
