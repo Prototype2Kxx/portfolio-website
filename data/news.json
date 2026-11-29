@@ -1,7 +1,210 @@
 {
-  "lastUpdated": "2026-11-28T23:01:34.909948+00:00",
+  "lastUpdated": "2026-11-29T15:19:58.390526+00:00",
   "totalArticles": 50,
   "articles": [
+    {
+      "id": "art-2767934b",
+      "title": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
+      "source": "The Hacker News",
+      "publishedDate": "2026-11-26",
+      "originalUrl": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html",
+      "summary": "A North Korea-linked group called PolinRider has compromised over 7,600 GitHub repositories, injecting Python loaders that can deliver malware to developers who use these repositories. The attackers targeted real developer accounts rather than fake ones, with the majority of compromised repositories belonging to legitimate users. This campaign appears to have been active since at least February 2025, posing a significant supply chain risk to the software development community.",
+      "category": "Malware",
+      "severity": "Critical",
+      "tags": [
+        "supply-chain-attack",
+        "github-repositories",
+        "malware-distribution",
+        "north-korea",
+        "python-loader",
+        "developer-threat"
+      ],
+      "whyItMatters": "This attack demonstrates a sophisticated supply chain compromise affecting thousands of real developers and potentially millions of end users who depend on these repositories. Compromised code repositories serve as a force multiplier for attackers, allowing them to distribute malware at scale while maintaining stealth. Organizations must audit their dependencies and implement code review practices",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgquhPuqGJrSE3xNpn5ZUELVAv-Y7qXqkHgpw7nbVqCay4gyraYO5NNE12rAGzuqk_zhreNwcyzjZf3vZZB5C4teohyuppUP-JlP41PQiLu-hGEFCsqMZO0T6MoaVk-uY818yaTaiJaX-d2O0h0RER22knXbUQc7qnwIcVbleLQrEspMQ8btNa4Q9mFrmue/s1600/gitcat.jpg",
+      "processedAt": "2026-11-29T15:19:33.877311+00:00"
+    },
+    {
+      "id": "art-e71f5837",
+      "title": "Most Wanted: The Phishing Kits and Techniques Getting Past Security Controls",
+      "source": "The Hacker News",
+      "publishedDate": "2026-11-26",
+      "originalUrl": "https://thehackernews.com/2026/11/most-wanted-phishing-kits-and.html",
+      "summary": "Security researchers at Push Security have identified specific phishing kits that successfully bypass email security, web filtering, and safe browsing defenses at higher rates than others. The article discusses a metric called 'breakthrough rate' to measure how often these attacks reach employees despite multiple layers of protection. Understanding which phishing techniques are most effective at evading security controls helps organizations strengthen their defenses against the most dangerous threats.",
+      "category": "Phishing",
+      "severity": "High",
+      "tags": [
+        "phishing-kits",
+        "email-security",
+        "breakthrough-attacks",
+        "security-evasion",
+        "threat-intelligence"
+      ],
+      "whyItMatters": "Organizations need to understand which phishing attacks are most likely to succeed against their current defenses so they can prioritize security investments and employee training accordingly. Knowing the breakthrough rates of specific phishing kits enables security teams to identify gaps in their email filtering and web gateway configurations before attackers exploit them at scale.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgOYXUiExbrrmBGGBgTjOFcDJSrLYJuITQwZY-l1mOzzkes21-mR0My9ikeCM7cI6VDXuBIE9BZPnKazemiuZf7A4w_xeeMy_IUUlNVTKX3PmW-Xt7FA9UI8JoICZDPW4ZWSspztPv_Mo4Zf7G_fXEw_phMe4uc89O38ugIlQJJKmc6VD7QN3NzU0n0SQU/s1600/push-most.jpg",
+      "processedAt": "2026-11-29T15:19:36.433886+00:00"
+    },
+    {
+      "id": "art-324d738f",
+      "title": "1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach",
+      "source": "The Hacker News",
+      "publishedDate": "2026-11-26",
+      "originalUrl": "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html",
+      "summary": "1Password, a widely-used password manager, experienced a security breach affecting its backend systems and resulting in unauthorized access to some customer data. The company confirmed that customer password vaults and stored secrets remained secure and were not compromised in the incident. The breach also involved access to source code through a GitHub account, though the company took swift action to contain the incident.",
+      "category": "Data Breaches",
+      "severity": "High",
+      "tags": [
+        "data-breach",
+        "password-manager",
+        "github-compromise",
+        "backend-systems",
+        "source-code-theft"
+      ],
+      "whyItMatters": "Password managers are critical trust points in cybersecurity, so any breach affecting them raises concerns about the security of an organization's core infrastructure and practices. While vaults remained protected in this case, the theft of source code and customer data can enable attackers to identify vulnerabilities or exploit customer information. Users of 1Password and other password managers ",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbu9vulg5_P2PLmwCbF5nNRu8UujJDFNLLCGackgRWjz4lmkQcAom8TerCouyPh1pF8sgBAiJTwO7qAQN3kLVd-_0e7czxqhyphenhyphenUQuSG6WyCJvoNsI92X7tl1ukE6h8QDLmQBUBJaKBCyTYXjaGMUeaczy-sTIjMvDHdQjphWmWyCsUyIG4Y7WD4J2FoQfgY/s1600/1password.jpg",
+      "processedAt": "2026-11-29T15:19:39.413990+00:00"
+    },
+    {
+      "id": "art-9df7d780",
+      "title": "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation",
+      "source": "The Hacker News",
+      "publishedDate": "2026-11-26",
+      "originalUrl": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
+      "summary": "Drupal has discovered a critical security vulnerability in its core software that attackers are already exploiting in real-world attacks. The flaw, identified as CVE-2026-136716, involves improper validation of unusual conditions and is linked to previous installation-related vulnerabilities. This vulnerability could allow attackers to take over affected Drupal websites.",
+      "category": "Vulnerabilities",
+      "severity": "Critical",
+      "tags": [
+        "drupal",
+        "site-takeover",
+        "active-exploitation",
+        "cve-2026-136716",
+        "critical-patch"
+      ],
+      "whyItMatters": "This vulnerability poses an immediate threat to organizations running Drupal because it is actively being exploited by attackers to compromise websites. Drupal powers millions of websites globally, making this a widespread risk requiring urgent patching to prevent unauthorized access and data theft.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiy2EcytpsKiKLhUfvQEADKBG6Ht2NprR2VIhIXPJcNQMIGqKT20l0afBPUVhehKFhRzpkHvl3Qu_qaPjFL3L4UsLYH3L4C1DM63zqskhJV1UAjaPqONaEbNkBFsxVDX2jpPZrMym52WvBx2pHktUiRfdXOcp_23xjTdUOxxjxJtI906XLMmw258Bjah1J2/s1600/drupal-rce.png",
+      "processedAt": "2026-11-29T15:19:41.664372+00:00"
+    },
+    {
+      "id": "art-40e56b06",
+      "title": "Hackers Exploit 10 Vulnerabilities Across Mitel, Juniper, Vates, and Danfoss Products",
+      "source": "The Hacker News",
+      "publishedDate": "2026-11-26",
+      "originalUrl": "https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added 10 newly exploited vulnerabilities to its official tracking list, with five of them affecting Mitel MiCollab communication software. These flaws, including an arbitrary file upload vulnerability with a CVSS score of 5.3, represent active security threats that hackers are currently exploiting in the wild. Organizations using products from Mitel, Juniper, Vates, and Danfoss need to prioritize patching these vulnerabilities immediately to prevent unauthorized access and system compromise.",
+      "category": "Vulnerabilities",
+      "severity": "High",
+      "tags": [
+        "mitel-micollab",
+        "cisa-kev-catalog",
+        "file-upload-vulnerability",
+        "patch-required",
+        "active-exploitation"
+      ],
+      "whyItMatters": "When CISA adds vulnerabilities to its Known Exploited Vulnerabilities catalog, it signals that hackers are actively using these flaws in real attacks, making them an immediate priority for organizations. Businesses running Mitel MiCollab and similar enterprise communication tools are likely targets, so rapid patching is essential to prevent breaches. Understanding which vulnerabilities are being a",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEht82Zul6A6D_rTYZuOr0QQWkA4p8kQXRI-4qAYhdGBdTR0ZNzlHkHCiz3eSv5wm9Gq1rADX0CIEBUu08HBUbWd4fVKtL6f7UrWcaa_nVetYt0DyPj2-f_yM80HEIUbuy57mpftPYHHp1FKCNXvkDnFtsj-V5PWGUvWiNL38OKY3EIKUwKHuoKsIc4oSXeC/s1600/mitel.jpg",
+      "processedAt": "2026-11-29T15:19:44.872957+00:00"
+    },
+    {
+      "id": "art-6178580d",
+      "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+      "source": "BleepingComputer",
+      "publishedDate": "2026-11-29",
+      "originalUrl": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+      "summary": "Webz.io has introduced a new set of self-service APIs designed to help security teams monitor the dark web for threats specific to their organizations, such as compromised credentials, stolen cookies, and exposed API keys. These APIs come with affordable pricing options, including $5 in free monthly credits, making dark web monitoring more accessible to teams of different sizes. By scanning underground forums and marketplaces, organizations can detect and respond to breaches and security incidents faster.",
+      "category": "Digital Forensics",
+      "severity": "Medium",
+      "tags": [
+        "dark-web-monitoring",
+        "breach-detection",
+        "credential-exposure",
+        "threat-intelligence",
+        "api-security"
+      ],
+      "whyItMatters": "Dark web monitoring is a critical component of a comprehensive incident response strategy, allowing organizations to discover compromised assets before attackers exploit them. By democratizing access to these APIs through affordable pricing, more security teams can now proactively hunt for threats rather than waiting for breaches to surface through traditional detection methods. Early detection of",
+      "image": null,
+      "processedAt": "2026-11-29T15:19:47.893212+00:00"
+    },
+    {
+      "id": "art-3803db4e",
+      "title": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
+      "source": "Krebs on Security",
+      "publishedDate": "2026-11-21",
+      "originalUrl": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
+      "summary": "The CTO of ransomwarehelp.com, a Florida company that claimed to decrypt ransomware-locked data, has been indicted for wire fraud. An FBI investigation revealed the company was simply buying decryption keys from attackers and reselling them to victims at a markup instead of performing legitimate recovery work. This case exposes how fraudulent intermediaries exploit desperate ransomware victims seeking help.",
+      "category": "Cybercrime",
+      "severity": "High",
+      "tags": [
+        "ransomware",
+        "wire-fraud",
+        "fbi-investigation",
+        "victim-exploitation",
+        "cybercrime"
+      ],
+      "whyItMatters": "This case highlights a critical vulnerability in the ransomware recovery ecosystem: desperate victims may turn to illegitimate services that claim expertise but actually facilitate attacker profits. It demonstrates that law enforcement is actively pursuing fraud within security services, and it warns organizations to verify the legitimacy and methods of any recovery service before engaging them du",
+      "image": null,
+      "processedAt": "2026-11-29T15:19:50.661579+00:00"
+    },
+    {
+      "id": "art-643f9d83",
+      "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
+      "source": "Krebs on Security",
+      "publishedDate": "2026-11-18",
+      "originalUrl": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
+      "summary": "A vulnerability in Optimizely, a popular website customization tool, allowed attackers to inject malware into at least 178 major websites including BBC, CNN, Equifax, Ledger, and Zoom over a 24-hour period. Visitors to these sites were exposed to data-stealing malicious software without their knowledge. The attack succeeded partly because many websites fail to properly control or verify the third-party content and tools they use.",
+      "category": "Vulnerabilities",
+      "severity": "Critical",
+      "tags": [
+        "third-party-compromise",
+        "malware-injection",
+        "supply-chain-attack",
+        "web-security",
+        "exploit"
+      ],
+      "whyItMatters": "This incident demonstrates how vulnerabilities in widely-used third-party services can instantly compromise hundreds of major websites and millions of users simultaneously. It highlights the critical importance of implementing strict security controls over external content and tools, as a single weak point in a popular service can become a vector for massive-scale attacks.",
+      "image": null,
+      "processedAt": "2026-11-29T15:19:53.188249+00:00"
+    },
+    {
+      "id": "art-f3f5dd37",
+      "title": "Who Runs the Ransomware Group Qilin?",
+      "source": "Krebs on Security",
+      "publishedDate": "2026-11-11",
+      "originalUrl": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/",
+      "summary": "Qilin has become the most prolific ransomware affiliate program globally, with over 365 victims reported in just three months. Security researchers have identified operational security mistakes made by Qilin's administrator that suggest he is a 36-year-old individual based in St. Petersburg, Russia. This discovery highlights how even sophisticated cybercriminals can leave digital traces that lead to their identification.",
+      "category": "Ransomware",
+      "severity": "Critical",
+      "tags": [
+        "ransomware",
+        "qilin",
+        "cybercrime",
+        "russian-threat-actor",
+        "affiliate-program",
+        "operational-security"
+      ],
+      "whyItMatters": "Understanding the leadership and operational patterns of Qilin is crucial for law enforcement and cybersecurity professionals working to disrupt one of the most active ransomware operations threatening organizations worldwide. Attribution of ransomware leaders strengthens international efforts to hold threat actors accountable and helps organizations better understand the threat landscape they fac",
+      "image": null,
+      "processedAt": "2026-11-29T15:19:56.017113+00:00"
+    },
+    {
+      "id": "art-ce070241",
+      "title": "Cyprus Becomes Espionage Target for Iranian Hackers",
+      "source": "Dark Reading",
+      "publishedDate": "2026-11-26",
+      "originalUrl": "https://www.darkreading.com/cyberattacks-data-breaches/cyprus-espionage-target-iranian-hackers",
+      "summary": "An Iranian hacking group called Volant Manticore has been discovered targeting organizations in Cyprus as part of an intelligence-gathering campaign for the Iranian government. This newly identified threat group represents a targeted espionage operation focused on a specific geographic region. The campaign highlights how nation-state actors use cyber operations to collect sensitive information from strategic locations.",
+      "category": "Cybercrime",
+      "severity": "High",
+      "tags": [
+        "iran-linked",
+        "espionage",
+        "nation-state",
+        "cyprus-targeted",
+        "intelligence-gathering",
+        "threat-group"
+      ],
+      "whyItMatters": "This discovery of a previously unknown Iranian threat group demonstrates that organizations in geopolitically sensitive regions face persistent nation-state-level threats. Cypriot businesses and government entities need to enhance their detection capabilities and threat intelligence sharing to defend against sophisticated state-sponsored actors. Understanding the tactics and targets of such groups",
+      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt08316e419aab95b8/6b071dfb870042f8e04904af/cyprus-tunart-GettyImages-961759390.jpg?width=720&quality=80&disable=upscale",
+      "processedAt": "2026-11-29T15:19:58.390385+00:00"
+    },
     {
       "id": "art-1a61e069",
       "title": "Ex-OpenAI Employee Accused of Bugging Company Offices Granted $1 Million Bail",
@@ -824,212 +1027,6 @@
       "whyItMatters": "Active exploitation of this vulnerability means attackers are actively compromising Drupal sites right now, making patching urgent for all site owners. A site takeover vulnerability gives attackers complete control, potentially leading to data theft, malware distribution, and loss of business continuity. This highlights why timely patching of content management systems is essential to prevent full",
       "image": null,
       "processedAt": "2026-11-27T16:25:09.071788+00:00"
-    },
-    {
-      "id": "art-3bc61d0f",
-      "title": "ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories",
-      "source": "The Hacker News",
-      "publishedDate": "2026-11-26",
-      "originalUrl": "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html",
-      "summary": "Security researchers have identified over 10 million NGINX services vulnerable to attack, while discovering more than 250 malicious browser extensions designed to deceive users. The article highlights how threats can hide in plain sight—websites and extensions may appear legitimate to their owners but function maliciously for regular users, and compromised login credentials are being exploited to gain unauthorized access.",
-      "category": "Vulnerabilities",
-      "severity": "Critical",
-      "tags": [
-        "nginx-vulnerable",
-        "malicious-extensions",
-        "credential-theft",
-        "web-services-at-risk",
-        "browser-security",
-        "account-compromise"
-      ],
-      "whyItMatters": "With 10 million NGINX instances at risk, a massive portion of the internet's web infrastructure faces potential compromise, affecting countless websites and applications. Malicious browser extensions represent a direct threat to end users, as they can steal data or credentials while appearing trustworthy, making this a widespread and difficult-to-detect attack vector that organizations and users m",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhlwb4cL2xbF38yynT-hp8rHaGntsYzuQwL4-68g3SxEW4Taw6_Kl4WFfL4CuNRNXGxO_KS9prZaqk0A6SA6fib3k8j9miTymP8PzABv9OA21eSDsRv1j9NEgbIEVMR7u1C7VmFyFxdBf0Zcj2sckIyHDkRSjm76oFMDd10drUHa1ctv6190vdYHhuVuRPk/s1600/thday.jpg",
-      "processedAt": "2026-11-27T01:12:00.675535+00:00"
-    },
-    {
-      "id": "art-a3071a35",
-      "title": "13 Malicious NuGet Packages Turn Fake .NET Job Assessments Into Malware Delivery Traps",
-      "source": "The Hacker News",
-      "publishedDate": "2026-11-26",
-      "originalUrl": "https://thehackernews.com/2026/11/13-malicious-nuget-packages-turn-fake.html",
-      "summary": "Researchers discovered 13 malicious NuGet packages that trick .NET developers into downloading malware by impersonating legitimate software libraries used for job assessments. These fake packages pretend to be common Windows UI controls like WinUI 3 and WPF button components, but actually deliver malicious code when developers build or run their projects. This attack demonstrates how supply chain threats exploit developers' trust in package repositories to distribute malware at scale.",
-      "category": "Malware",
-      "severity": "High",
-      "tags": [
-        "supply-chain-attack",
-        "nuget-packages",
-        "malware-delivery",
-        "dotnet-developers",
-        "trojanized-libraries",
-        "social-engineering"
-      ],
-      "whyItMatters": "This attack targets the software supply chain by poisoning a trusted package repository, putting thousands of developers at risk who unknowingly download these packages during routine development work. Developers need to be cautious about package sources and verify library authenticity, as malicious packages can compromise entire projects and potentially affect end-users. This highlights the criti",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjt0w3YJQrn6VoUVUTTj46NLfeL_JJE-sDoxKsuBe-_OxBtQ3iX8AZTZ1CEn39-N5TGKYd-0ZKdOT43UwAWUbpIXlFdDwhyphenhyphenEKpkQVVJYJVodQRHyz0pJeKEvJIJgUpAEQqXizajmrriq9Mj1aqioeK1Zug__X26Ra4HwzFg8ImTajGc6b7Ck9LW2OCIpPoa/s1600/dotnet.jpg",
-      "processedAt": "2026-11-27T01:12:03.988814+00:00"
-    },
-    {
-      "id": "art-a153ce4d",
-      "title": "Webworm Suspected of Modifying SoftEther VPN to Evade Detection and Hide Remote Access",
-      "source": "The Hacker News",
-      "publishedDate": "2026-11-23",
-      "originalUrl": "https://thehackernews.com/2026/11/webworm-suspected-of-modifying.html",
-      "summary": "A Chinese-linked hacking group called Webworm has been caught modifying SoftEther VPN software to sneak into networks without being detected by security tools. By disguising the malicious tool as legitimate network monitoring software, the attackers can establish hidden remote access to compromised systems while evading security defenses.",
-      "category": "Malware",
-      "severity": "High",
-      "tags": [
-        "advanced-persistent-threat",
-        "vpn-abuse",
-        "evasion-tactics",
-        "remote-access",
-        "nation-state",
-        "softether"
-      ],
-      "whyItMatters": "This demonstrates how threat actors modify legitimate open-source tools to bypass security defenses and maintain persistent access to networks, making detection significantly harder for defenders. Organizations using SoftEther VPN or similar legitimate tools need to monitor for suspicious modifications and implement behavioral security controls beyond signature-based detection.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi9_mXkFA2_QQWa_ajcGxgoc3rSAfxGJqP-uIREqPGAfJGM7D7-mLrjwSE_F1egX-pwVRvMRinRGs4QbcBE1yJrmHFw4Fa_ILg6ZuTIOy1bf86-wPQ-Zgsqa-6hqdBapRROk97rOeT-Vfa002vHuWF6fCSE1KPttjswyjUeBxjrJzrmVU9KY724e75Giq1T/s1600/chinese-malware.jpg",
-      "processedAt": "2026-11-27T01:12:06.491473+00:00"
-    },
-    {
-      "id": "art-7b7009a0",
-      "title": "⚡ Weekly Recap: VMware 0-Day, Java4Shell, NGINX2Root, Ruby2Shell, and a Whole Lot of Shell Trouble",
-      "source": "The Hacker News",
-      "publishedDate": "2026-11-23",
-      "originalUrl": "https://thehackernews.com/2026/11/weekly-recap-vmware-0-day-java4shell.html",
-      "summary": "This week's cybersecurity news highlights a cascade of critical vulnerabilities including VMware zero-days, Java4Shell, NGINX2Root, and Ruby2Shell exploits. The article emphasizes how attackers exploit seemingly minor security gaps—like stolen keys or trusted access—to chain multiple attacks together and cause widespread damage. These incidents demonstrate how interconnected systems can amplify a single vulnerability into a major breach affecting multiple targets and tools people depend on daily.",
-      "category": "Zero-Day Exploits",
-      "severity": "Critical",
-      "tags": [
-        "zero-day",
-        "vmware",
-        "java4shell",
-        "nginx",
-        "ruby",
-        "privilege-escalation"
-      ],
-      "whyItMatters": "Multiple zero-day vulnerabilities being actively exploited in widely-used software (VMware, Java, NGINX, Ruby) pose an immediate threat to organizations globally. The article's emphasis on chained attacks—where one compromise leads to another—shows how attackers can rapidly escalate from initial access to full system compromise, making immediate patching and monitoring critical for any organizatio",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiBkXdg7nYK3nVTpBuC9FL7mGBvzvUxU0VxYplArVFYSTg2d_6tFITemHBYRAOD29pVBKzfo2aZ9Jsy8avRdACCMqrVdlEER0zn2xIWDBdswcH_nZpnJYkfORK6CEaWwX3f-B8AvkUqbR2TLNa7odUG4PFu1uTk_cwsUt8DPGJBSjjF2wd8VPIa5ATJ4fo3/s1600/crecap.jpg",
-      "processedAt": "2026-11-27T01:12:09.328482+00:00"
-    },
-    {
-      "id": "art-abf3bc5c",
-      "title": "Critical binary-parser Flaw Enables JavaScript Injection via Malicious Parser Definitions",
-      "source": "The Hacker News",
-      "publishedDate": "2026-11-23",
-      "originalUrl": "https://thehackernews.com/2026/11/critical-binary-parser-flaw-enables.html",
-      "summary": "A critical vulnerability has been discovered in the binary-parser library that allows attackers to inject and execute malicious code if they can control the parser definitions. The flaw affects versions before 2.3.1 and has been assigned a high severity rating, requiring immediate patching for systems using this library.",
-      "category": "Vulnerabilities",
-      "severity": "Critical",
-      "tags": [
-        "code-injection",
-        "binary-parser",
-        "cve-2026-134814",
-        "arbitrary-code-execution",
-        "patch-urgent"
-      ],
-      "whyItMatters": "This vulnerability poses an immediate threat to any application using the vulnerable binary-parser library, as attackers with control over parser definitions can run arbitrary code. Organizations need to identify affected systems and apply version 2.3.1 or later promptly to prevent exploitation.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjJ_LYD1NyoPDf8MFXggODpgd2hvazxjShSZltgrLUVic7V-ZIQSjXIzFrkUx0FNoUjlxlIYocEd1AZwGx66uqGWEUyd1TMSlDmxUu8M_r6jdYkmWDZjbszL2WsK7LJzrwI-NgsI7EaLe9WkLwNLGKj8ww3tTOY4X4JPug3RWQqoypUiEpZjVXgBhhcLuZG/s1600/js-cve.jpg",
-      "processedAt": "2026-11-27T01:12:11.620633+00:00"
-    },
-    {
-      "id": "art-e29966ea",
-      "title": "OpenAI warns GPT-6.2 Astra will hit usage limits 40% faster because it fixed a bug",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-11-26",
-      "originalUrl": "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug/",
-      "summary": "OpenAI fixed a bug in GPT-6.2 Astra that was incorrectly reducing usage counts, meaning users will now consume their API limits 40% faster than they previously experienced. This correction aligns actual usage tracking with what customers are actually using, eliminating the artificial discount that was masking true consumption rates. Users relying on GPT-6.2 Astra need to adjust their usage patterns or budget allocations to account for this change.",
-      "category": "Cloud Security",
-      "severity": "Medium",
-      "tags": [
-        "api-usage",
-        "cloud-services",
-        "openai-gpt",
-        "usage-limits",
-        "billing-impact"
-      ],
-      "whyItMatters": "This impacts organizations relying on GPT-6.2 Astra by suddenly increasing their effective consumption rates and costs without changing actual behavior, requiring immediate budget reviews and usage optimization. Accurate billing and usage tracking are critical security and compliance concerns for enterprises managing cloud-based AI services.",
-      "image": null,
-      "processedAt": "2026-11-27T01:12:14.620674+00:00"
-    },
-    {
-      "id": "art-4ed3b0d5",
-      "title": "NordVPN Black Friday Deal: Get 78% off VPN plans in 2026",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-11-26",
-      "originalUrl": "https://www.bleepingcomputer.com/news/security/nordvpn-black-friday-deal-get-78-percent-off-vpn-plans-in-2026/",
-      "summary": "NordVPN is running a Black Friday and Cyber Monday promotion in 2026 that provides substantial discounts of up to 78% on their VPN subscription plans, along with three additional months of service included. This deal allows users to protect their online privacy and secure their internet connections at a significantly reduced cost during the major shopping season.",
-      "category": "Privacy",
-      "severity": "Low",
-      "tags": [
-        "vpn",
-        "privacy-protection",
-        "cyber-monday",
-        "black-friday",
-        "online-security"
-      ],
-      "whyItMatters": "While this is a promotional article rather than a threat advisory, it highlights the importance of VPN adoption for personal cybersecurity and privacy protection. Using a reputable VPN service is a practical privacy measure that helps users protect sensitive data from interception on public networks and maintain anonymous browsing habits.",
-      "image": null,
-      "processedAt": "2026-11-27T01:12:16.978527+00:00"
-    },
-    {
-      "id": "art-a8163678",
-      "title": "Fake paid expert interviews impersonate brands to steal Google logins",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-11-26",
-      "originalUrl": "https://www.bleepingcomputer.com/news/apple/fake-paid-expert-interviews-impersonate-brands-to-steal-google-logins/",
-      "summary": "A phishing campaign called 'GoodGuys' tricks employees by pretending to be major companies like Google, Nvidia, Accenture, and SpaceX. The scammers send fake invitations to paid expert interviews and webinars to convince people to give up their corporate Google and Okta login credentials. This type of attack is dangerous because it targets multiple high-profile organizations and exploits people's trust in well-known brands.",
-      "category": "Phishing",
-      "severity": "High",
-      "tags": [
-        "phishing-campaign",
-        "credential-theft",
-        "social-engineering",
-        "brand-impersonation",
-        "okta-google-targeting"
-      ],
-      "whyItMatters": "This campaign demonstrates how attackers exploit brand trust and the appeal of professional networking opportunities to harvest corporate credentials at scale. Compromised Google and Okta accounts provide attackers with legitimate access to enterprise systems, potentially leading to data theft, lateral movement, and further attacks without triggering typical security alerts.",
-      "image": null,
-      "processedAt": "2026-11-27T01:12:19.664593+00:00"
-    },
-    {
-      "id": "art-c29751e7",
-      "title": "Microsoft Fixes Nearly 1,100 Security Vulnerabilities",
-      "source": "Krebs on Security",
-      "publishedDate": "2026-11-10",
-      "originalUrl": "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/",
-      "summary": "Microsoft released patches for nearly 1,100 security vulnerabilities across its Windows operating systems and software during this month's Patch Tuesday update. The release addresses 63 critical flaws, including a previously unknown zero-day vulnerability in Microsoft Outlook. This large patch cycle highlights the ongoing need for users to keep their systems updated, as other major software companies like Adobe, Apple, Google, and Mozilla also released security updates simultaneously.",
-      "category": "Patching and Updates",
-      "severity": "Critical",
-      "tags": [
-        "patch-tuesday",
-        "zero-day",
-        "microsoft-outlook",
-        "windows-security",
-        "critical-vulnerabilities",
-        "security-updates"
-      ],
-      "whyItMatters": "This mass patch release addresses critical vulnerabilities that attackers could actively exploit to compromise systems, making immediate patching essential for organizations and users. The inclusion of a zero-day in Outlook—a widely-used email client—poses particular risk since attackers may already be aware of and exploiting this flaw. Delaying these updates significantly increases the likelihood",
-      "image": null,
-      "processedAt": "2026-11-27T01:12:22.774265+00:00"
-    },
-    {
-      "id": "art-047bca6f",
-      "title": "Want to Rent an Internet Address at the White House?",
-      "source": "Krebs on Security",
-      "publishedDate": "2026-11-05",
-      "originalUrl": "https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/",
-      "summary": "White House staff members are reportedly using computers and mobile devices with residential proxy services enabled, which allows their internet addresses to be rented out to others. This creates a significant security risk, especially since one of these proxy services is operated by a Russian company with a history of involvement in cyberattacks on U.S. election systems. The practice essentially gives outsiders potential access to or the ability to route traffic through devices connected to sensitive government networks.",
-      "category": "Network Security",
-      "severity": "Critical",
-      "tags": [
-        "proxy-service",
-        "white-house",
-        "network-compromise",
-        "russian-threat",
-        "insider-risk",
-        "election-security"
-      ],
-      "whyItMatters": "This situation represents a critical vulnerability at one of the world's most sensitive institutions, potentially allowing malicious actors to compromise government networks, intercept communications, or launch attacks through trusted infrastructure. The involvement of Russian-linked entities with a track record of election interference amplifies national security concerns. Organizations must audi",
-      "image": null,
-      "processedAt": "2026-11-27T01:12:25.932135+00:00"
     }
   ]
 }
