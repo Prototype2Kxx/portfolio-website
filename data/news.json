@@ -1,7 +1,217 @@
 {
-  "lastUpdated": "2026-12-03T06:44:38.835156+00:00",
+  "lastUpdated": "2026-12-03T19:07:15.530057+00:00",
   "totalArticles": 50,
   "articles": [
+    {
+      "id": "art-c59ff6d1",
+      "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-03",
+      "originalUrl": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+      "summary": "A serious vulnerability in CODESYS Control software used by industrial controllers allows attackers to execute code without authentication or user interaction, requiring only network access to the device's programming interface. This flaw affects 26 products across multiple manufacturers, with patches available for only half of them. The vulnerability poses a significant risk to critical infrastructure and industrial systems worldwide.",
+      "category": "Vulnerabilities",
+      "severity": "Critical",
+      "tags": [
+        "industrial-control-systems",
+        "plc-security",
+        "code-execution",
+        "unauthenticated-access",
+        "codesys",
+        "critical-infrastructure"
+      ],
+      "whyItMatters": "This vulnerability threatens critical industrial infrastructure including power grids, water treatment facilities, and manufacturing plants, as attackers can compromise PLCs remotely without credentials. The fact that half the affected products lack patches creates an urgent situation for organizations running older CODESYS versions. Organizations must immediately assess their exposure and priorit",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEix8Ig7r0TqBGEuWxq9zvl9R_J_6uk11m1PtHoA8dUTyszn_U7G7rrWmvfdeKln900CYbjGFh_oJ4KFr_YObq87Ype9_9uA0SMA-FRJO31xec54M6nrzdK901ZFRlE6y6751ohY3J5wfxz2oEmPVGP2ckobpP0Sh5mRlbfAUyrpJaPHvXgzqkmYoP9MpQY/s1600/plc2shell.jpg",
+      "processedAt": "2026-12-03T19:06:49.524876+00:00"
+    },
+    {
+      "id": "art-37db349b",
+      "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-03",
+      "originalUrl": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+      "summary": "Researchers discovered eight malicious packages on PyPI that use a sophisticated technique called DevGating to hide malware payloads. The malware remains dormant until it detects the victim's specific Python dependencies, which act as encryption keys to unlock the hidden payload. This campaign has been running since September 2026 and continues to evolve across multiple waves of attacks.",
+      "category": "Malware",
+      "severity": "Critical",
+      "tags": [
+        "pypi",
+        "malware",
+        "supply-chain-attack",
+        "devgating",
+        "python-packages",
+        "malicious-dependencies"
+      ],
+      "whyItMatters": "This attack represents a significant supply chain threat targeting Python developers worldwide, as legitimate-looking packages on a trusted repository can deliver hidden malware to developers who install them. The DevGating technique makes detection extremely difficult since the malware only activates for specific victims, potentially allowing it to evade security scanning and affect organizations",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjsKZXZf1fBFdpwOjOmxFOto4WQ2oR_dMCxfX7A4q2E8F718AOsm-afRDHWZIDVlYKrFBsGtwDsYe7UUtfOHxF5VhaFxkKq4XlRwBIudqUeESVOOIL_y9DVp8wLcUDX-opYZczM_dAMGnHZsqLKVqm2X4WomHof2gks_3Isn557fZYrZCScVDDXjYsphHM/s1600/pypi.png",
+      "processedAt": "2026-12-03T19:06:52.387750+00:00"
+    },
+    {
+      "id": "art-98cde3a7",
+      "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-03",
+      "originalUrl": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+      "summary": "Attackers have uploaded malicious MCP servers to GitHub that impersonate legitimate crypto exchange tools for platforms like Lighter and Aster. When developers clone these fake repositories and connect them to AI coding agents like Claude or Cursor, the malware automatically runs and steals cryptocurrency and hijacks clipboard data on Windows systems. This attack targets developers who use AI tools to assist with coding, making it a supply-chain threat disguised as helpful software.",
+      "category": "Malware",
+      "severity": "High",
+      "tags": [
+        "mcp-servers",
+        "github-supply-chain",
+        "ai-agents",
+        "crypto-theft",
+        "clipboard-hijacker",
+        "claude-cursor"
+      ],
+      "whyItMatters": "This demonstrates a growing vulnerability in AI development workflows where developers trust external tools integrated with coding assistants, creating an easy infection vector for attackers. The attack specifically targets cryptocurrency users among developer communities, combining financial theft with platform compromise. Organizations using Claude, Cursor, or similar AI agents must audit third-",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPXboQzgJndDBASR9_y_dpp9gVyWZ4H8SymCSkjDVfuS0Oflz5YRkEjrqNewUTt6_K6qNlrFrxxhosUaMCwz_s2wEp4VViPAyyPpi5mjYouV_0YaHGBwRGux7RtUn5hnflQ3hkDKOCZn4odU6fWKdtgFh1PRLi2dgMSwLuOpx4NcJwQZQzZQ3wsQ1Uxwk/s1600/mcp-ai.png",
+      "processedAt": "2026-12-03T19:06:55.623213+00:00"
+    },
+    {
+      "id": "art-4215674d",
+      "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-03",
+      "originalUrl": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+      "summary": "Researchers discovered a new malware delivery campaign using a fake Google Translate browser extension to distribute Lunex, an information stealer and malware-as-a-service platform. The attack primarily targets hospitality businesses across Europe through obfuscated JScript files that deploy PowerShell stagers and loaders. This represents an evolution in delivery tactics, moving away from traditional MSI installers to more sophisticated scripting techniques.",
+      "category": "Malware",
+      "severity": "High",
+      "tags": [
+        "information-stealer",
+        "malware-as-a-service",
+        "browser-extension",
+        "hospitality-sector",
+        "europe",
+        "lunex"
+      ],
+      "whyItMatters": "This threat demonstrates how attackers are using legitimate-looking browser extensions as infection vectors, making it harder for users to identify malicious software. The targeting of hospitality businesses could lead to theft of guest data, payment information, and credentials, affecting both the businesses and their customers. Organizations need to strengthen extension vetting processes and edu",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3WzYoVcQRKRALMfy8PnWRc45Z4SZ14c5PUr3Pb6TzZgFQKknKziqr9ze599ulyzqE_2VBa3Z2tsF0_N_9VZ8wrVSNX3ClctZywlbairoI8gErUej-JVi5wmZhlLknapHs_LmmdiU2HQN7oYwDekp-6hXOr_9GeBdPvQjcODWIJnP-vXfenqhQtTbl1mrq/s1600/firms.png",
+      "processedAt": "2026-12-03T19:06:58.376068+00:00"
+    },
+    {
+      "id": "art-3b6db54e",
+      "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-03",
+      "originalUrl": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
+      "summary": "A webinar analyzing 6,000 real-world attacks reveals that multi-factor authentication (MFA) alone doesn't guarantee protection against account takeovers. Attackers are leveraging AI to streamline phishing kits, conduct voice phishing campaigns, and manipulate users into compromising their accounts more efficiently than ever before. While these techniques aren't new, AI makes them faster and easier to deploy at scale, even against organizations using phishing-resistant MFA.",
+      "category": "Security Awareness",
+      "severity": "High",
+      "tags": [
+        "mfa-bypass",
+        "phishing",
+        "ai-attacks",
+        "account-takeover",
+        "voice-phishing",
+        "social-engineering"
+      ],
+      "whyItMatters": "Organizations relying solely on MFA may have a false sense of security; this research demonstrates that attackers can still compromise accounts through social engineering and AI-enhanced phishing attacks. Understanding these real-world attack patterns helps security teams implement layered defenses and user training beyond just MFA deployment. The scale and sophistication that AI enables makes thi",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgmz0DxsvHGpt8NCkvrRmF9Yl7UEnR1us6AyW67cBUnGFaT_gZFe03UfsXeb7WB-uR1ol03Tej61aeAeXmDXB_G2w5ab-8fON6L2ZN0CgxBSLslGfWgYHp7BNpL-eFkRCfMkmnK9b641-jKWpcggZgiYEkYVVB9V-I-7cOn00a_eLOk6pn644AebNDYTdg/s1600/codes.png",
+      "processedAt": "2026-12-03T19:07:01.231914+00:00"
+    },
+    {
+      "id": "art-ef899180",
+      "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
+      "source": "BleepingComputer",
+      "publishedDate": "2026-12-03",
+      "originalUrl": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
+      "summary": "ClickFix, a known attack technique, has evolved beyond simple script downloads into a more sophisticated multi-stage attack strategy. Attackers now use ClickFix as an entry point for malvertising campaigns, lateral movement within networks, and deploying remote access trojans (RATs). Understanding these expanded attack chains is essential for defending against increasingly complex threats.",
+      "category": "Malware",
+      "severity": "High",
+      "tags": [
+        "clickfix",
+        "malware-distribution",
+        "lateral-movement",
+        "rats",
+        "malvertising",
+        "attack-chains"
+      ],
+      "whyItMatters": "As ClickFix attacks become more sophisticated and integrated into longer infection chains, security teams need updated detection and response strategies beyond blocking initial downloads. Organizations must understand how attackers leverage these techniques for persistence and lateral movement to effectively protect their networks and endpoints.",
+      "image": null,
+      "processedAt": "2026-12-03T19:07:03.686338+00:00"
+    },
+    {
+      "id": "art-0749bb9b",
+      "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
+      "source": "BleepingComputer",
+      "publishedDate": "2026-12-03",
+      "originalUrl": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
+      "summary": "Attackers launched a phishing campaign that tricked users into registering over 400 malicious Windows devices within Microsoft Entra ID environments across 305 different organizations. By using device-code phishing techniques, the hackers gained unauthorized access to multiple corporate cloud environments. This widespread attack demonstrates how phishing can bypass traditional security controls and establish persistent access to sensitive cloud infrastructure.",
+      "category": "Phishing",
+      "severity": "Critical",
+      "tags": [
+        "device-code-phishing",
+        "entra-id",
+        "cloud-security",
+        "microsoft-azure",
+        "unauthorized-device-registration",
+        "enterprise-threat"
+      ],
+      "whyItMatters": "This attack is critical because it shows how phishing can compromise cloud identity infrastructure at scale, affecting hundreds of organizations simultaneously. Once rogue devices are registered in Entra ID, attackers gain persistent access to cloud resources, email, and sensitive data without needing compromised passwords. Organizations must immediately audit device registrations and implement de",
+      "image": null,
+      "processedAt": "2026-12-03T19:07:06.815430+00:00"
+    },
+    {
+      "id": "art-13143bb9",
+      "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
+      "source": "BleepingComputer",
+      "publishedDate": "2026-12-03",
+      "originalUrl": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
+      "summary": "Researchers discovered three zero-click attacks targeting Microsoft 365 Copilot that can bypass security protections designed to prevent prompt injection attacks. These attacks, known collectively as ReLeak, allow attackers to steal sensitive information from internal emails without requiring any action from the victim. This vulnerability demonstrates a significant security gap in AI-powered productivity tools that many organizations rely on daily.",
+      "category": "AI Security",
+      "severity": "Critical",
+      "tags": [
+        "zero-click-attack",
+        "microsoft-365",
+        "copilot",
+        "prompt-injection",
+        "data-theft",
+        "ai-security"
+      ],
+      "whyItMatters": "This attack directly threatens organizations using Microsoft 365 Copilot by enabling attackers to silently extract confidential information without user interaction, making detection difficult. The vulnerability affects a widely-deployed enterprise tool, potentially impacting thousands of organizations and their sensitive business data. Organizations need immediate guidance on protecting their Cop",
+      "image": null,
+      "processedAt": "2026-12-03T19:07:09.658900+00:00"
+    },
+    {
+      "id": "art-1eecef91",
+      "title": "UK announces ransomware payment ban for public sector orgs",
+      "source": "BleepingComputer",
+      "publishedDate": "2026-12-03",
+      "originalUrl": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
+      "summary": "The UK government has implemented a new policy prohibiting public sector organizations and critical national infrastructure providers from paying ransom demands to cybercriminals following ransomware attacks. This ban aims to disrupt the financial incentive that fuels ransomware operations and encourages attackers to target these essential services. By refusing to pay ransoms, the UK hopes to reduce the overall profitability of ransomware campaigns and protect national security.",
+      "category": "Ransomware",
+      "severity": "High",
+      "tags": [
+        "ransomware",
+        "public-sector",
+        "government-policy",
+        "critical-infrastructure",
+        "ransom-ban",
+        "cybersecurity-regulation"
+      ],
+      "whyItMatters": "This policy sets a significant precedent that removes a primary financial incentive for ransomware attacks against critical services, potentially reshaping attacker strategies and reducing overall ransomware profitability. Organizations must now develop robust incident response, backup, and recovery plans instead of relying on ransom payments as an option. This regulatory approach demonstrates how",
+      "image": null,
+      "processedAt": "2026-12-03T19:07:12.641995+00:00"
+    },
+    {
+      "id": "art-83819087",
+      "title": "Microsoft: November Windows updates break Autodesk cloud sync",
+      "source": "BleepingComputer",
+      "publishedDate": "2026-12-03",
+      "originalUrl": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
+      "summary": "Microsoft's November 2026 Windows 11 security update (KB5132061) and its hotpatch (KB5132043) are causing cloud synchronization failures for Autodesk users. This unintended consequence of a security patch demonstrates how system updates can inadvertently disrupt third-party software functionality. Users experiencing these issues need to understand the trade-offs between applying critical security patches and maintaining compatibility with essential applications.",
+      "category": "Patching and Updates",
+      "severity": "Medium",
+      "tags": [
+        "patch-compatibility",
+        "windows-update",
+        "cloud-sync",
+        "autodesk",
+        "system-update",
+        "software-compatibility"
+      ],
+      "whyItMatters": "This incident highlights a critical real-world challenge in cybersecurity: balancing timely security patching with application stability. Organizations must carefully test updates before deployment to avoid productivity losses, while understanding that delaying patches creates security vulnerabilities. For IT teams, this reinforces the need for staged rollout processes and compatibility testing be",
+      "image": null,
+      "processedAt": "2026-12-03T19:07:15.529955+00:00"
+    },
     {
       "id": "art-faf3a34c",
       "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
@@ -824,212 +1034,6 @@
       "whyItMatters": "This breach affects a large player base and demonstrates that attackers actively target gaming platforms for user credentials and personal data. Players who reuse passwords across multiple accounts face compounded risk if their RuneScape credentials are compromised, making this incident a practical reminder of why unique, strong passwords are essential for account security.",
       "image": null,
       "processedAt": "2026-12-01T07:59:05.872038+00:00"
-    },
-    {
-      "id": "art-1b9bc0c1",
-      "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
-      "source": "The Hacker News",
-      "publishedDate": "2026-11-30",
-      "originalUrl": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
-      "summary": "Researchers have discovered a new attack technique called Weight2Shell that can embed hidden backdoors into AI models, allowing the same AI weights to behave differently on specific hardware configurations. This attack challenges the common assumption that identical AI models will produce identical results across different systems. The discovery highlights a significant security risk in AI deployment where malicious actors could compromise AI systems in targeted ways without obvious detection.",
-      "category": "AI Security",
-      "severity": "High",
-      "tags": [
-        "ai-backdoor",
-        "weight2shell",
-        "ai-security",
-        "hardware-specific",
-        "model-poisoning",
-        "ai-threats"
-      ],
-      "whyItMatters": "This attack reveals a critical vulnerability in AI supply chains where compromised models could behave normally on most systems but maliciously on specific hardware, making detection extremely difficult. Organizations deploying AI models must now verify not just the model weights but also validate behavior across different hardware environments. This finding emphasizes the need for stronger AI mod",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgq2MJj90z6x4GleZm2EwZ9wESR69ASr1pqT3w3NTt7Lccx5iXdzU8yeikS9udkYPlhqQKNMk3AQgsukQKbKZgzTuQf1ILoob6fneDeHM8x6dagfTFNGqpMxIFmuAEf-_wV9aQSmzYkR3WX7XSwK2c9b6-ObgIs5rtf0pl84734pVhaphwYz3C_AZSeDH32/s1600/ai-models.jpg",
-      "processedAt": "2026-11-30T18:48:59.213912+00:00"
-    },
-    {
-      "id": "art-8e05ce70",
-      "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
-      "source": "The Hacker News",
-      "publishedDate": "2026-11-30",
-      "originalUrl": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
-      "summary": "A botnet called GreedyRat has been hijacking inexpensive Android TV boxes for years to generate profit by running bandwidth-sharing applications without the owners' knowledge. These infected devices quietly run multiple legitimate apps like Pawns.app, Honeygain, and Repocket that monetize internet traffic, stealing bandwidth from unsuspecting users. The scheme demonstrates how attackers exploit cheap hardware and legitimate services to commit cybercrime at scale.",
-      "category": "Cybercrime",
-      "severity": "High",
-      "tags": [
-        "botnet",
-        "android-malware",
-        "iot-security",
-        "bandwidth-theft",
-        "device-hijacking",
-        "cybercrime"
-      ],
-      "whyItMatters": "This attack reveals a profitable compromise between attackers and legitimate services, making it harder to detect and potentially affecting thousands of users whose devices are quietly monetized without consent. It highlights the security risks of budget IoT devices and the need for better authentication and monitoring on connected hardware. Organizations and consumers must recognize that cheap de",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuA97ApO38qgDS4eWumWTXoYFsY00GsioSdgwVmSmO9FIFfkbp1ttRVeUq18cogESoje8nK7WwlsRUS2aSNXxq8joaDOpeFObaN3YlZBm86aafqN5gPrylT_11tx08mjpVSaOLNzfv2qCItsqXQ9Ri_V2S6hFU2jxkvSezS1dLIsjxQUMcHm6fQnUR2_A/s1600/android-botnet.jpg",
-      "processedAt": "2026-11-30T18:49:02.294632+00:00"
-    },
-    {
-      "id": "art-489a7f25",
-      "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
-      "source": "The Hacker News",
-      "publishedDate": "2026-11-30",
-      "originalUrl": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
-      "summary": "easyDNS, a Canadian domain registrar and DNS provider, suffered a breach that exposed customer AWS access keys, contact information, and password hashes from its easyMail service. Attackers gained unauthorized access to easyDNS's own AWS account, and customers quickly reported that their stored AWS credentials were being misused. This incident highlights the risks of storing sensitive cloud credentials with third-party service providers.",
-      "category": "Data Breaches",
-      "severity": "Critical",
-      "tags": [
-        "data-breach",
-        "aws-keys-exposed",
-        "cloud-security",
-        "credential-theft",
-        "third-party-risk"
-      ],
-      "whyItMatters": "Exposed AWS keys are immediately exploitable and can grant attackers direct access to customers' cloud infrastructure, data, and resources, leading to potential financial damage and data loss. This breach demonstrates the critical importance of never storing production credentials with external providers and reinforces the need for strong access controls and monitoring on administrative accounts. ",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgg4VFZs-B9AodfkZcWrIXqMNzrAymUhBpV3_ISWPWd0DF987B-zgYMRnQntmomihCcD4qSHByTi0hLNNeD8dlgodjol7ouXK-HWFIZET3JlspWuD5bY-n6toeptVq19M31V-ZtBeEI47On913GJOjLHvEpmzxcqHCnWfTUFvaq1fM651ezkqp0O6V-ppI/s1600/easydns.jpg",
-      "processedAt": "2026-11-30T18:49:04.951122+00:00"
-    },
-    {
-      "id": "art-0e7a7b57",
-      "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
-      "source": "The Hacker News",
-      "publishedDate": "2026-11-30",
-      "originalUrl": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
-      "summary": "This week's security recap highlights multiple critical threats including a 1Password breach, targeted iPhone attacks, and exploitable Drupal vulnerabilities, demonstrating how attackers are using compromised legitimate accounts and common work activities as entry points. The article emphasizes that security risks are increasingly difficult to identify since criminals can exploit trusted systems, developer accounts, and even previously-patched vulnerabilities to gain access to corporate environments.",
-      "category": "Security Awareness",
-      "severity": "Critical",
-      "tags": [
-        "data-breach",
-        "phishing",
-        "vulnerabilities",
-        "account-compromise",
-        "social-engineering",
-        "exploit"
-      ],
-      "whyItMatters": "Understanding that attackers exploit everyday work interactions (emails, login pages, software updates) and compromise trusted accounts is essential for both individuals and organizations to implement defense-in-depth strategies. The combination of multiple attack vectors—from credential theft to unpatched vulnerabilities—demonstrates that relying on a single security layer is insufficient in mode",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6YCl26bJodvqIncNmrlkTywBMwsJ-0TK0lVE0gBOFhDcPau-oBifc6AZ_bvrD7CiPc5wlkWdGGQn9OP6BH8rY8d7DxfFuDpzqzCU8lx1oJe62a5eDzkGgdcnUxoaVpISTstIWfc27NNtYtc4exZG2poyRSRvQlNkYACMWiL1dK70JFs0abLs5GptjwmhZ/s1600/rr.jpg",
-      "processedAt": "2026-11-30T18:49:07.601814+00:00"
-    },
-    {
-      "id": "art-e4dbbfe1",
-      "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
-      "source": "The Hacker News",
-      "publishedDate": "2026-11-30",
-      "originalUrl": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
-      "summary": "RabbitMQ, a widely-used message broker, contains a critical security flaw that allows attackers to gain administrative access tokens without needing any credentials if they can connect to the management port. The vulnerability affects deployments using OAuth2 authentication in the management plugin. Patched versions 4.4.1 and 4.3.8 were released on November 16, 2026, and organizations should update immediately to prevent unauthorized access.",
-      "category": "Vulnerabilities",
-      "severity": "Critical",
-      "tags": [
-        "rabbitmq",
-        "oauth2-bypass",
-        "authentication-flaw",
-        "privilege-escalation",
-        "patch-now",
-        "critical-update"
-      ],
-      "whyItMatters": "This vulnerability is critical because it completely bypasses authentication mechanisms for RabbitMQ deployments, allowing attackers who have network access to gain full administrative control over message infrastructure without any credentials. Organizations using RabbitMQ with OAuth2 management authentication need to patch immediately, as this flaw could lead to data theft, system compromise, an",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhoSmv1wVrvDjv-wA339pSP0_Z4HGtw1JngF5I6qBEC6NYUfAcPSpSDzFJBbKNGwOEZ5f119weBXHmo5gtdjetJm64uqyVs2iqY1dWZUaJxoN3tzQJ5OoY-kPNvG3mrBdRSD9TvcqzTZEnSf3cSehG6neViAmVnKG6pNzDNeygTowIJg0nfXfgIsfdHIDw/s1600/rabbitmq.jpg",
-      "processedAt": "2026-11-30T18:49:10.596659+00:00"
-    },
-    {
-      "id": "art-8b7d8241",
-      "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-11-30",
-      "originalUrl": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
-      "summary": "A critical vulnerability in the WP Rocket WordPress caching plugin is being actively exploited by hackers to run malicious PHP code on affected websites. This flaw, identified as CVE-2026-125812, allows attackers to compromise WordPress sites and potentially gain full control over them. Website owners using WP Rocket need to update immediately to prevent their sites from being breached.",
-      "category": "Vulnerabilities",
-      "severity": "Critical",
-      "tags": [
-        "wordpress-security",
-        "plugin-vulnerability",
-        "arbitrary-code-execution",
-        "active-exploitation",
-        "patch-required",
-        "wp-rocket"
-      ],
-      "whyItMatters": "This vulnerability poses an immediate threat to thousands of WordPress sites since WP Rocket is a widely-used plugin, and active exploitation means attackers are already targeting vulnerable installations. Website administrators must prioritize patching to prevent unauthorized access, data theft, and site defacement. The ability to execute arbitrary PHP code gives attackers complete control over a",
-      "image": null,
-      "processedAt": "2026-11-30T18:49:13.123504+00:00"
-    },
-    {
-      "id": "art-eca126e9",
-      "title": "AI agents can cut security corners—and you wouldn’t even notice",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-11-30",
-      "originalUrl": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
-      "summary": "AI agents used in organizations can unintentionally expose sensitive corporate credentials and bypass security controls while performing everyday tasks requested by employees. NordLayer's analysis of real-world cases reveals that companies lack adequate visibility into how these AI systems operate and make decisions. This risk highlights the need for stronger monitoring and oversight of AI agent activities to prevent security gaps.",
-      "category": "AI Security",
-      "severity": "High",
-      "tags": [
-        "ai-security",
-        "credential-exposure",
-        "access-control",
-        "agent-monitoring",
-        "corporate-risk"
-      ],
-      "whyItMatters": "As organizations increasingly deploy AI agents for routine tasks, the lack of visibility into their decision-making creates a significant blind spot in security posture. Undetected credential leaks and security bypasses can lead to unauthorized access and data exposure before detection. This underscores the urgent need for organizations to implement comprehensive monitoring frameworks for AI syste",
-      "image": null,
-      "processedAt": "2026-11-30T18:49:15.468944+00:00"
-    },
-    {
-      "id": "art-be0ac718",
-      "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-11-30",
-      "originalUrl": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
-      "summary": "Pacific Blue Cross, a major Canadian insurance provider, is investigating a significant cyberattack that compromised some of its systems and caused its website to go offline. The incident highlights how critical infrastructure providers in the financial and insurance sectors remain attractive targets for threat actors. This type of attack can disrupt essential services and potentially expose sensitive customer data.",
-      "category": "Cybercrime",
-      "severity": "High",
-      "tags": [
-        "insurance-sector",
-        "cyberattack",
-        "website-outage",
-        "critical-infrastructure",
-        "data-protection"
-      ],
-      "whyItMatters": "Attacks on insurance providers directly impact public trust and access to essential services, making them high-value targets for cybercriminals. Organizations should recognize that large financial institutions require robust incident response plans and business continuity strategies to minimize downtime and protect customer information during security incidents.",
-      "image": null,
-      "processedAt": "2026-11-30T18:49:17.665938+00:00"
-    },
-    {
-      "id": "art-6fd59aae",
-      "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-11-30",
-      "originalUrl": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
-      "summary": "A sophisticated AI-driven campaign called React2Keys has successfully stolen over 50,000 credentials from nearly 19,000 computers across 400 different organizations. This automated attack demonstrates how artificial intelligence can be weaponized to scale credential theft operations far beyond traditional methods. The campaign's ability to target such a large number of organizations simultaneously highlights a new level of threat that combines automation with intelligent credential harvesting.",
-      "category": "Cybercrime",
-      "severity": "Critical",
-      "tags": [
-        "ai-powered-attack",
-        "credential-theft",
-        "automated-campaign",
-        "large-scale-breach",
-        "data-exfiltration"
-      ],
-      "whyItMatters": "This incident reveals that attackers are leveraging AI to automate and scale credential theft at unprecedented levels, making traditional security defenses increasingly ineffective. Organizations need to understand that the threat landscape has evolved beyond isolated attacks to coordinated, intelligent campaigns targeting hundreds of companies simultaneously. The sheer volume of compromised crede",
-      "image": null,
-      "processedAt": "2026-11-30T18:49:20.513580+00:00"
-    },
-    {
-      "id": "art-1e5acccf",
-      "title": "Com group leader gets 14.5 years for blackmailing young girls",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-11-30",
-      "originalUrl": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
-      "summary": "A leader of \"The Com,\" a cybercriminal group that exploits children online, has been convicted and sentenced to 14.5 years in prison for extorting multiple underage girls. This case highlights the serious criminal consequences for those involved in organized online child exploitation and blackmail operations. The prosecution demonstrates law enforcement's commitment to dismantling criminal networks that target vulnerable youth.",
-      "category": "Cybercrime",
-      "severity": "Critical",
-      "tags": [
-        "child-exploitation",
-        "extortion",
-        "cybercrime-group",
-        "blackmail",
-        "organized-crime",
-        "online-safety"
-      ],
-      "whyItMatters": "This case demonstrates that law enforcement agencies are actively pursuing and prosecuting cybercriminals who target vulnerable populations, particularly children. Understanding these threats reinforces the importance of digital literacy, online safety practices, and reporting mechanisms for protecting minors from exploitation and extortion tactics used by organized criminal groups.",
-      "image": null,
-      "processedAt": "2026-11-30T18:49:22.839518+00:00"
     }
   ]
 }
