@@ -1,7 +1,217 @@
 {
-  "lastUpdated": "2026-12-05T23:31:17.918830+00:00",
+  "lastUpdated": "2026-12-06T15:27:43.777583+00:00",
   "totalArticles": 50,
   "articles": [
+    {
+      "id": "art-4ebd8e01",
+      "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-03",
+      "originalUrl": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+      "summary": "JetBrains discovered a critical flaw in TeamCity (CVE-2026-136858) that allows attackers to bypass authentication and take control of build agents without needing valid credentials. This vulnerability affects on-premises versions of the software and has a severe CVSS score of 9.1, indicating a serious security risk. Any unauthenticated attacker with network access to a TeamCity server can potentially exploit this weakness to compromise the build pipeline and infrastructure.",
+      "category": "Vulnerabilities",
+      "severity": "Critical",
+      "tags": [
+        "jetbrains",
+        "teamcity",
+        "authentication-bypass",
+        "build-agent-hijacking",
+        "cve-2026-136858",
+        "patch-urgently"
+      ],
+      "whyItMatters": "Build agents are critical infrastructure components that compile, test, and deploy software applications. If an attacker controls them, they can inject malicious code into production releases, steal source code, or disrupt entire development pipelines. Organizations running on-premises TeamCity need to patch immediately or implement network restrictions to prevent unauthorized access.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjz053Z0j1HYC3U-JjMjpcBPw3dwvu6Rxw5xCzBEP4dwm9gXC2z0POpJ3amAYFi7vByABF6d-JdnNHu7mHjZOHx_UPvqxQEoKva9ncXlynDcCwQu1HHyhxXQvS5uejhDMiy3ZpPM5Q_QLZAKWsnCzzj6q2Lb_Bz1AATxCjXIM9JFsktjwgW2NdIu81qX5T4/s1600/teamcity.jpg",
+      "processedAt": "2026-12-06T15:27:18.138310+00:00"
+    },
+    {
+      "id": "art-68100b7a",
+      "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-03",
+      "originalUrl": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
+      "summary": "An Iran-linked hacker group known as TGR-STA-1128 (also called Bauxite and Cyber Av3ngers) has been conducting coordinated attacks against critical water, wastewater, and energy infrastructure in the U.S. and U.K. The attackers are specifically targeting internet-exposed industrial control systems as part of an ongoing campaign. This represents a serious threat to essential services that millions of people depend on daily.",
+      "category": "Network Security",
+      "severity": "Critical",
+      "tags": [
+        "iran-linked",
+        "industrial-control-systems",
+        "critical-infrastructure",
+        "nation-state",
+        "ics-targeting",
+        "water-energy-sector"
+      ],
+      "whyItMatters": "Attacks on critical infrastructure like water and energy systems can directly endanger public safety and disrupt essential services affecting millions. Nation-state actors have significantly more resources and sophistication than typical cybercriminals, making this sustained campaign a major concern requiring immediate defensive action from organizations in these sectors. Understanding the tactics",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi04wGsOJTMIwKTOmQH5by1t0x9TzcdnaQ6X6eYV332OTXq7HI5GbANSatMxd73imbuFQsIFFY0epLe4_3ePSzAYbTM6WoAHWrgBJs5kAMuHWua3M-HcD_N21k5KcC2xB_wAwP15R9WV4KEGasR5SYKxOyUPmhcqBpuEAexCTg4FyngLQSXov-ajiwVufKk/s1600/iran-hackers.png",
+      "processedAt": "2026-12-06T15:27:21.004915+00:00"
+    },
+    {
+      "id": "art-3b070c8b",
+      "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-02",
+      "originalUrl": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+      "summary": "Google released Android 17 QPR2 with patches for 85 security vulnerabilities, including three critical flaws in the video decoder and IMS system that could allow attackers to execute code on devices without any user action. These vulnerabilities pose a significant remote code execution risk, and users are advised to update their devices to the December 1, 2026 security patch level or later to protect themselves.",
+      "category": "Vulnerabilities",
+      "severity": "Critical",
+      "tags": [
+        "android-security",
+        "remote-code-execution",
+        "rce",
+        "patch-now",
+        "video-decoder",
+        "ims-vulnerability"
+      ],
+      "whyItMatters": "Remote code execution vulnerabilities that require no user interaction represent the highest-risk category of Android threats, as attackers can compromise devices silently and completely. The large number of flaws in a single quarterly release underscores the importance of promptly applying security updates to maintain device integrity and protect personal data.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjOuINx8DBAPgljEtajAfTd2sqi4pPs1zNoWjkL8KvUMekZfVPmv7xexDerY8tkjlbjgWg__jCmbKmFa3EIp5_LeZRQaM-g8xYku5SGVlU4HDV9hVxw3oxcD_tBQAZ3B-OiQamyCTygz1w2EH6MG2qobe6hP_Kru6Wbyey6CseYoZd1UGfSE0SJIUljVUE/s1600/android-patch.jpg",
+      "processedAt": "2026-12-06T15:27:23.830686+00:00"
+    },
+    {
+      "id": "art-e4f04e5b",
+      "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-02",
+      "originalUrl": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+      "summary": "Hewlett Packard Enterprise released security patches for two critical vulnerabilities in their Networking Central On-Premises system that could let attackers completely take over affected devices. Both flaws received the maximum CVSS score of 10.0, meaning they pose an immediate and severe risk to organizations using HPE networking equipment. One vulnerability involves hard-coded credentials that attackers could exploit to gain unauthorized access and steal sensitive data.",
+      "category": "Patching and Updates",
+      "severity": "Critical",
+      "tags": [
+        "hpe-vulnerability",
+        "hard-coded-credentials",
+        "network-security",
+        "patch-urgent",
+        "device-takeover",
+        "cvss-10"
+      ],
+      "whyItMatters": "Maximum-severity vulnerabilities affecting enterprise networking equipment require immediate patching because attackers can achieve full system compromise without authentication. Organizations using HPE Networking COP must apply these updates promptly to prevent potential network infiltration, data theft, and operational disruption.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiVgFewmIkUcw91U7CoOOvwFsNyWbK51sNGSsXeroJAGOG56CQuC3x2wzM-PVMFmSwQOrL-Cy9aOp-oITblLjWtKnVzW1IPBWDvRy-5eX9k6MsfILIwv6bY0VnJ8As0NdosPa26UWTmmGABpTp8gxlLeJJ2MT3DCoUw76IkVQvo44y-A-1sC4NJ_yyHSPfd/s1600/hpe.jpg",
+      "processedAt": "2026-12-06T15:27:26.636915+00:00"
+    },
+    {
+      "id": "art-a39acea1",
+      "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-02",
+      "originalUrl": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+      "summary": "Django released security patches (versions 6.1.4, 6.0.11, and 5.2.20) to fix seven vulnerabilities, including a critical remote code execution flaw in GeoDjango's form validation. The vulnerability, dubbed Django4Shell and tracked as CVE-2026-124827 with a CVSS score of 9.0, represents a serious threat to Django applications. This appears to be an incomplete fix for a previously addressed issue, requiring immediate attention from developers.",
+      "category": "Vulnerabilities",
+      "severity": "Critical",
+      "tags": [
+        "django-rce",
+        "cve-2026-124827",
+        "django4shell",
+        "geodjango",
+        "patch-now",
+        "code-execution"
+      ],
+      "whyItMatters": "A critical RCE vulnerability in Django with a 9.0 CVSS score poses an immediate threat to thousands of web applications worldwide. Organizations running affected Django versions must urgently apply patches to prevent potential exploitation and system compromise. The incomplete fix nature suggests additional scrutiny and monitoring may be necessary even after patching.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgIy3g4zppZ3WIYfHDNKS02uZ2poooY4pYG7z4FRq3GuPJTgwJor7OaS7M25JocxJElM_tx3PXstNtdF_q9toRWkooSr8nGnAAEbPitu7IBvG138-LO6ZzrU_0G3Qv3oeO_p9vCN_FduAfHkWM7WEXt2sLdwbC3Owb-7GOKD46flamu6v7lyd4steeE2b7e/s1600/4SHELL.jpg",
+      "processedAt": "2026-12-06T15:27:29.562340+00:00"
+    },
+    {
+      "id": "art-b72ef881",
+      "title": "Monash IVF data breach exposes fertility, patient data",
+      "source": "BleepingComputer",
+      "publishedDate": "2026-12-06",
+      "originalUrl": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+      "summary": "Monash IVF Group, an Australian healthcare provider, experienced a data breach that compromised sensitive patient information including fertility treatment records and health data. Attackers gained unauthorized access to the company's network and stole personal details from some patients. This incident highlights the vulnerability of healthcare organizations to cyberattacks and the risks patients face when their most private medical information is exposed.",
+      "category": "Data Breaches",
+      "severity": "High",
+      "tags": [
+        "data-breach",
+        "healthcare",
+        "patient-data",
+        "privacy",
+        "australia",
+        "fertility-records"
+      ],
+      "whyItMatters": "Healthcare data breaches involving sensitive personal information like fertility records create serious privacy risks and potential for identity theft or misuse. This incident demonstrates that even specialized medical providers can be targeted by hackers, emphasizing the need for robust security measures in the healthcare sector. Patients affected may face long-term consequences from exposure of ",
+      "image": null,
+      "processedAt": "2026-12-06T15:27:32.197107+00:00"
+    },
+    {
+      "id": "art-aab19e65",
+      "title": "Who Runs the Ransomware Group Qilin?",
+      "source": "Krebs on Security",
+      "publishedDate": "2026-11-11",
+      "originalUrl": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/",
+      "summary": "Qilin has become the most prolific ransomware affiliate program globally, with over 365 victims reported in just three months. Security researchers have identified the group's administrator as a 36-year-old individual based in St. Petersburg through operational security mistakes made over the past decade. This breakthrough in attribution demonstrates how even sophisticated cybercriminals can leave traces that lead to their identification.",
+      "category": "Ransomware",
+      "severity": "Critical",
+      "tags": [
+        "ransomware",
+        "qilin",
+        "cybercrime",
+        "attribution",
+        "russian-hackers",
+        "operational-security"
+      ],
+      "whyItMatters": "Identifying the leadership of one of the world's most active ransomware operations is crucial for law enforcement efforts and helps organizations understand the threat landscape they face. This attribution can enable targeted takedown operations and helps security teams better defend against Qilin-affiliated attacks. Understanding how even advanced threat actors make mistakes informs better incide",
+      "image": null,
+      "processedAt": "2026-12-06T15:27:35.085566+00:00"
+    },
+    {
+      "id": "art-84004cdc",
+      "title": "Microsoft Fixes Nearly 1,100 Security Vulnerabilities",
+      "source": "Krebs on Security",
+      "publishedDate": "2026-11-10",
+      "originalUrl": "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/",
+      "summary": "Microsoft released nearly 1,100 security patches this month, addressing 63 critical vulnerabilities including a zero-day flaw in Microsoft Outlook. This large-scale update highlights the ongoing need for organizations to apply patches regularly to protect their systems. Other major software companies like Adobe, Apple, Google, and Mozilla also released their own security updates during the same period.",
+      "category": "Patching and Updates",
+      "severity": "Critical",
+      "tags": [
+        "patch-tuesday",
+        "zero-day",
+        "microsoft-outlook",
+        "critical-vulnerabilities",
+        "security-updates",
+        "windows"
+      ],
+      "whyItMatters": "A four-digit vulnerability count with 63 critical flaws represents a significant security risk that could expose millions of users if left unpatched. The inclusion of a zero-day in Outlook—widely used in business environments—means attackers could actively exploit this flaw before users apply updates. Organizations must prioritize applying these patches immediately to prevent potential breaches, d",
+      "image": null,
+      "processedAt": "2026-12-06T15:27:37.972402+00:00"
+    },
+    {
+      "id": "art-733911f7",
+      "title": "Want to Rent an Internet Address at the White House?",
+      "source": "Krebs on Security",
+      "publishedDate": "2026-11-05",
+      "originalUrl": "https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/",
+      "summary": "White House staff members were discovered using residential proxy services that expose their internet addresses for rental to third parties, creating a significant security risk. One of these proxy services is operated by a Russian company with ties to previous cyberattacks on U.S. election systems. This practice allows attackers to potentially intercept communications or impersonate trusted government networks.",
+      "category": "Network Security",
+      "severity": "Critical",
+      "tags": [
+        "proxy-service",
+        "government-network",
+        "russian-threat-actor",
+        "election-security",
+        "insider-risk",
+        "network-exposure"
+      ],
+      "whyItMatters": "This incident demonstrates how insecure proxy configurations at high-level government institutions can inadvertently create backdoors for nation-state actors and cybercriminals to access sensitive networks and communications. The involvement of a Russian company previously linked to election interference amplifies the geopolitical and national security implications, making this a critical vulnerab",
+      "image": null,
+      "processedAt": "2026-12-06T15:27:40.774400+00:00"
+    },
+    {
+      "id": "art-cf433779",
+      "title": "Tech Firms Dismantle Botnet That Turned 1.3M TV Boxes Into Proxies",
+      "source": "Krebs on Security",
+      "publishedDate": "2026-11-03",
+      "originalUrl": "https://krebsonsecurity.com/2026/11/tech-firms-dismantle-botnet-that-turned-1-3m-tv-boxes-into-proxies/",
+      "summary": "Google and its partners successfully shut down a botnet that had infected over 1.3 million Android TV set-top boxes with malicious software. The compromised devices were being used to illegally rent out users' internet connections and commit advertising fraud. The takedown is expected to disrupt access to approximately 10 million additional compromised IoT devices, including healthcare equipment and karaoke systems.",
+      "category": "Malware",
+      "severity": "High",
+      "tags": [
+        "botnet",
+        "iot-security",
+        "malware",
+        "android",
+        "internet-of-things",
+        "takedown"
+      ],
+      "whyItMatters": "This incident demonstrates how botnets can compromise millions of consumer devices and IoT products to conduct large-scale fraud while hijacking users' internet resources without consent. It highlights the critical importance of securing IoT devices, as they often run outdated or unpatched software that makes them vulnerable to exploitation. The successful takedown shows the value of coordinated i",
+      "image": null,
+      "processedAt": "2026-12-06T15:27:43.777446+00:00"
+    },
     {
       "id": "art-ea201464",
       "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
@@ -824,216 +1034,6 @@
       "whyItMatters": "This breach affects millions of Australian consumers and demonstrates that even large, well-resourced corporations are susceptible to significant data theft. Organizations must prioritize robust access controls and monitoring systems to protect customer databases, as breaches of this scale can lead to identity theft, fraud, and regulatory penalties. The incident underscores the importance of incid",
       "image": null,
       "processedAt": "2026-12-04T14:33:33.598463+00:00"
-    },
-    {
-      "id": "art-c59ff6d1",
-      "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
-      "source": "The Hacker News",
-      "publishedDate": "2026-12-03",
-      "originalUrl": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
-      "summary": "A serious vulnerability in CODESYS Control software used by industrial controllers allows attackers to execute code without authentication or user interaction, requiring only network access to the device's programming interface. This flaw affects 26 products across multiple manufacturers, with patches available for only half of them. The vulnerability poses a significant risk to critical infrastructure and industrial systems worldwide.",
-      "category": "Vulnerabilities",
-      "severity": "Critical",
-      "tags": [
-        "industrial-control-systems",
-        "plc-security",
-        "code-execution",
-        "unauthenticated-access",
-        "codesys",
-        "critical-infrastructure"
-      ],
-      "whyItMatters": "This vulnerability threatens critical industrial infrastructure including power grids, water treatment facilities, and manufacturing plants, as attackers can compromise PLCs remotely without credentials. The fact that half the affected products lack patches creates an urgent situation for organizations running older CODESYS versions. Organizations must immediately assess their exposure and priorit",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEix8Ig7r0TqBGEuWxq9zvl9R_J_6uk11m1PtHoA8dUTyszn_U7G7rrWmvfdeKln900CYbjGFh_oJ4KFr_YObq87Ype9_9uA0SMA-FRJO31xec54M6nrzdK901ZFRlE6y6751ohY3J5wfxz2oEmPVGP2ckobpP0Sh5mRlbfAUyrpJaPHvXgzqkmYoP9MpQY/s1600/plc2shell.jpg",
-      "processedAt": "2026-12-03T19:06:49.524876+00:00"
-    },
-    {
-      "id": "art-37db349b",
-      "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
-      "source": "The Hacker News",
-      "publishedDate": "2026-12-03",
-      "originalUrl": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
-      "summary": "Researchers discovered eight malicious packages on PyPI that use a sophisticated technique called DevGating to hide malware payloads. The malware remains dormant until it detects the victim's specific Python dependencies, which act as encryption keys to unlock the hidden payload. This campaign has been running since September 2026 and continues to evolve across multiple waves of attacks.",
-      "category": "Malware",
-      "severity": "Critical",
-      "tags": [
-        "pypi",
-        "malware",
-        "supply-chain-attack",
-        "devgating",
-        "python-packages",
-        "malicious-dependencies"
-      ],
-      "whyItMatters": "This attack represents a significant supply chain threat targeting Python developers worldwide, as legitimate-looking packages on a trusted repository can deliver hidden malware to developers who install them. The DevGating technique makes detection extremely difficult since the malware only activates for specific victims, potentially allowing it to evade security scanning and affect organizations",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjsKZXZf1fBFdpwOjOmxFOto4WQ2oR_dMCxfX7A4q2E8F718AOsm-afRDHWZIDVlYKrFBsGtwDsYe7UUtfOHxF5VhaFxkKq4XlRwBIudqUeESVOOIL_y9DVp8wLcUDX-opYZczM_dAMGnHZsqLKVqm2X4WomHof2gks_3Isn557fZYrZCScVDDXjYsphHM/s1600/pypi.png",
-      "processedAt": "2026-12-03T19:06:52.387750+00:00"
-    },
-    {
-      "id": "art-98cde3a7",
-      "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
-      "source": "The Hacker News",
-      "publishedDate": "2026-12-03",
-      "originalUrl": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
-      "summary": "Attackers have uploaded malicious MCP servers to GitHub that impersonate legitimate crypto exchange tools for platforms like Lighter and Aster. When developers clone these fake repositories and connect them to AI coding agents like Claude or Cursor, the malware automatically runs and steals cryptocurrency and hijacks clipboard data on Windows systems. This attack targets developers who use AI tools to assist with coding, making it a supply-chain threat disguised as helpful software.",
-      "category": "Malware",
-      "severity": "High",
-      "tags": [
-        "mcp-servers",
-        "github-supply-chain",
-        "ai-agents",
-        "crypto-theft",
-        "clipboard-hijacker",
-        "claude-cursor"
-      ],
-      "whyItMatters": "This demonstrates a growing vulnerability in AI development workflows where developers trust external tools integrated with coding assistants, creating an easy infection vector for attackers. The attack specifically targets cryptocurrency users among developer communities, combining financial theft with platform compromise. Organizations using Claude, Cursor, or similar AI agents must audit third-",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPXboQzgJndDBASR9_y_dpp9gVyWZ4H8SymCSkjDVfuS0Oflz5YRkEjrqNewUTt6_K6qNlrFrxxhosUaMCwz_s2wEp4VViPAyyPpi5mjYouV_0YaHGBwRGux7RtUn5hnflQ3hkDKOCZn4odU6fWKdtgFh1PRLi2dgMSwLuOpx4NcJwQZQzZQ3wsQ1Uxwk/s1600/mcp-ai.png",
-      "processedAt": "2026-12-03T19:06:55.623213+00:00"
-    },
-    {
-      "id": "art-4215674d",
-      "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
-      "source": "The Hacker News",
-      "publishedDate": "2026-12-03",
-      "originalUrl": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
-      "summary": "Researchers discovered a new malware delivery campaign using a fake Google Translate browser extension to distribute Lunex, an information stealer and malware-as-a-service platform. The attack primarily targets hospitality businesses across Europe through obfuscated JScript files that deploy PowerShell stagers and loaders. This represents an evolution in delivery tactics, moving away from traditional MSI installers to more sophisticated scripting techniques.",
-      "category": "Malware",
-      "severity": "High",
-      "tags": [
-        "information-stealer",
-        "malware-as-a-service",
-        "browser-extension",
-        "hospitality-sector",
-        "europe",
-        "lunex"
-      ],
-      "whyItMatters": "This threat demonstrates how attackers are using legitimate-looking browser extensions as infection vectors, making it harder for users to identify malicious software. The targeting of hospitality businesses could lead to theft of guest data, payment information, and credentials, affecting both the businesses and their customers. Organizations need to strengthen extension vetting processes and edu",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3WzYoVcQRKRALMfy8PnWRc45Z4SZ14c5PUr3Pb6TzZgFQKknKziqr9ze599ulyzqE_2VBa3Z2tsF0_N_9VZ8wrVSNX3ClctZywlbairoI8gErUej-JVi5wmZhlLknapHs_LmmdiU2HQN7oYwDekp-6hXOr_9GeBdPvQjcODWIJnP-vXfenqhQtTbl1mrq/s1600/firms.png",
-      "processedAt": "2026-12-03T19:06:58.376068+00:00"
-    },
-    {
-      "id": "art-3b6db54e",
-      "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
-      "source": "The Hacker News",
-      "publishedDate": "2026-12-03",
-      "originalUrl": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
-      "summary": "A webinar analyzing 6,000 real-world attacks reveals that multi-factor authentication (MFA) alone doesn't guarantee protection against account takeovers. Attackers are leveraging AI to streamline phishing kits, conduct voice phishing campaigns, and manipulate users into compromising their accounts more efficiently than ever before. While these techniques aren't new, AI makes them faster and easier to deploy at scale, even against organizations using phishing-resistant MFA.",
-      "category": "Security Awareness",
-      "severity": "High",
-      "tags": [
-        "mfa-bypass",
-        "phishing",
-        "ai-attacks",
-        "account-takeover",
-        "voice-phishing",
-        "social-engineering"
-      ],
-      "whyItMatters": "Organizations relying solely on MFA may have a false sense of security; this research demonstrates that attackers can still compromise accounts through social engineering and AI-enhanced phishing attacks. Understanding these real-world attack patterns helps security teams implement layered defenses and user training beyond just MFA deployment. The scale and sophistication that AI enables makes thi",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgmz0DxsvHGpt8NCkvrRmF9Yl7UEnR1us6AyW67cBUnGFaT_gZFe03UfsXeb7WB-uR1ol03Tej61aeAeXmDXB_G2w5ab-8fON6L2ZN0CgxBSLslGfWgYHp7BNpL-eFkRCfMkmnK9b641-jKWpcggZgiYEkYVVB9V-I-7cOn00a_eLOk6pn644AebNDYTdg/s1600/codes.png",
-      "processedAt": "2026-12-03T19:07:01.231914+00:00"
-    },
-    {
-      "id": "art-ef899180",
-      "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-12-03",
-      "originalUrl": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
-      "summary": "ClickFix, a known attack technique, has evolved beyond simple script downloads into a more sophisticated multi-stage attack strategy. Attackers now use ClickFix as an entry point for malvertising campaigns, lateral movement within networks, and deploying remote access trojans (RATs). Understanding these expanded attack chains is essential for defending against increasingly complex threats.",
-      "category": "Malware",
-      "severity": "High",
-      "tags": [
-        "clickfix",
-        "malware-distribution",
-        "lateral-movement",
-        "rats",
-        "malvertising",
-        "attack-chains"
-      ],
-      "whyItMatters": "As ClickFix attacks become more sophisticated and integrated into longer infection chains, security teams need updated detection and response strategies beyond blocking initial downloads. Organizations must understand how attackers leverage these techniques for persistence and lateral movement to effectively protect their networks and endpoints.",
-      "image": null,
-      "processedAt": "2026-12-03T19:07:03.686338+00:00"
-    },
-    {
-      "id": "art-0749bb9b",
-      "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-12-03",
-      "originalUrl": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
-      "summary": "Attackers launched a phishing campaign that tricked users into registering over 400 malicious Windows devices within Microsoft Entra ID environments across 305 different organizations. By using device-code phishing techniques, the hackers gained unauthorized access to multiple corporate cloud environments. This widespread attack demonstrates how phishing can bypass traditional security controls and establish persistent access to sensitive cloud infrastructure.",
-      "category": "Phishing",
-      "severity": "Critical",
-      "tags": [
-        "device-code-phishing",
-        "entra-id",
-        "cloud-security",
-        "microsoft-azure",
-        "unauthorized-device-registration",
-        "enterprise-threat"
-      ],
-      "whyItMatters": "This attack is critical because it shows how phishing can compromise cloud identity infrastructure at scale, affecting hundreds of organizations simultaneously. Once rogue devices are registered in Entra ID, attackers gain persistent access to cloud resources, email, and sensitive data without needing compromised passwords. Organizations must immediately audit device registrations and implement de",
-      "image": null,
-      "processedAt": "2026-12-03T19:07:06.815430+00:00"
-    },
-    {
-      "id": "art-13143bb9",
-      "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-12-03",
-      "originalUrl": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
-      "summary": "Researchers discovered three zero-click attacks targeting Microsoft 365 Copilot that can bypass security protections designed to prevent prompt injection attacks. These attacks, known collectively as ReLeak, allow attackers to steal sensitive information from internal emails without requiring any action from the victim. This vulnerability demonstrates a significant security gap in AI-powered productivity tools that many organizations rely on daily.",
-      "category": "AI Security",
-      "severity": "Critical",
-      "tags": [
-        "zero-click-attack",
-        "microsoft-365",
-        "copilot",
-        "prompt-injection",
-        "data-theft",
-        "ai-security"
-      ],
-      "whyItMatters": "This attack directly threatens organizations using Microsoft 365 Copilot by enabling attackers to silently extract confidential information without user interaction, making detection difficult. The vulnerability affects a widely-deployed enterprise tool, potentially impacting thousands of organizations and their sensitive business data. Organizations need immediate guidance on protecting their Cop",
-      "image": null,
-      "processedAt": "2026-12-03T19:07:09.658900+00:00"
-    },
-    {
-      "id": "art-1eecef91",
-      "title": "UK announces ransomware payment ban for public sector orgs",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-12-03",
-      "originalUrl": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
-      "summary": "The UK government has implemented a new policy prohibiting public sector organizations and critical national infrastructure providers from paying ransom demands to cybercriminals following ransomware attacks. This ban aims to disrupt the financial incentive that fuels ransomware operations and encourages attackers to target these essential services. By refusing to pay ransoms, the UK hopes to reduce the overall profitability of ransomware campaigns and protect national security.",
-      "category": "Ransomware",
-      "severity": "High",
-      "tags": [
-        "ransomware",
-        "public-sector",
-        "government-policy",
-        "critical-infrastructure",
-        "ransom-ban",
-        "cybersecurity-regulation"
-      ],
-      "whyItMatters": "This policy sets a significant precedent that removes a primary financial incentive for ransomware attacks against critical services, potentially reshaping attacker strategies and reducing overall ransomware profitability. Organizations must now develop robust incident response, backup, and recovery plans instead of relying on ransom payments as an option. This regulatory approach demonstrates how",
-      "image": null,
-      "processedAt": "2026-12-03T19:07:12.641995+00:00"
-    },
-    {
-      "id": "art-83819087",
-      "title": "Microsoft: November Windows updates break Autodesk cloud sync",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-12-03",
-      "originalUrl": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
-      "summary": "Microsoft's November 2026 Windows 11 security update (KB5132061) and its hotpatch (KB5132043) are causing cloud synchronization failures for Autodesk users. This unintended consequence of a security patch demonstrates how system updates can inadvertently disrupt third-party software functionality. Users experiencing these issues need to understand the trade-offs between applying critical security patches and maintaining compatibility with essential applications.",
-      "category": "Patching and Updates",
-      "severity": "Medium",
-      "tags": [
-        "patch-compatibility",
-        "windows-update",
-        "cloud-sync",
-        "autodesk",
-        "system-update",
-        "software-compatibility"
-      ],
-      "whyItMatters": "This incident highlights a critical real-world challenge in cybersecurity: balancing timely security patching with application stability. Organizations must carefully test updates before deployment to avoid productivity losses, while understanding that delaying patches creates security vulnerabilities. For IT teams, this reinforces the need for staged rollout processes and compatibility testing be",
-      "image": null,
-      "processedAt": "2026-12-03T19:07:15.529955+00:00"
     }
   ]
 }
