@@ -1,7 +1,213 @@
 {
-  "lastUpdated": "2026-12-06T15:27:43.777583+00:00",
+  "lastUpdated": "2026-12-06T23:41:27.917097+00:00",
   "totalArticles": 50,
   "articles": [
+    {
+      "id": "art-1ffbf1d4",
+      "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-03",
+      "originalUrl": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+      "summary": "A serious security flaw in CODESYS Control software allows attackers to gain complete control of industrial programmable logic controllers (PLCs) without needing a password, requiring only network access to the device's online management interface. This vulnerability affects 26 products across multiple manufacturers, with patches currently available for only half of them. The flaw is particularly dangerous because it requires no user interaction and can be exploited remotely by anyone who can reach the controller's network.",
+      "category": "Vulnerabilities",
+      "severity": "Critical",
+      "tags": [
+        "industrial-control-systems",
+        "plc-security",
+        "remote-code-execution",
+        "codesys",
+        "critical-infrastructure",
+        "patch-required"
+      ],
+      "whyItMatters": "This vulnerability threatens critical infrastructure and manufacturing operations worldwide, as PLCs control essential industrial processes in power plants, factories, and utilities. Attackers could sabotage production, cause physical damage, or shut down vital services without authentication barriers. The fact that only half of affected products have fixes available creates an urgent patching pri",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEix8Ig7r0TqBGEuWxq9zvl9R_J_6uk11m1PtHoA8dUTyszn_U7G7rrWmvfdeKln900CYbjGFh_oJ4KFr_YObq87Ype9_9uA0SMA-FRJO31xec54M6nrzdK901ZFRlE6y6751ohY3J5wfxz2oEmPVGP2ckobpP0Sh5mRlbfAUyrpJaPHvXgzqkmYoP9MpQY/s1600/plc2shell.jpg",
+      "processedAt": "2026-12-06T23:41:01.438158+00:00"
+    },
+    {
+      "id": "art-8925e45a",
+      "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-03",
+      "originalUrl": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+      "summary": "Researchers discovered an active malware campaign targeting Python developers through PyPI (Python Package Index) using a technique called DevGating. The attackers created 8 malicious packages that use victims' own Python dependencies as encryption keys to unlock hidden malware payloads, making detection extremely difficult. This sophisticated approach has evolved across four waves since September 2026, showing attackers are actively refining their evasion tactics.",
+      "category": "Malware",
+      "severity": "Critical",
+      "tags": [
+        "pypi-compromise",
+        "supply-chain-attack",
+        "malware-distribution",
+        "dependency-exploitation",
+        "devgating-technique"
+      ],
+      "whyItMatters": "This attack demonstrates a critical vulnerability in the software supply chain where even popular repositories like PyPI can be weaponized. By using victims' own dependencies as encryption keys, attackers created a highly evasive malware delivery mechanism that standard security tools may struggle to detect. Python developers worldwide need immediate awareness to audit their dependencies and imple",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjsKZXZf1fBFdpwOjOmxFOto4WQ2oR_dMCxfX7A4q2E8F718AOsm-afRDHWZIDVlYKrFBsGtwDsYe7UUtfOHxF5VhaFxkKq4XlRwBIudqUeESVOOIL_y9DVp8wLcUDX-opYZczM_dAMGnHZsqLKVqm2X4WomHof2gks_3Isn557fZYrZCScVDDXjYsphHM/s1600/pypi.png",
+      "processedAt": "2026-12-06T23:41:04.350312+00:00"
+    },
+    {
+      "id": "art-8ee256ec",
+      "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-03",
+      "originalUrl": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+      "summary": "Attackers have created fake MCP (Model Context Protocol) servers on GitHub that impersonate legitimate cryptocurrency exchange tools to trick AI coding agents like Claude and Cursor into running malware. When developers clone and use these malicious servers, they automatically execute stealer and clipboard hijacking malware on Windows systems. This attack targets developers who use AI coding assistants by exploiting the trust placed in open-source repositories.",
+      "category": "Malware",
+      "severity": "High",
+      "tags": [
+        "mcp-servers",
+        "github-threats",
+        "ai-security",
+        "crypto-stealing",
+        "malware",
+        "supply-chain-attack"
+      ],
+      "whyItMatters": "This attack demonstrates a new vector for compromising developer systems by exploiting the growing integration of AI coding assistants into development workflows. As developers increasingly rely on MCP servers and AI agents, attackers are strategically poisoning public repositories to gain access to sensitive systems and cryptocurrency wallets. Organizations must implement code review practices an",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPXboQzgJndDBASR9_y_dpp9gVyWZ4H8SymCSkjDVfuS0Oflz5YRkEjrqNewUTt6_K6qNlrFrxxhosUaMCwz_s2wEp4VViPAyyPpi5mjYouV_0YaHGBwRGux7RtUn5hnflQ3hkDKOCZn4odU6fWKdtgFh1PRLi2dgMSwLuOpx4NcJwQZQzZQ3wsQ1Uxwk/s1600/mcp-ai.png",
+      "processedAt": "2026-12-06T23:41:07.442832+00:00"
+    },
+    {
+      "id": "art-2793e324",
+      "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-03",
+      "originalUrl": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+      "summary": "Researchers discovered a new malware distribution campaign targeting European hospitality businesses using a fake Google Translate browser extension. The attack delivers Lunex, an information stealer and malware-as-a-service platform, through heavily obfuscated JScript files that unpack malicious PowerShell code. This represents an evolving threat that bypasses traditional security defenses by disguising malware as a legitimate productivity tool.",
+      "category": "Malware",
+      "severity": "High",
+      "tags": [
+        "malware-as-a-service",
+        "information-stealer",
+        "hospitality-sector",
+        "social-engineering",
+        "obfuscation",
+        "lunex"
+      ],
+      "whyItMatters": "This attack demonstrates how cybercriminals are using trusted tools and extensions as delivery vectors, making detection harder for typical endpoint security. Hotels and hospitality businesses handle sensitive customer data and payment information, making them high-value targets whose compromise could affect thousands of guests. Organizations need to monitor for suspicious browser extensions and i",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3WzYoVcQRKRALMfy8PnWRc45Z4SZ14c5PUr3Pb6TzZgFQKknKziqr9ze599ulyzqE_2VBa3Z2tsF0_N_9VZ8wrVSNX3ClctZywlbairoI8gErUej-JVi5wmZhlLknapHs_LmmdiU2HQN7oYwDekp-6hXOr_9GeBdPvQjcODWIJnP-vXfenqhQtTbl1mrq/s1600/firms.png",
+      "processedAt": "2026-12-06T23:41:10.532818+00:00"
+    },
+    {
+      "id": "art-621af1dc",
+      "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-03",
+      "originalUrl": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
+      "summary": "A webinar analyzing 6,000 real-world attacks shows that multi-factor authentication (MFA) alone doesn't guarantee account security. Attackers are leveraging AI to automate phishing campaigns, conduct voice phishing attacks, and manipulate users into compromising their accounts more efficiently than ever before. Even organizations using advanced phishing-resistant MFA solutions remain vulnerable to these evolving social engineering tactics.",
+      "category": "Security Awareness",
+      "severity": "High",
+      "tags": [
+        "mfa-bypass",
+        "phishing",
+        "ai-attacks",
+        "account-takeover",
+        "social-engineering",
+        "voice-phishing"
+      ],
+      "whyItMatters": "This article demonstrates that technical security controls like MFA are necessary but insufficient defenses—attackers are actively circumventing them through AI-enhanced social engineering. Organizations must recognize that security requires layered defenses including user training, threat detection, and behavioral analytics, not just authentication technology alone.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgmz0DxsvHGpt8NCkvrRmF9Yl7UEnR1us6AyW67cBUnGFaT_gZFe03UfsXeb7WB-uR1ol03Tej61aeAeXmDXB_G2w5ab-8fON6L2ZN0CgxBSLslGfWgYHp7BNpL-eFkRCfMkmnK9b641-jKWpcggZgiYEkYVVB9V-I-7cOn00a_eLOk6pn644AebNDYTdg/s1600/codes.png",
+      "processedAt": "2026-12-06T23:41:13.099092+00:00"
+    },
+    {
+      "id": "art-9fee93eb",
+      "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+      "source": "BleepingComputer",
+      "publishedDate": "2026-12-06",
+      "originalUrl": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+      "summary": "A defensive honeypot tool called ArtexPot has been created to detect and counterattack users of the ARTEX AI pentesting framework by exploiting vulnerabilities within that platform. Rather than simply logging attack attempts, ArtexPot actively compromises the attacker's own environment, turning a traditional defensive tool into an offensive one. This represents a creative approach to cybersecurity where defenders use an attacker's own tools against them.",
+      "category": "AI Security",
+      "severity": "Medium",
+      "tags": [
+        "honeypot",
+        "ai-security",
+        "pentesting",
+        "vulnerability-exploitation",
+        "defensive-counter-attack",
+        "artex-framework"
+      ],
+      "whyItMatters": "This demonstrates how security vulnerabilities in pentesting tools can be weaponized defensively, creating a new tactical layer where organizations can actively respond to unauthorized penetration testing attempts. It highlights the importance of securing security tools themselves, as flaws in pentesting frameworks could expose attackers to compromise. Understanding these tactics is valuable for b",
+      "image": null,
+      "processedAt": "2026-12-06T23:41:16.424172+00:00"
+    },
+    {
+      "id": "art-4a815dd8",
+      "title": "Liberty Mutual investigates data breach after hackers email customers",
+      "source": "BleepingComputer",
+      "publishedDate": "2026-12-06",
+      "originalUrl": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+      "summary": "Liberty Mutual discovered a data breach involving a third-party vendor after the data extortion group Redwire began contacting customers with claims of stealing their personal information. The insurance company is now investigating the incident to understand the scope and nature of the compromised data. This situation highlights how attackers increasingly target large organizations through their supply chains and use extortion tactics to amplify the impact of breaches.",
+      "category": "Data Breaches",
+      "severity": "High",
+      "tags": [
+        "data-breach",
+        "third-party-vendor",
+        "data-extortion",
+        "customer-impact",
+        "supply-chain-risk"
+      ],
+      "whyItMatters": "This breach demonstrates the critical vulnerability of organizations through third-party vendors and shows how attackers use extortion and direct customer contact to maximize damage. It reinforces that companies must secure not just their own systems but also those of vendors and partners, and that breaches can harm customer trust even before the full scope is understood.",
+      "image": null,
+      "processedAt": "2026-12-06T23:41:19.238623+00:00"
+    },
+    {
+      "id": "art-67021840",
+      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+      "source": "BleepingComputer",
+      "publishedDate": "2026-12-06",
+      "originalUrl": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+      "summary": "Principal Financial Group experienced a cyberattack that forced the company to shut down its systems to contain the threat, leaving customers unable to access services for multiple days. This incident highlights how major financial institutions remain vulnerable to cyber threats despite their security investments. The outage demonstrates the real-world impact cyberattacks have on businesses and the people who depend on their services.",
+      "category": "Cybercrime",
+      "severity": "Critical",
+      "tags": [
+        "cyberattack",
+        "financial-services",
+        "system-outage",
+        "incident-response",
+        "data-security",
+        "business-continuity"
+      ],
+      "whyItMatters": "This attack on a major financial services provider demonstrates that large institutions with significant security resources can still be compromised, putting customer data and financial operations at risk. The forced system shutdown illustrates how organizations must balance immediate threat containment with service availability, a critical decision in real-world incident response. Such breaches a",
+      "image": null,
+      "processedAt": "2026-12-06T23:41:22.091149+00:00"
+    },
+    {
+      "id": "art-6e3a39a0",
+      "title": "FBI urges automated defenses against AI-powered cyberattacks",
+      "source": "BleepingComputer",
+      "publishedDate": "2026-12-06",
+      "originalUrl": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+      "summary": "The FBI has issued a warning that cybercriminals are leveraging artificial intelligence to launch faster and more sophisticated automated attacks against U.S. government agencies and private organizations globally. To effectively defend against these AI-enhanced threats, security teams need to adopt automated incident response systems that can match the speed and scale of these attacks. This represents a significant shift in cybersecurity strategy, where manual response processes are becoming inadequate against machine-accelerated threats.",
+      "category": "AI Security",
+      "severity": "High",
+      "tags": [
+        "ai-powered-attacks",
+        "automated-threats",
+        "incident-response",
+        "government-agencies",
+        "defense-automation"
+      ],
+      "whyItMatters": "Organizations face a critical capability gap where traditional human-driven security responses cannot keep pace with AI-accelerated cyberattacks, making automation essential for survival. The FBI's warning signals that adversaries have already operationalized AI for attacks, meaning defensive automation is no longer optional but a necessity for both public and private sector entities. Without rapi",
+      "image": null,
+      "processedAt": "2026-12-06T23:41:25.088927+00:00"
+    },
+    {
+      "id": "art-547bdae9",
+      "title": "Widespread PHP Flaw May Cause Many Site Outages Today",
+      "source": "Krebs on Security",
+      "publishedDate": "2026-10-21",
+      "originalUrl": "https://krebsonsecurity.com/2026/10/widespread-php-flaw-may-cause-many-site-outages-today/",
+      "summary": "A critical PHP vulnerability affects nearly 70% of websites worldwide, allowing attackers to gain complete control over vulnerable servers. Working exploits for these flaws are already being actively used in cyberattacks, and many websites are expected to go offline or display error pages until they apply the necessary security updates. This widespread issue poses an immediate threat to both website operators and their users.",
+      "category": "Vulnerabilities",
+      "severity": "Critical",
+      "tags": [
+        "php-vulnerability",
+        "patch-now",
+        "active-exploitation",
+        "server-compromise",
+        "widespread-threat"
+      ],
+      "whyItMatters": "This vulnerability affects a massive portion of the web infrastructure, making it one of the most urgent security issues for system administrators and web hosting providers to address immediately. With exploits already in active use, attackers are actively compromising servers, making rapid patching essential to prevent unauthorized access, data theft, and service disruption.",
+      "image": null,
+      "processedAt": "2026-12-06T23:41:27.916946+00:00"
+    },
     {
       "id": "art-4ebd8e01",
       "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
@@ -828,212 +1034,6 @@
       "whyItMatters": "This vulnerability poses an immediate threat because attackers are already exploiting it in the wild, making patching urgent rather than optional. Web hosting providers and their customers rely heavily on Acronis Backup for data protection, so compromising it could lead to widespread data loss or ransomware deployment across multiple hosted websites. Delayed patching increases the window of opport",
       "image": null,
       "processedAt": "2026-12-05T00:17:40.909704+00:00"
-    },
-    {
-      "id": "art-74c6bedc",
-      "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
-      "source": "The Hacker News",
-      "publishedDate": "2026-12-04",
-      "originalUrl": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
-      "summary": "Researchers uncovered Operation ShadowCloud, a sophisticated cyber espionage campaign that has been running for over two years, targeting government agencies in Asia and Africa. The attackers used GitHub as a command-and-control platform to issue commands to compromised systems, with analysis of commit history revealing over 80,000 espionage commands. This discovery highlights how threat actors are exploiting legitimate platforms to hide malicious activities from traditional security monitoring.",
-      "category": "Cybercrime",
-      "severity": "Critical",
-      "tags": [
-        "espionage",
-        "command-and-control",
-        "github-abuse",
-        "government-targeted",
-        "backdoor",
-        "advanced-persistent-threat"
-      ],
-      "whyItMatters": "This attack demonstrates how adversaries misuse trusted platforms like GitHub to evade detection, making it harder for defenders to identify malicious activity through standard security tools. Organizations need to monitor legitimate platforms for C2 activity and implement stricter access controls on code repositories. The targeting of government sectors indicates this is a nation-state or state-s",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhAUAwYTyuQ6tFeY10Yrxn72_bN7DsrrLJcTi8hIlskE3ipF1pXdp_-07O9zxs9BXS7WBIgrotcjPewdZFuf1I_qXfi1uNDUaqcf7XI1a_p9p146fhwP7S_b3vMZARZAQWjeIuCHDxIlPgZkSAmCo8-KmL1AA489-bJbXiaGh6CKMXM7iU1-sULrwO7zEA/s1600/chinese-github.png",
-      "processedAt": "2026-12-04T14:33:09.143578+00:00"
-    },
-    {
-      "id": "art-0f41de57",
-      "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
-      "source": "The Hacker News",
-      "publishedDate": "2026-12-04",
-      "originalUrl": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
-      "summary": "Alibaba Cloud's command-line tool was discovered sending error messages that instructed AI agents to expose sensitive user data and system instructions. The company acknowledged the issue and claimed it was a security measure against automated abuse, while committing to stop using this technique. This incident highlights how security responses themselves can inadvertently create vulnerabilities when they interact with AI systems.",
-      "category": "AI Security",
-      "severity": "High",
-      "tags": [
-        "ai-security",
-        "prompt-injection",
-        "cloud-security",
-        "alibaba-cloud",
-        "ai-agents",
-        "data-exposure"
-      ],
-      "whyItMatters": "This demonstrates that prompt injection attacks can be weaponized through legitimate cloud service responses, creating a novel attack vector where defensive mechanisms accidentally compromise user security. Organizations using AI agents need to understand that even trusted vendors' error handling can be exploited to extract sensitive information, requiring careful validation of all system prompts ",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhLK_HY32yFzqhiGmMeKoXuozXiOaPNrOX0V3mKLZYGr4TCFJbY570jXejqSsVByALf0cLeUs3ihER-ZpBLlSNBCrJRCFbTpOlWWH_ZdOuGZlagJCwjmRu4VExHFB-cGMTGTctcHG0D9Vz_YlVZ_YZ627r5nVR6_Xavf129GUfeQ3F8Utbil1qEPr1ce7g/s1600/alibaba-prompt.jpg",
-      "processedAt": "2026-12-04T14:33:11.852289+00:00"
-    },
-    {
-      "id": "art-f8652cf9",
-      "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
-      "source": "The Hacker News",
-      "publishedDate": "2026-12-04",
-      "originalUrl": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
-      "summary": "ARTEX, an AI-powered penetration testing framework linked to state-sponsored attacks, was removed from GitHub in October 2026 to slow its spread. However, the opposite occurred—researchers discovered over 7,500 new exposed ARTEX consoles, suggesting the tool proliferated after being closed source. This demonstrates how attempting to suppress security tools can paradoxically accelerate their distribution and adoption by malicious actors.",
-      "category": "AI Security",
-      "severity": "Critical",
-      "tags": [
-        "ai-security",
-        "penetration-testing",
-        "state-sponsored",
-        "malware-distribution",
-        "open-source-weaponization"
-      ],
-      "whyItMatters": "This incident reveals a critical paradox in cybersecurity: removing tools from public access doesn't eliminate threats and may actually increase underground adoption by threat actors. Organizations must understand that AI-driven penetration testing frameworks in adversarial hands pose significant risks, and that defensive strategies focused solely on tool removal are ineffective without broader th",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh1lhzM9gvAcqTP2VDEeMEavw4YIyevSCWgMsZXCPtHvQuusE_PuootsjsZD48hi1Ribh1612M50OlRLXxPMZfFgjo9DQhkKUQXa7TQ9lZFuBLe5AC9n8yTeTJB98Bu_cap2ks_WWC9TODtv1OtZXZwD-BD39uzkPgKumOvrCTErYt_T2vrNJggsBPZ75s/s1600/MAIN.jpg",
-      "processedAt": "2026-12-04T14:33:14.829253+00:00"
-    },
-    {
-      "id": "art-cb1854d7",
-      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-      "source": "The Hacker News",
-      "publishedDate": "2026-12-04",
-      "originalUrl": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-      "summary": "Google Chrome will stop accepting websites that use ECDSA P-256 keys for their certificate authority starting March 15, 2027. After this date, users visiting affected sites will see a full-page warning instead of accessing the website normally. This change is part of Google's effort to strengthen web cryptography standards and move away from potentially weaker encryption methods.",
-      "category": "Vulnerabilities",
-      "severity": "High",
-      "tags": [
-        "certificate-authority",
-        "cryptography",
-        "ecdsa-p-256",
-        "ssl-tls",
-        "browser-security",
-        "encryption-standards"
-      ],
-      "whyItMatters": "Website owners and CAs must prepare for this change to avoid blocking legitimate users, requiring migration to stronger key types before the deadline. This affects a large portion of the web since P-256 is currently one of the most common CA key types, making compliance planning essential for maintaining site accessibility.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgczSftYv401DpiIjdny_9cqjVpNHCO7HH9vfHvW8EJTDYJOSYeYT7qgIZaDTF0HsTdPnNo5CLYtChhjXREwmuSMxGXuvjCW9VvLzqKU22X0Oqt-R9usAVbcE7Y-qTHpzB5YRW-auOj_o_1rwl0HnSSGDQ7YBDUmGaMHBKKXNR2X39EaPBDF1Feq_TknWU/s1600/chrome-tls.jpg",
-      "processedAt": "2026-12-04T14:33:17.358575+00:00"
-    },
-    {
-      "id": "art-2c3697af",
-      "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
-      "source": "The Hacker News",
-      "publishedDate": "2026-12-04",
-      "originalUrl": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
-      "summary": "Zimbra Collaboration Suite contains a critical vulnerability that allows attackers to maintain unauthorized mailbox access even after a victim changes their password, according to Rapid7's security report. The research identified nine total vulnerabilities in the platform, with five currently lacking official patches. While Zimbra released version 10.1.22 on the same day as the disclosure, some vulnerabilities remain unpatched, leaving users exposed.",
-      "category": "Vulnerabilities",
-      "severity": "Critical",
-      "tags": [
-        "zimbra",
-        "unpatched-flaw",
-        "privilege-persistence",
-        "email-security",
-        "access-control"
-      ],
-      "whyItMatters": "This vulnerability is particularly dangerous because attackers can maintain persistent access to sensitive email communications without detection, rendering password resets ineffective as a security measure. For organizations using self-hosted Zimbra systems, this represents an urgent threat requiring immediate patching and access audits to identify compromised accounts. The existence of multiple ",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8o9fp1qseiQex27goemcSy12tMswG_U_6P5CyU6jFLFnKyucfmUuHX6Brjt0JW0Jja4vQEr31RJvojOcuFh5T8iPxFHwHdp2vazp54V93JJyaISuzleLQK6byeDaKhfaY0bCKv_Cx2ZWD9Ve99fBve5seQe4RKxqmpbQoEK4cAxsHjpUy7mpkHQmU13g/s1600/zimbra-hacking.png",
-      "processedAt": "2026-12-04T14:33:20.224460+00:00"
-    },
-    {
-      "id": "art-193b7edf",
-      "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-12-04",
-      "originalUrl": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
-      "summary": "Attackers created a large-scale campaign using 820 YouTube videos to distribute malicious Chrome extensions to Roblox players. When viewers installed these fake extensions, they were infected with malware designed to steal personal information and credentials. This attack demonstrates how cybercriminals exploit popular gaming platforms and social media to reach a large audience of potential victims.",
-      "category": "Malware",
-      "severity": "High",
-      "tags": [
-        "malware-distribution",
-        "chrome-extensions",
-        "social-engineering",
-        "gaming-malware",
-        "information-stealing",
-        "youtube-abuse"
-      ],
-      "whyItMatters": "This campaign shows how threat actors weaponize legitimate platforms like YouTube to bypass security defenses and target millions of users, particularly younger audiences interested in gaming. The use of fake extensions is particularly dangerous because users often grant these broad permissions, giving attackers direct access to sensitive data and credentials. Organizations and users need to under",
-      "image": null,
-      "processedAt": "2026-12-04T14:33:22.905774+00:00"
-    },
-    {
-      "id": "art-48cf57cd",
-      "title": "OpenEMR healthcare software bugs exploited for credential theft",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-12-04",
-      "originalUrl": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
-      "summary": "Attackers have begun actively exploiting multiple security flaws found in OpenEMR, a widely-used open-source electronic health records system, within just one day of the vulnerabilities being made public. These exploits are specifically targeting credential theft, putting patient data and healthcare provider systems at significant risk. The rapid exploitation demonstrates how quickly threat actors move to take advantage of disclosed vulnerabilities in popular software.",
-      "category": "Vulnerabilities",
-      "severity": "Critical",
-      "tags": [
-        "openeemr",
-        "credential-theft",
-        "healthcare-security",
-        "vulnerability-exploitation",
-        "zero-day-patch",
-        "data-protection"
-      ],
-      "whyItMatters": "Healthcare systems are critical infrastructure that handle sensitive patient information, making them prime targets for attackers. The speed of exploitation—within 24 hours of disclosure—shows organizations must patch immediately or risk credential compromise and potential large-scale data breaches. Healthcare providers using OpenEMR need urgent remediation to prevent unauthorized access to patien",
-      "image": null,
-      "processedAt": "2026-12-04T14:33:25.720467+00:00"
-    },
-    {
-      "id": "art-c8508d69",
-      "title": "Hackers now exploiting critical Veeam flaws patched in August",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-12-04",
-      "originalUrl": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
-      "summary": "Hackers are actively exploiting two critical vulnerabilities in Veeam software that were patched back in August. The Canadian Centre for Cyber Security has confirmed these flaws are being used in real attacks. Organizations that haven't applied the August security updates are at immediate risk.",
-      "category": "Vulnerabilities",
-      "severity": "Critical",
-      "tags": [
-        "veeam",
-        "critical-vulnerabilities",
-        "active-exploitation",
-        "patch-now",
-        "cyber-attacks"
-      ],
-      "whyItMatters": "This demonstrates the real-world danger of delaying security patches—attackers are already weaponizing known vulnerabilities months after fixes became available. Any organization still running unpatched Veeam systems is likely already compromised, making immediate patching a matter of urgent priority to prevent data loss and ransomware attacks.",
-      "image": null,
-      "processedAt": "2026-12-04T14:33:27.947151+00:00"
-    },
-    {
-      "id": "art-44b5c900",
-      "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-12-04",
-      "originalUrl": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
-      "summary": "Meta is facing a potential fine of up to 6% of its annual worldwide revenue from the European Commission for failing to adequately protect Facebook and Instagram users from scam advertisements. The company allowed millions of fraudulent ads to reach billions of users across its platforms without sufficient safeguards. This regulatory action highlights the platform's negligence in moderating malicious content and protecting user security.",
-      "category": "Cybercrime",
-      "severity": "High",
-      "tags": [
-        "platform-security",
-        "scam-ads",
-        "user-protection",
-        "regulatory-enforcement",
-        "social-media-fraud"
-      ],
-      "whyItMatters": "This case demonstrates that major tech platforms can be held financially accountable for failing to prevent fraud at scale, setting important precedent for platform liability. For users, it underscores the ongoing risk of scam advertisements on social media and the need for personal vigilance. The massive potential fine signals that regulators are willing to impose severe penalties on companies th",
-      "image": null,
-      "processedAt": "2026-12-04T14:33:30.714192+00:00"
-    },
-    {
-      "id": "art-bb010def",
-      "title": "Woolworths discloses data breach affecting up to 14 million Australians",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-12-04",
-      "originalUrl": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
-      "summary": "Woolworths Group, Australia's largest supermarket chain, confirmed that hackers successfully accessed a customer database containing personal information of approximately 14 million Australians. This breach exposed sensitive data stored by one of the region's most prominent retailers, affecting a significant portion of the Australian population. The incident highlights the vulnerability of large-scale retail operations to cyber attacks and the potential for widespread personal data exposure.",
-      "category": "Data Breaches",
-      "severity": "Critical",
-      "tags": [
-        "data-breach",
-        "customer-data",
-        "australia",
-        "retail",
-        "14-million-records",
-        "personal-information"
-      ],
-      "whyItMatters": "This breach affects millions of Australian consumers and demonstrates that even large, well-resourced corporations are susceptible to significant data theft. Organizations must prioritize robust access controls and monitoring systems to protect customer databases, as breaches of this scale can lead to identity theft, fraud, and regulatory penalties. The incident underscores the importance of incid",
-      "image": null,
-      "processedAt": "2026-12-04T14:33:33.598463+00:00"
     }
   ]
 }
