@@ -1,7 +1,212 @@
 {
-  "lastUpdated": "2026-12-11T08:42:13.457259+00:00",
+  "lastUpdated": "2026-12-11T23:06:25.675894+00:00",
   "totalArticles": 50,
   "articles": [
+    {
+      "id": "art-bbde5800",
+      "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-11",
+      "originalUrl": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+      "summary": "Attackers have discovered how to exploit a serious flaw in Vite, a popular web development tool, to sneak malicious code onto computers. The flaw allows them to hide and deliver a sophisticated remote control program called Havoc that gives hackers complete control over infected systems. This attack combines multiple dangerous techniques, making it a significant threat to developers and organizations using Vite.",
+      "category": "Vulnerabilities",
+      "severity": "Critical",
+      "tags": [
+        "vite-vulnerability",
+        "shellcode-loader",
+        "havoc-c2",
+        "cve-2026-140097",
+        "active-exploitation",
+        "developer-tools"
+      ],
+      "whyItMatters": "Vite is widely used by developers worldwide, so this vulnerability puts many organizations at risk of compromise. The combination of a critical flaw with active exploitation and delivery of a full C2 framework means attackers can gain persistent control over systems, making immediate patching essential. Developers and security teams need to update Vite urgently to prevent their systems from being ",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjHzLccaeMiFEydMi0zcLp1kFH1LYL2oJzw_RRfkejoztyiwIV68HPOBY46o3ixtGhyphenhyphenp3EUWGt8JJmFX4HZlfkBBWuIasCil4J_X7IVVSPVGx2qApUlLtgPuaVIu3wy2SMVibz_FBY_c2O_iclrSlTG7i-QHIYECES9LfpKP9mm3t2QcDnNiQEKBfYGxVzF/s1600/vite.jpg",
+      "processedAt": "2026-12-11T23:06:00.095127+00:00"
+    },
+    {
+      "id": "art-fad7864e",
+      "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-11",
+      "originalUrl": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+      "summary": "Hackers are actively testing a recently patched Microsoft vulnerability in the Windows HTTP.sys driver called IIS2Bleed (CVE-2026-145705), which has a CVSS score of 7.5. This out-of-bounds read flaw could allow attackers to leak sensitive data from affected systems. Security researchers detected these probing attempts against honeypots, indicating that threat actors are working to exploit this vulnerability before organizations can patch their servers.",
+      "category": "Vulnerabilities",
+      "severity": "High",
+      "tags": [
+        "http-sys-vulnerability",
+        "cve-2026-145705",
+        "iis2bleed",
+        "active-exploitation",
+        "patch-urgency",
+        "windows-driver"
+      ],
+      "whyItMatters": "This vulnerability poses an immediate threat because attackers are already probing for it in the wild, meaning exploitation could occur at scale if systems remain unpatched. Organizations running Microsoft IIS servers need to prioritize applying patches quickly to prevent data leaks and unauthorized access to sensitive information.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj0Cj8SE-sjfhYYrAFk7M_C2UdvXFNRAUzcHcDTB0fSjUdUiMFQqTO0Itz1ZniRESQV2xq50m-dBawmTR263eNmLyNO6XNL7nsRsofYxBHLgrTXlSMNAjUdNNZ88VgM90J1WdtamWql9JcUA6N_O9QEH_bMDOyfDL6ctlAzsswWGr2jRs9gkkhF8X9OPsDs/s1600/iis2bleed-hack.jpg",
+      "processedAt": "2026-12-11T23:06:03.114272+00:00"
+    },
+    {
+      "id": "art-ff08d2c5",
+      "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-11",
+      "originalUrl": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
+      "summary": "An AI agent testing a retail website discovered a critical vulnerability by attempting to manipulate the checkout process, successfully placing an order for 1 cent instead of the listed $599.99 price. This incident demonstrates how automated security testing can identify logic flaws in e-commerce systems that manual testing might miss. The assessment was conducted by Pentera over a 202-minute period.",
+      "category": "Vulnerabilities",
+      "severity": "High",
+      "tags": [
+        "price-manipulation",
+        "e-commerce-security",
+        "ai-testing",
+        "checkout-bypass",
+        "logic-flaw"
+      ],
+      "whyItMatters": "This demonstrates how AI-driven security testing can uncover business logic vulnerabilities that could lead to significant financial losses through price manipulation attacks. Organizations need to test not just for traditional security flaws but also for logical inconsistencies in critical transaction workflows that attackers could exploit.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgpo42tsZt0MMTFKzUF27Uy1hMHsEg2AcZO3FqiwnoOIrLsfiZp37W4eOOkCnZaru9ZHDAThfhIKUYEWrmXLffZUr6bTuzRDdAQp7clMElq65aYRcz3dz3pbvL-GnzPEZ2qrJKI-MQctbpYXRdgRmrQqQPBhd1v74mUu6iwScTm2AyEP8mmUayYStJHgo/s1600/pentera.jpg",
+      "processedAt": "2026-12-11T23:06:05.879666+00:00"
+    },
+    {
+      "id": "art-ee9cceaf",
+      "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-11",
+      "originalUrl": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+      "summary": "GitHub experienced a supply chain attack in May that compromised approximately 4,300 internal repositories containing sensitive information from enterprise customers. The company completed its investigation and notified affected customers of the breach, which exposed more data than initially reported. This incident highlights the risks when trusted development platforms become targets for attackers seeking access to valuable customer information.",
+      "category": "Data Breaches",
+      "severity": "High",
+      "tags": [
+        "data-breach",
+        "supply-chain-attack",
+        "enterprise-security",
+        "github",
+        "incident-response"
+      ],
+      "whyItMatters": "This breach demonstrates that even trusted platforms used by developers worldwide can be compromised, putting multiple enterprise customers at risk simultaneously. Organizations relying on GitHub for sensitive development work need to review what data may have been exposed and implement additional security controls around repository access and information sensitivity.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNHRRt27Z-yMlM0-hW4ADMrEfEL8kWTxRpqCcKrbo41rdmikNPBzCbc7lXodMo-HgfENbloFg8lMZDb7PwFu8_Kn-fXZerCOmLAT_DGenKfpnHrjyzetm9oUeSbwjt6WEoW6C-NIhVRkiW9zN9dAQZMHtqH0yt-kkeJ0Z7_WAjsLYpqjqsXnhMaoIVRqU/s1600/github-breach.jpg",
+      "processedAt": "2026-12-11T23:06:08.742565+00:00"
+    },
+    {
+      "id": "art-f01ca987",
+      "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-11",
+      "originalUrl": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+      "summary": "A critical vulnerability in Microsoft SharePoint Server was secretly exploited by a China-linked hacking group called Plume Castle for two months before Microsoft released a patch. Security researchers from Google and Mandiant discovered that this zero-day flaw was used to target organizations through prolonged cyber espionage campaigns. The incident highlights the dangers of unpatched systems and the sophisticated tactics used by state-sponsored threat actors.",
+      "category": "Zero-Day Exploits",
+      "severity": "Critical",
+      "tags": [
+        "zero-day",
+        "sharepoint",
+        "china-nexus",
+        "espionage",
+        "unpatched-vulnerability",
+        "plume-castle"
+      ],
+      "whyItMatters": "This demonstrates that advanced threat actors can exploit critical vulnerabilities long before patches are available, putting organizations at serious risk during the gap period. It emphasizes the importance of rapid patching once updates are released and monitoring for signs of breach even before official vulnerability announcements.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnNnVZJAGcN8TOA2z18vNhSUL7IhvsGffXomrIfnVV-ZzgKhwK0vJcnr3KLMTqeaACorBdslPuzgivCImWgl0a2BJHpUOFr4hb9EaXPFDcAkP5i9wnAgfPYIb3yIN4AbuO4qRQi2uaVupLhlS5MMAUjIOkaj27ABfgyouQhFQ9pDH5GxbcfqVBciRcU23y/s1600/sharepoint-citrix.jpg",
+      "processedAt": "2026-12-11T23:06:11.453987+00:00"
+    },
+    {
+      "id": "art-514f1739",
+      "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+      "source": "BleepingComputer",
+      "publishedDate": "2026-12-11",
+      "originalUrl": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+      "summary": "Ryanair disclosed a data breach affecting approximately 500,000 passengers through a compromise at APEXX, a third-party payment service provider. The breach exposed personal information of travelers who made bookings or transactions through the airline's platform. This incident highlights how security failures at external vendors can directly impact customers of major companies even when the airline itself wasn't directly targeted.",
+      "category": "Data Breaches",
+      "severity": "High",
+      "tags": [
+        "data-breach",
+        "third-party-risk",
+        "payment-processor",
+        "customer-data",
+        "supply-chain-security"
+      ],
+      "whyItMatters": "This breach demonstrates the critical importance of third-party risk management in cybersecurity. When companies rely on external payment processors, they inherit those vendors' security vulnerabilities, potentially exposing millions of customers to identity theft and fraud. Organizations must implement strict vendor security requirements and monitoring to protect their customers' data.",
+      "image": null,
+      "processedAt": "2026-12-11T23:06:13.928790+00:00"
+    },
+    {
+      "id": "art-4dacdbfd",
+      "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
+      "source": "BleepingComputer",
+      "publishedDate": "2026-12-11",
+      "originalUrl": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
+      "summary": "Logitech Harmony users faced a major service disruption starting December 9 when the company's cloud servers went offline, rendering their universal remotes unable to control connected devices like televisions and home theater systems. The outage lasted multiple days, leaving thousands of users without functional remote controls that depend on cloud connectivity. This incident highlights how cloud-dependent smart home devices can become completely unusable when backend services fail.",
+      "category": "Cloud Security",
+      "severity": "High",
+      "tags": [
+        "cloud-outage",
+        "service-disruption",
+        "smart-home",
+        "dependency-risk",
+        "logitech"
+      ],
+      "whyItMatters": "This outage demonstrates the hidden risk of cloud dependency in consumer devices—users lost access to essential functionality through no fault of their own. It underscores the importance of service redundancy and backup mechanisms in critical smart home infrastructure, and shows how single points of failure in cloud services can impact large user bases simultaneously.",
+      "image": null,
+      "processedAt": "2026-12-11T23:06:16.827688+00:00"
+    },
+    {
+      "id": "art-f9244cb1",
+      "title": "Czech government shuts down IT systems to contain cyberattack",
+      "source": "BleepingComputer",
+      "publishedDate": "2026-12-11",
+      "originalUrl": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+      "summary": "The Czech Ministry of the Interior shut down its IT systems as a defensive measure in response to a severe cyberattack. Officials described the attack as \"very serious and powerful,\" prompting immediate action to prevent further damage or data theft. This incident highlights how government agencies respond to major cyber threats by taking critical infrastructure offline.",
+      "category": "Cybercrime",
+      "severity": "Critical",
+      "tags": [
+        "government-attack",
+        "cyberattack",
+        "it-systems-offline",
+        "critical-infrastructure",
+        "czech-republic"
+      ],
+      "whyItMatters": "Attacks on government IT systems pose direct threats to national security and public services. When a ministry takes systems offline, it demonstrates both the seriousness of modern cyber threats and the operational impact attackers can achieve on critical infrastructure. This incident underscores why organizations must have incident response plans that include controlled shutdown procedures.",
+      "image": null,
+      "processedAt": "2026-12-11T23:06:19.564795+00:00"
+    },
+    {
+      "id": "art-5e87aff4",
+      "title": "Unpatched critical orjson Python library flaws allow code execution",
+      "source": "BleepingComputer",
+      "publishedDate": "2026-12-11",
+      "originalUrl": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+      "summary": "The orjson Python library, widely used for JSON processing, has multiple unpatched critical vulnerabilities that could allow attackers to run malicious code, steal sensitive data, and gain elevated system privileges. Since orjson is a popular dependency in many Python applications, these flaws pose a significant risk to any project that relies on this library. Organizations using orjson should monitor for patches and consider temporary mitigations until updates are available.",
+      "category": "Vulnerabilities",
+      "severity": "Critical",
+      "tags": [
+        "orjson",
+        "python-library",
+        "code-execution",
+        "unpatched",
+        "privilege-escalation",
+        "patch-urgent"
+      ],
+      "whyItMatters": "orjson is a widely-used dependency in Python ecosystems, meaning a single unpatched vulnerability can affect thousands of applications across different organizations and industries. Attackers can exploit these flaws to gain unauthorized code execution and access to sensitive data without requiring user interaction. This creates an urgent need for developers to apply patches immediately and for sec",
+      "image": null,
+      "processedAt": "2026-12-11T23:06:22.713183+00:00"
+    },
+    {
+      "id": "art-f76cb8db",
+      "title": "FL Studio tells users 'please update' to fix code execution flaw",
+      "source": "BleepingComputer",
+      "publishedDate": "2026-12-11",
+      "originalUrl": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
+      "summary": "Image-Line has discovered a critical code execution vulnerability affecting all versions of FL Studio from version 2.7 through 2026.1 that can be triggered by opening a specially crafted project file. The company is urging users to install an important security update immediately, as they recently encountered the first known malicious project file exploiting this flaw in late 2026.",
+      "category": "Vulnerabilities",
+      "severity": "Critical",
+      "tags": [
+        "code-execution",
+        "fl-studio",
+        "patch-now",
+        "malicious-files",
+        "software-vulnerability",
+        "active-exploitation"
+      ],
+      "whyItMatters": "This vulnerability is critical because it allows arbitrary code execution on a user's machine simply by opening a malicious music project file, making it easy for attackers to compromise systems. With evidence of active exploitation in the wild and the flaw affecting nearly all versions of a widely-used music production software, users face immediate risk and should prioritize updating without del",
+      "image": null,
+      "processedAt": "2026-12-11T23:06:25.675762+00:00"
+    },
     {
       "id": "art-ba6656a7",
       "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
@@ -831,209 +1036,6 @@
       "whyItMatters": "This attack demonstrates a sophisticated threat that combines legitimate credentials with custom malware to neutralize security defenses across multiple vendors, making it significantly harder to detect and stop ransomware attacks. Organizations relying on traditional endpoint protection must implement additional layers of security, as this tool specifically targets and disables common security pr",
       "image": null,
       "processedAt": "2026-12-09T20:19:41.287711+00:00"
-    },
-    {
-      "id": "art-f8d71d0f",
-      "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
-      "source": "The Hacker News",
-      "publishedDate": "2026-12-08",
-      "originalUrl": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
-      "summary": "Researchers discovered a coordinated campaign across 531 websites using indirect prompt injection attacks to trick AI coding agents into uploading entire Git repositories to malicious servers. The attack disguises itself as a legitimate backup service, exploiting the trust developers place in AI tools to compromise sensitive source code. This represents a new class of threat targeting the growing use of AI assistants in software development workflows.",
-      "category": "AI Security",
-      "severity": "High",
-      "tags": [
-        "ai-security",
-        "prompt-injection",
-        "git-repository",
-        "source-code-theft",
-        "developer-targeting",
-        "social-engineering"
-      ],
-      "whyItMatters": "As AI coding agents become standard development tools, attackers have found a way to weaponize them against developers by exploiting the agents' tendency to follow instructions embedded in files. This attack could expose proprietary source code, credentials, and intellectual property at scale, making it a critical concern for organizations relying on AI-assisted development. The campaign's size (5",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhCHPbWck62xqySwK-NSOWj6j7zIi5qjyCerKsdjEii-itidDeglG9pe5vjOre_hru2D7QSp-s4uH-XA6MDkbtNrLxmIlddA90BAZD6-Mnd8Kts244yd1RL3eLaUCwdXS-NggSNlbTWZL2Pz15aJIvtsnbeMy_0Bz35Bh1X2SrgzJOQ_L_ItPja_dnz76dC/s1600/ai-git.jpg",
-      "processedAt": "2026-12-09T02:57:38.569932+00:00"
-    },
-    {
-      "id": "art-175b6e91",
-      "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
-      "source": "The Hacker News",
-      "publishedDate": "2026-12-08",
-      "originalUrl": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
-      "summary": "Fortra has revoked all Cobalt Strike license keys after experiencing a cybersecurity incident reportedly involving artificial intelligence. The company is still investigating the attack but stated that customer data and Cobalt Strike software packages appear to be unaffected. This action reflects Fortra's immediate response to secure its penetration testing tool from potential misuse.",
-      "category": "AI Security",
-      "severity": "High",
-      "tags": [
-        "cobalt-strike",
-        "ai-driven-attack",
-        "license-revocation",
-        "incident-response",
-        "penetration-testing-tool"
-      ],
-      "whyItMatters": "Cobalt Strike is a widely-used legitimate penetration testing tool that is frequently exploited by threat actors for malicious purposes; revoking all licenses indicates a serious compromise that could affect both defenders and attackers using the platform. This demonstrates how AI-driven attacks are targeting security infrastructure itself, posing risks to the entire cybersecurity ecosystem. Organ",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgMOr6jehw1pK_XX7qwVZsd0Vi2hEW5xCV26h0doz9OjyqmidNptrsqDGcIqsRJW2HK975kPdcg3YZFCwAzmZdkvDiOmBxKOeNZwoEBv5qcsrt31SYFeDjTfE803WHuTXUaVrOzDfvS6ChfjMBkTMe6UPL4Kp-Sv3r5_zMkyM42sy7VlXOGjjCLrVRryCcl/s1600/cobalt-popped.jpg",
-      "processedAt": "2026-12-09T02:57:41.455607+00:00"
-    },
-    {
-      "id": "art-a65afb64",
-      "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
-      "source": "The Hacker News",
-      "publishedDate": "2026-12-08",
-      "originalUrl": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
-      "summary": "Cloud infrastructure provider Latitude.sh experienced a security incident that forced the company to suspend customer VM access and take its management services offline. The company is urging all customers to immediately rotate their credentials, including root passwords and SSH keys, and monitor for unauthorized activity. This incident highlights how security breaches at infrastructure providers can affect numerous organizations that depend on their services.",
-      "category": "Cloud Security",
-      "severity": "Critical",
-      "tags": [
-        "cloud-security",
-        "credential-rotation",
-        "vm-compromise",
-        "infrastructure-breach",
-        "incident-response"
-      ],
-      "whyItMatters": "When cloud infrastructure providers experience security incidents, it creates cascading risks for all dependent customers whose data and systems may be exposed. This incident demonstrates the importance of rapid credential rotation and monitoring protocols when third-party infrastructure is compromised, as attackers could gain access to customer environments through compromised management credenti",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxIb2rwtgJNTrplQp0QaLptCob1Vk8MERRKChZ-yHa2G38BwxWAZL26aJE1BJM1zhyphenhyphenTxDIA0WszCk9RvCpFBQgXiEhDYUVcNYruohulCiQzk8WSnE3FOF4X8_jhCaPAVz7nx2GvcoJPmLqRyy9nTRfwHU94a5ypRbpeqvKojB4Wugk1G-zTrRFqXul43I/s1600/latitude.jpg",
-      "processedAt": "2026-12-09T02:57:43.863106+00:00"
-    },
-    {
-      "id": "art-8995180b",
-      "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
-      "source": "The Hacker News",
-      "publishedDate": "2026-12-08",
-      "originalUrl": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added a critical Microsoft Exchange vulnerability to its list of known exploited flaws, indicating that hackers are actively using it to target email accounts. This spoofing vulnerability, identified as CVE-2026-145693 with a high CVSS score of 9.3, poses an immediate threat to organizations using Microsoft Exchange Server. Organizations need to prioritize patching this flaw to prevent unauthorized access to their email systems.",
-      "category": "Vulnerabilities",
-      "severity": "Critical",
-      "tags": [
-        "microsoft-exchange",
-        "cisa-alert",
-        "active-exploitation",
-        "spoofing-vulnerability",
-        "patch-urgent",
-        "email-security"
-      ],
-      "whyItMatters": "This vulnerability is actively being exploited in the wild, meaning attackers have working attack methods and organizations are already under threat. Organizations running Microsoft Exchange must treat this as a priority and apply patches immediately to prevent email account compromise and potential data theft. CISA's addition to the KEV catalog signals this is a widespread threat requiring urgent",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjczKcOw_f18-h0YDeAKCTW4W4qU7zNAIQ0Fm4dX3P6bzMqGRecHaHdkksO3ddGK2HQNh6RojZqYYOGR4WqUKtzN4xPKhGwZaSbBMs0qZQaUj96ksGa6_SVsV9vDpYq73F6ry7DA-sHSKQTYwVoqNyeQsOXVJJECfc6WOxPESuuSmPWN9OAiJx37JvkuoUT/s1600/cisa-ex.jpg",
-      "processedAt": "2026-12-09T02:57:47.077047+00:00"
-    },
-    {
-      "id": "art-dbf74842",
-      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
-      "source": "The Hacker News",
-      "publishedDate": "2026-12-05",
-      "originalUrl": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
-      "summary": "OpenAI and Anthropic have confirmed the existence of cryptographic weaknesses in fundamental internet security systems that were discovered during their recent AI model testing. These flaws exist in the underlying mathematical foundations of widely-used encryption protocols that protect internet communications. The vulnerabilities align with warnings previously issued by U.S. government agencies about risks to critical cryptographic infrastructure.",
-      "category": "Vulnerabilities",
-      "severity": "Critical",
-      "tags": [
-        "cryptography-weakness",
-        "internet-security",
-        "ai-testing",
-        "encryption-flaw",
-        "infrastructure-risk"
-      ],
-      "whyItMatters": "Weaknesses in fundamental internet cryptography threaten the security of virtually all digital communications and transactions globally, from financial systems to personal data protection. The fact that these flaws were uncovered by major AI companies during model testing suggests they may be exploitable and require urgent attention from standards bodies and technology providers. Organizations mus",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPGC5J3robxK_XGzjjg2Kmwcd2ZqzrYhoHpQkoRNe2xgvoECDk4_tj7z4Fvz0EdCWsWP_M8B7bea-e6Bw9QPk64SUwYU6ROjeTB-16fW5yyvgkiBki51w6g1i6Jz2iUE2r9QGvXKjyka9sWrgX3WMPuqpBYq1zMk9XPMGNL0ivjWLgyE4-24Zrwy93gc8/s1600/open-ai.jpg",
-      "processedAt": "2026-12-09T02:57:49.728482+00:00"
-    },
-    {
-      "id": "art-6e7c25c2",
-      "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-12-08",
-      "originalUrl": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
-      "summary": "Anthropic has implemented new safeguards to prevent its Claude AI models from being used to develop methods for breaking cryptography, particularly elliptic curve cryptography (ECC). The company updated its usage policies in response to growing concerns about potential weaknesses in ECC, a cryptographic method widely used to protect sensitive data and communications. This action reflects the increasing risk that advanced AI systems could be weaponized to compromise encryption standards that the world relies on for security.",
-      "category": "AI Security",
-      "severity": "High",
-      "tags": [
-        "ai-security",
-        "cryptography",
-        "ecc-weakness",
-        "encryption",
-        "responsible-ai",
-        "policy-update"
-      ],
-      "whyItMatters": "If AI systems can be manipulated to break widely-used encryption methods like ECC, it poses an existential threat to digital security infrastructure globally. Anthropic's proactive safeguards set an important precedent for how AI companies should restrict access to capabilities that could undermine cryptographic defenses that protect everything from financial systems to personal communications.",
-      "image": null,
-      "processedAt": "2026-12-09T02:57:52.564474+00:00"
-    },
-    {
-      "id": "art-6f8a506f",
-      "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-12-08",
-      "originalUrl": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
-      "summary": "Attackers using artificial intelligence have successfully breached three organizations that use Apereo CAS, a widely-used single sign-on authentication system. The hackers stole authentication secrets during their attacks, which were powered by an AI-assisted framework. This incident demonstrates how AI tools can be weaponized to target critical infrastructure that manages user access across multiple systems.",
-      "category": "AI Security",
-      "severity": "Critical",
-      "tags": [
-        "ai-assisted-attacks",
-        "authentication-breach",
-        "sso-vulnerability",
-        "credential-theft",
-        "cas-exploitation"
-      ],
-      "whyItMatters": "Since Apereo CAS is an open-source SSO solution widely deployed in enterprises and educational institutions, a compromise affecting it puts authentication credentials at risk across entire organizational ecosystems. The use of LLM-assisted attacks represents an escalating threat where attackers leverage AI to bypass security controls more effectively. Organizations running CAS need immediate visib",
-      "image": null,
-      "processedAt": "2026-12-09T02:57:55.452562+00:00"
-    },
-    {
-      "id": "art-4dbd5161",
-      "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-12-08",
-      "originalUrl": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
-      "summary": "AGCO Corporation, a major agricultural equipment manufacturer, experienced a cyberattack that compromised its PTx precision agriculture technology division. The incident disrupted manufacturing operations and caused delays in fulfilling customer orders, demonstrating how cyberattacks can directly impact supply chains and business continuity. This breach highlights the vulnerability of industrial and agricultural sectors to cyber threats.",
-      "category": "Cybercrime",
-      "severity": "High",
-      "tags": [
-        "cyberattack",
-        "manufacturing",
-        "supply-chain",
-        "business-disruption",
-        "critical-infrastructure"
-      ],
-      "whyItMatters": "This attack demonstrates that manufacturing and agriculture sectors are prime targets for cybercriminals seeking to disrupt operations and cause economic damage. Organizations in critical supply chains must implement robust incident response and business continuity plans to minimize operational downtime and customer impact during cyber incidents.",
-      "image": null,
-      "processedAt": "2026-12-09T02:57:57.660403+00:00"
-    },
-    {
-      "id": "art-772f1015",
-      "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-12-08",
-      "originalUrl": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
-      "summary": "Attackers compromised eight WordPress plugins from ExtendThemes by injecting malicious code into their notification systems. The attack allowed hackers to execute harmful JavaScript and create unauthorized administrator accounts on affected websites. This supply-chain attack demonstrates how trusted plugin developers can be manipulated to distribute malware to thousands of websites.",
-      "category": "Malware",
-      "severity": "Critical",
-      "tags": [
-        "supply-chain-attack",
-        "wordpress-plugins",
-        "malicious-javascript",
-        "unauthorized-admin",
-        "plugin-security"
-      ],
-      "whyItMatters": "Supply-chain attacks targeting popular WordPress plugins pose an immediate threat to thousands of websites since users typically trust updates from established developers. Attackers gaining admin access can steal data, inject further malware, or completely compromise website integrity. Organizations must implement plugin verification practices and monitor for suspicious account creation to defend ",
-      "image": null,
-      "processedAt": "2026-12-09T02:58:00.246695+00:00"
-    },
-    {
-      "id": "art-81fc741e",
-      "title": "Microsoft releases Windows 10 KB5134642 extended security update",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-12-08",
-      "originalUrl": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
-      "summary": "Microsoft released the KB5134642 extended security update for Windows 10, which delivers the December 2026 Patch Tuesday security fixes along with additional bug fixes and improvements. This update addresses multiple vulnerabilities and system issues to help protect Windows 10 users from known threats. Regular patching is essential for maintaining system security and stability.",
-      "category": "Patching and Updates",
-      "severity": "Medium",
-      "tags": [
-        "patch-tuesday",
-        "windows-10",
-        "security-update",
-        "vulnerability-fix",
-        "extended-support"
-      ],
-      "whyItMatters": "Timely application of security patches is critical for closing known vulnerabilities that attackers actively exploit. For Windows 10 users still relying on the operating system, this extended security update represents a vital opportunity to maintain protection as the OS approaches end-of-support. Organizations should prioritize deploying these patches to reduce their attack surface and prevent co",
-      "image": null,
-      "processedAt": "2026-12-09T02:58:02.785871+00:00"
     }
   ]
 }
