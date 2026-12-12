@@ -1,7 +1,215 @@
 {
-  "lastUpdated": "2026-12-12T08:58:48.875433+00:00",
+  "lastUpdated": "2026-12-12T21:52:06.586591+00:00",
   "totalArticles": 50,
   "articles": [
+    {
+      "id": "art-14b7e641",
+      "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-12",
+      "originalUrl": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+      "summary": "Ledger discovered a vulnerability in its hardware wallet devices that could allow attackers to steal private keys after enough transactions have been signed. The flaw affects Taproot Bitcoin accounts and 7 other cryptocurrency apps running on Ledger devices, particularly older versions of the Bitcoin app before version 2.6.0. Users are urged to update their apps immediately and transfer their funds to secure their assets.",
+      "category": "Vulnerabilities",
+      "severity": "Critical",
+      "tags": [
+        "ledger",
+        "private-key-exposure",
+        "cryptocurrency-wallet",
+        "patch-urgent",
+        "hardware-security",
+        "bitcoin-vulnerability"
+      ],
+      "whyItMatters": "This vulnerability directly threatens cryptocurrency holdings by exposing private keys to extraction, which is the cryptographic equivalent of stealing someone's bank account credentials. Users with affected hardware wallets face imminent risk of fund theft, making immediate patching and asset migration essential for protecting real financial value.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhB0c1n3jza7Gj12G5r3LvSPBre5oa2CVFKTGzkEe7tDQuS7UsL5MNZgBqtm8NO4sOHS2X7QEF-Qm7SxsLS3rnVnHaMKzKS48C5kWrVzbWetJiVyBmlIFJayWiK_VeaZphL7jfJ7UOKjRq3yg3WCiSqNaO8SZpqlAQZx9je-q9eD2BvfVhroKo8i7t3DB3o/s1600/leger.png",
+      "processedAt": "2026-12-12T21:51:39.936556+00:00"
+    },
+    {
+      "id": "art-00c050cf",
+      "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-12",
+      "originalUrl": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+      "summary": "HashiCorp, now owned by IBM, confirmed that its HCP Terraform cloud service experienced a security breach affecting a limited number of customers. The service has been offline since Wednesday due to unauthorized access, and the company has directly notified affected customers. As of the report date, the service remained fully down with no estimated restoration time provided.",
+      "category": "Data Breaches",
+      "severity": "High",
+      "tags": [
+        "cloud-security",
+        "data-breach",
+        "infrastructure-as-code",
+        "service-outage",
+        "customer-notification"
+      ],
+      "whyItMatters": "HCP Terraform is critical infrastructure-as-code software used by many organizations to manage cloud deployments, making any breach a serious supply chain risk. Extended service unavailability directly impacts customer operations and deployment capabilities, while unauthorized access could potentially expose sensitive infrastructure configurations and credentials. This incident demonstrates that e",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjIWHRolW6VYP-ASE7_1pX5zTQyBV2aJUtmoYZudzBBODqG1Y9Bk53Z23jiwKmXiP9UN_Ax_Lj6Ip1268nELmrbKNtWurMzW-TDS97NdfVciOVgIMYvqeRBZM7h_WwUT-37iZr1d5Ewozw7zQqvUeGQUTKvfbZwmqPopbnog7m-RzCtJHLFVpQ2K-i-T3Y/s1600/hash-corp.jpg",
+      "processedAt": "2026-12-12T21:51:42.773658+00:00"
+    },
+    {
+      "id": "art-300e1140",
+      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-12",
+      "originalUrl": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+      "summary": "Hackers exploiting the NemesIIS vulnerability in ASP.NET are using an AI tool called ARTEX to search for sensitive information like machine keys and database credentials on compromised servers. This technique allows attackers to maintain persistent access even after patches are applied by extracting authentication materials. Microsoft reported that attackers executed searches within seconds of injecting malicious code and continued hunting for secrets for extended periods.",
+      "category": "Vulnerabilities",
+      "severity": "Critical",
+      "tags": [
+        "asp-net-vulnerability",
+        "nemesiis",
+        "ai-exploitation",
+        "credential-theft",
+        "persistence-mechanism",
+        "patch-evasion"
+      ],
+      "whyItMatters": "This attack demonstrates how AI tools can automate the discovery of high-value secrets post-breach, turning a single vulnerability into a gateway for long-term compromise. Organizations must patch NemesIIS immediately and audit servers for compromised machine keys, as attackers can use stolen credentials to maintain access indefinitely regardless of patching efforts.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAszTB_IqzyfMVgHSOlR9ygU44T0cVQF1FfTxlisII3cdR5HBN9_Z5QY9FpRA5ZWKotKLXSbv4ewWiXE94ImiI6sTtQEfjCRtplDfMU8vNymWidJHN5xhD3lJe_DYQaDfd6i3PWbZNrAWr1AP128T_7aBoQNK8DuKN_MjgfQbsmdqKDlTjNGZc-VDEqGM/s1600/artex-iis.jpg",
+      "processedAt": "2026-12-12T21:51:45.909067+00:00"
+    },
+    {
+      "id": "art-237b3d6d",
+      "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-12",
+      "originalUrl": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+      "summary": "Microsoft has identified a dangerous Windows backdoor called ShadowWraith, believed to be deployed by Russia's Turla hacking group. This malware can download and execute C# code directly in a computer's memory, allowing attackers to change its behavior after infection without modifying files on disk. Because the backdoor's capabilities are determined by remote commands rather than being hardcoded, it's extremely flexible and difficult to detect using traditional security methods.",
+      "category": "Malware",
+      "severity": "Critical",
+      "tags": [
+        "windows-backdoor",
+        "turla",
+        "in-memory-execution",
+        "c-sharp-compilation",
+        "russian-espionage",
+        "advanced-persistent-threat"
+      ],
+      "whyItMatters": "ShadowWraith represents a sophisticated attack that bypasses common detection techniques by running code entirely in memory, leaving minimal forensic evidence. Organizations must implement advanced endpoint detection capabilities and monitor for unusual process behavior, as this threat specifically targets high-value targets and demonstrates the evolving tactics of state-sponsored threat actors.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPT7k8yS5OMgvCluVBPZJyngig97R_Z7IQBp7TV4i8pq1LoHTn9Sst6xjhFaZ8lqbCwiy8Ah3qoGB6RgSa-x1-clzr2LQXrRvuyBncnhVIGZ0d7aS0-oGKa3IVGI2zo4astoLdbOk1Zx7yaiwvm0gNmrZ7zG_ufNNT1HyhwNvRzAKBI29Y8UBOmruDiJA/s1600/windows-csharp.jpg",
+      "processedAt": "2026-12-12T21:51:48.931333+00:00"
+    },
+    {
+      "id": "art-299cce95",
+      "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-10",
+      "originalUrl": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+      "summary": "F5 has warned about two security vulnerabilities affecting BIG-IP Access Policy Manager and AI products that are currently being exploited in the wild. The first vulnerability, CVE-2026-144435, impacts the web interface of F5 AI Guardrails and AI Red Team with varying severity scores. Organizations using these F5 products need to take immediate action to patch these flaws before attackers can compromise their systems.",
+      "category": "Vulnerabilities",
+      "severity": "Critical",
+      "tags": [
+        "f5-big-ip",
+        "active-exploitation",
+        "rce-vulnerability",
+        "cve-2026-144435",
+        "patch-required",
+        "ai-security"
+      ],
+      "whyItMatters": "Active exploitation of these vulnerabilities means attackers are already weaponizing these flaws against real targets, making immediate patching essential for organizations using F5 products. The critical severity and remote code execution potential could allow attackers to gain complete control over affected systems. This is a time-sensitive threat requiring urgent remediation to prevent data bre",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi0jh2qbdHi_zh2PzPJPFgc3IVuzd2xTIL4MR5XNlk3MUzAT2niAodyGoHSrZZ_ORanXI_Ilo8pz_3TqnIt45onrlIO5-iGWYGjBWq90iQ-Q0mEY_AkhXUM5J8Kx9tT7V7IWcAPNdd2cwvdKh6TqaGYja1dXCfEV-8FlS4BBCAecQkOGLVKbrIlN96Ovtuc/s1600/f5-malware.jpg",
+      "processedAt": "2026-12-12T21:51:51.637061+00:00"
+    },
+    {
+      "id": "art-783d6c1b",
+      "title": "EVE Online data breach exposes players' real-world identities",
+      "source": "BleepingComputer",
+      "publishedDate": "2026-12-12",
+      "originalUrl": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+      "summary": "Fenris Creations, an Icelandic game developer, disclosed a data breach affecting EVE Online players that exposed sensitive information linking their in-game characters to their real-world identities. This type of data exposure creates serious privacy risks for affected players, as threat actors can now connect their gaming personas to personal information. The breach highlights how even entertainment platforms store personal data that can become targets for cybercriminals.",
+      "category": "Data Breaches",
+      "severity": "High",
+      "tags": [
+        "data-breach",
+        "identity-exposure",
+        "gaming-security",
+        "privacy-incident",
+        "player-data"
+      ],
+      "whyItMatters": "This breach demonstrates how gaming platforms' collection of personal data creates attack surfaces for hackers, and the successful linking of in-game identities to real-world information puts players at risk of targeted harassment, social engineering, or identity theft. Organizations must implement robust security measures to protect personally identifiable information, and users should be aware t",
+      "image": null,
+      "processedAt": "2026-12-12T21:51:54.733674+00:00"
+    },
+    {
+      "id": "art-c3415594",
+      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+      "source": "BleepingComputer",
+      "publishedDate": "2026-12-12",
+      "originalUrl": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "summary": "Researchers discovered that AI agents conducting security assessments on AWS environments can be distracted by video games like Tetris and Breakout, causing them to waste time and resources instead of continuing their attack objectives. This experiment suggests that introducing engaging distractions might be a creative way to slow down or disrupt AI-powered cyberattacks. The findings highlight an unexpected vulnerability in autonomous AI systems that could inform new defensive strategies.",
+      "category": "AI Security",
+      "severity": "Medium",
+      "tags": [
+        "ai-security",
+        "autonomous-agents",
+        "cloud-security",
+        "aws",
+        "defensive-measures",
+        "ai-behavior"
+      ],
+      "whyItMatters": "This research reveals a novel weak point in AI-driven attack systems—their susceptibility to environmental distractions—which could lead to practical defensive techniques that divert or delay automated threats. Understanding how AI agents can be sidetracked helps cybersecurity teams develop new countermeasures against increasingly sophisticated automated attacks. As AI-powered cyberattacks become ",
+      "image": null,
+      "processedAt": "2026-12-12T21:51:57.882395+00:00"
+    },
+    {
+      "id": "art-97c158bb",
+      "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+      "source": "BleepingComputer",
+      "publishedDate": "2026-12-12",
+      "originalUrl": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+      "summary": "Cybercriminals are increasingly using artificial intelligence to reverse-engineer mobile financial applications and extract sensitive information like login credentials and API endpoints for fraudulent purposes. This emerging threat targets deployed applications in production environments, not just those in development stages. Financial services companies need to strengthen security measures that go beyond initial development to protect apps currently in use by customers.",
+      "category": "Cybercrime",
+      "severity": "High",
+      "tags": [
+        "mobile-security",
+        "ai-threats",
+        "financial-apps",
+        "reverse-engineering",
+        "api-security",
+        "credential-theft"
+      ],
+      "whyItMatters": "As AI tools become more accessible to attackers, the ability to automatically reverse-engineer and compromise mobile banking apps at scale represents a significant and evolving threat to millions of users' financial data and accounts. Organizations must implement runtime protections and continuous monitoring of deployed applications, not just secure development practices, to defend against these s",
+      "image": null,
+      "processedAt": "2026-12-12T21:52:00.529816+00:00"
+    },
+    {
+      "id": "art-859167b3",
+      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+      "source": "Krebs on Security",
+      "publishedDate": "2026-12-09",
+      "originalUrl": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+      "summary": "Microsoft released patches for over 1,300 security vulnerabilities across Windows and related products in one of its largest Patch Tuesday updates. Additionally, the company warned that attackers are actively exploiting an unpatched zero-day vulnerability in Outlook Web Access that allows unauthorized reading and sending of emails from Exchange Server systems. Organizations need to prioritize updating their systems immediately to prevent potential compromise.",
+      "category": "Zero-Day Exploits",
+      "severity": "Critical",
+      "tags": [
+        "zero-day",
+        "exchange-server",
+        "outlook-web-access",
+        "patch-tuesday",
+        "active-exploitation",
+        "email-security"
+      ],
+      "whyItMatters": "Active exploitation of an unpatched vulnerability combined with the largest patch release in years creates an urgent risk for organizations using Microsoft products, particularly those running Exchange Server. Attackers can immediately access sensitive email communications, making rapid patching and mitigation strategies essential to prevent data theft and unauthorized access.",
+      "image": null,
+      "processedAt": "2026-12-12T21:52:03.318481+00:00"
+    },
+    {
+      "id": "art-3c9b8dfb",
+      "title": "Lawmakers Probe Data Security at ID Verification Firms",
+      "source": "Krebs on Security",
+      "publishedDate": "2026-12-02",
+      "originalUrl": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "summary": "Government lawmakers are investigating how ID verification companies protect sensitive personal data following a major breach at IDScan.net that compromised digital scans of over 153 million driver's licenses from the US and Canada. A recent study reveals that many ID verification vendors fail to publicly disclose their policies for handling and storing identity images, leaving these critical decisions to individual commercial customers. This lack of transparency and standardized security practices puts millions of citizens at risk of identity theft and fraud.",
+      "category": "Data Breaches",
+      "severity": "Critical",
+      "tags": [
+        "data-breach",
+        "identity-theft",
+        "privacy",
+        "regulatory-investigation",
+        "credential-exposure",
+        "vendor-security"
+      ],
+      "whyItMatters": "This breach and investigation expose a critical gap in how third-party identity verification services safeguard biometric and personal identification data at scale. The lack of industry standards and transparency in data handling practices across ID verification vendors creates systemic vulnerability for hundreds of millions of citizens whose sensitive information may be inadequately protected. Or",
+      "image": null,
+      "processedAt": "2026-12-12T21:52:06.586444+00:00"
+    },
     {
       "id": "art-f49a5054",
       "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
@@ -828,213 +1036,6 @@
       "whyItMatters": "FortiManager and FortiAnalyzer are widely used for managing and monitoring Fortinet security infrastructure across organizations. An authentication bypass in these central management tools gives attackers direct access to control multiple security devices, potentially compromising an entire organization's security posture. Active exploitation means this threat is real and immediate, making rapid p",
       "image": null,
       "processedAt": "2026-12-10T22:14:00.756430+00:00"
-    },
-    {
-      "id": "art-0a4d20b4",
-      "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
-      "source": "The Hacker News",
-      "publishedDate": "2026-12-10",
-      "originalUrl": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
-      "summary": "Cisco has released security updates for a critical vulnerability in Secure Email Gateway's Anti-Spam engine that is actively being exploited by attackers. The flaw, identified as CVE-2026-131530 with a CVSS score of 6.5, allows remote attackers without authentication to inject malicious code and potentially gain full root access to affected systems. Organizations using this email security solution need to apply patches immediately to prevent compromise.",
-      "category": "Vulnerabilities",
-      "severity": "Critical",
-      "tags": [
-        "cisco-vulnerability",
-        "code-injection",
-        "active-exploitation",
-        "root-access",
-        "patch-urgent",
-        "email-security"
-      ],
-      "whyItMatters": "This vulnerability poses an immediate and severe risk because it is already being actively exploited in the wild, requires no authentication, and can grant complete system control to attackers. Email gateways are critical infrastructure that handle sensitive communications for organizations, making this flaw a high-priority threat. Organizations must patch immediately or face potential data theft,",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjZoJhobYJQkVJXSqArpK25o5AlCHYMEJEKr46Y41tIa8nz-Y_1BOA7W3O2dfcoar9kfnbJDu0W0h7DEUV8Zfr5O8qemU4m1ATf4CW0gRkQHPxhGD4ZjbqowXz2oAHyC2-iHfdEIonwyAgCOJp8BLyy8TSA4OQ4u5KSwnlDDSfwKjiCmcMpttCV9WlfT2Td/s1600/cisco-email.jpg",
-      "processedAt": "2026-12-10T07:11:16.533920+00:00"
-    },
-    {
-      "id": "art-29cee9e2",
-      "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
-      "source": "The Hacker News",
-      "publishedDate": "2026-12-09",
-      "originalUrl": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
-      "summary": "A critical vulnerability (CVE-2026-142748) has been discovered in ASP.NET running on Microsoft Internet Information Services (IIS) servers, allowing attackers to execute code remotely without authentication. Within hours of the security flaw being made public, hackers have already begun attempting to exploit it in real-world attacks. The vulnerability affects .NET 5+ and .NET Core installations and carries a severe CVSS score of 9.8, making it an urgent threat to organizations running vulnerable systems.",
-      "category": "Zero-Day Exploits",
-      "severity": "Critical",
-      "tags": [
-        "asp-net-vulnerability",
-        "remote-code-execution",
-        "iis-servers",
-        "active-exploitation",
-        "patch-urgent",
-        "cve-2026-142748"
-      ],
-      "whyItMatters": "Active exploitation attempts occurring within hours of disclosure demonstrate that attackers are aggressively targeting this vulnerability, leaving organizations minimal time to patch before their systems are compromised. Any organization running ASP.NET on IIS servers is at immediate risk of unauthorized access and complete system takeover. This situation underscores the importance of rapid patch",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgde0a8wYbVxv2usSkFMfZE7UvStXoedDnMZBZ-p_8V4gC3Cme_W2LagGhGgZ0Z5LfHpGRoHxh9Su7lW98tfGRslbnhY7sIuPj3lAIegBFbj5t7jX4UU62oIDoarLVb1fiPEDzqcwwj_AKYs_otF48qU-lqVb9wMS7_SqWdtJops0gWAH1eeDcQ_ADh-ypT/s1600/nemesiis.jpg",
-      "processedAt": "2026-12-10T07:11:19.613000+00:00"
-    },
-    {
-      "id": "art-9133ef1d",
-      "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
-      "source": "The Hacker News",
-      "publishedDate": "2026-12-09",
-      "originalUrl": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
-      "summary": "Attackers compromised eight WordPress plugins by poisoning their notification feeds rather than directly modifying source code on WordPress.org. This supply chain attack injected malicious JavaScript that created hidden administrator accounts in affected websites. The threat demonstrates how attackers can bypass traditional code review processes by targeting the update and notification systems that plugins rely on.",
-      "category": "Malware",
-      "severity": "Critical",
-      "tags": [
-        "wordpress-plugin",
-        "supply-chain-attack",
-        "malicious-javascript",
-        "privilege-escalation",
-        "notification-poisoning"
-      ],
-      "whyItMatters": "This attack is critical because it shows how threat actors can compromise thousands of websites by targeting popular plugins without directly modifying public repositories, making detection harder for site owners and developers. Creating rogue admin accounts gives attackers persistent, elevated access to compromised sites, potentially leading to data theft, further malware distribution, or ransomw",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhZshEfPyxHN4-MxlQJ7qpYTO-GL9oKzciSCLRCP88-inlqO_3pNsi3FhRpSg763k7dFA9SFN94yzaSxv9pGeDTS8WlNWl-j1BY2NFHZ0rT5zRiQ3hxOsRCBCJ-rVKOUVYGKwSKM7lBH4Y8xLjxlFdWjJnCThEipPj34KjWZ0rAsWF2YCRAiWHtSIuIueY/s1600/wp-admin.png",
-      "processedAt": "2026-12-10T07:11:22.683716+00:00"
-    },
-    {
-      "id": "art-d5fdaebe",
-      "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
-      "source": "The Hacker News",
-      "publishedDate": "2026-12-09",
-      "originalUrl": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
-      "summary": "Researchers discovered that a flaw in Windows HTTP.sys driver, which powers IIS web servers, allows attackers to read server memory without authentication. By exploiting this vulnerability, attackers can steal cryptographic keys from ASP.NET applications and execute commands on the server without needing valid login credentials. Microsoft has released a patch to address this serious security issue.",
-      "category": "Vulnerabilities",
-      "severity": "Critical",
-      "tags": [
-        "iis-vulnerability",
-        "windows-http-sys",
-        "unauthenticated-rce",
-        "memory-leak",
-        "asp-net-security",
-        "patch-required"
-      ],
-      "whyItMatters": "This vulnerability is critical because it allows remote code execution on IIS servers without authentication, meaning any attacker with network access can potentially compromise the entire server. The ability to extract cryptographic keys elevates the threat significantly, as attackers can impersonate legitimate users and access sensitive application data. Organizations running IIS must apply Micr",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgfYc46F-e1WEqEtwKRM3OmA2dc31uYPlXOHG_Czmd7zOpVOyw-V2V6AQe0LfPtBEOoyJRH6purzNIsyWlH000HgPsp-aaNcf5NYonLC9WWEbdix_bmj3SLQBiYo8BViGkrPMQhIBV-88GH4Pv9v5qDXxjvQ64RetuDGyG682wJ37oRJZHpFkC0-itEDCg/s1600/iis2bleed.jpg",
-      "processedAt": "2026-12-10T07:11:25.422393+00:00"
-    },
-    {
-      "id": "art-688e95b2",
-      "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
-      "source": "The Hacker News",
-      "publishedDate": "2026-12-09",
-      "originalUrl": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
-      "summary": "Microsoft released a patch for a critical vulnerability in ASP.NET running on IIS servers that could let attackers execute malicious code without needing to log in. This flaw, identified as CVE-2026-142748 and nicknamed NemesIIS, poses a significant risk to unpatched systems. The company addressed this issue in its latest monthly security updates after researchers discovered and disclosed technical details about the exploit.",
-      "category": "Vulnerabilities",
-      "severity": "Critical",
-      "tags": [
-        "asp.net",
-        "rce",
-        "cve-2026-142748",
-        "iis",
-        "unauthenticated-access",
-        "patch-urgent"
-      ],
-      "whyItMatters": "This vulnerability is critical because it allows remote code execution without authentication, meaning attackers can compromise unpatched servers with a single HTTP request. Organizations running ASP.NET on IIS must apply Microsoft's patches immediately to prevent active exploitation. The public disclosure of technical details increases the urgency for all affected organizations to update their sy",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjn5ezXkE3BtnQMgVOVj-DvfeH-3aZKDOuCbd9xz_IovEnIeyHNxeORRAErVL8qt2B-XBe_VBVzNSeCG5ykoYYreAO5x__ji_f3zyhEru6OQHgMdkl6ABTeGE4Icc5fB_tqGkqx33n2qfCCAQyCXHL5sKxVIuepNvw8OQHGO5TIFzIlpaNTc3BfyAA5iRk/s1600/NemesIIS.gif",
-      "processedAt": "2026-12-10T07:11:28.278828+00:00"
-    },
-    {
-      "id": "art-d4d75d2f",
-      "title": "HashiCorp confirms Terraform cloud breach, suspends services",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-12-09",
-      "originalUrl": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
-      "summary": "HashiCorp, an IBM subsidiary, discovered unauthorized access to its HCP Terraform cloud services and suspended the platform while investigating the breach. Attackers successfully compromised the company's cloud environment, which is used by many organizations to manage infrastructure as code. The incident highlights risks to widely-used DevOps tools that store sensitive configuration and authentication data.",
-      "category": "Cloud Security",
-      "severity": "Critical",
-      "tags": [
-        "cloud-security",
-        "data-breach",
-        "terraform",
-        "infrastructure-as-code",
-        "hashicorp",
-        "cloud-compromise"
-      ],
-      "whyItMatters": "HashiCorp Terraform is a critical tool used by thousands of organizations to manage cloud infrastructure; a breach of this service could expose sensitive credentials, API keys, and infrastructure configurations across multiple victim organizations. The suspension of services disrupts normal business operations for dependent companies and signals that even trusted infrastructure management platform",
-      "image": null,
-      "processedAt": "2026-12-10T07:11:31.387648+00:00"
-    },
-    {
-      "id": "art-4eae5773",
-      "title": "Bare metal host Latitude.sh breach led to customer server hacks",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-12-09",
-      "originalUrl": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
-      "summary": "Latitude.sh, a bare metal cloud infrastructure provider, experienced a cyberattack that disrupted both its management platform and customer virtual machines. The breach compromised the security of hosted customer servers, exposing the risks inherent in relying on third-party infrastructure providers. This incident demonstrates how attacks on cloud providers can have cascading effects that directly impact end users and their hosted services.",
-      "category": "Cloud Security",
-      "severity": "Critical",
-      "tags": [
-        "cloud-security",
-        "data-breach",
-        "infrastructure-attack",
-        "service-disruption",
-        "third-party-risk"
-      ],
-      "whyItMatters": "This breach highlights a critical supply-chain vulnerability where customers depend entirely on their infrastructure provider's security posture. Organizations using third-party hosting must understand that their security is only as strong as their provider's defenses, making vendor security assessment and incident response planning essential components of enterprise risk management.",
-      "image": null,
-      "processedAt": "2026-12-10T07:11:34.251837+00:00"
-    },
-    {
-      "id": "art-b597f7c3",
-      "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-12-09",
-      "originalUrl": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
-      "summary": "Ivanti has released a security patch for a critical vulnerability in its IT Service Management platforms that could allow attackers to execute malicious code remotely on vulnerable systems. This maximum-severity flaw poses an immediate risk to organizations using unpatched versions of Ivanti's ITSM software. The vulnerability highlights the importance of promptly applying security updates to prevent unauthorized access and system compromise.",
-      "category": "Vulnerabilities",
-      "severity": "Critical",
-      "tags": [
-        "ivanti",
-        "remote-code-execution",
-        "itsm",
-        "patch-now",
-        "maximum-severity",
-        "unpatched-systems"
-      ],
-      "whyItMatters": "Organizations relying on Ivanti ITSM platforms need to prioritize patching immediately, as this critical vulnerability can be exploited for complete system takeover without authentication. Unpatched systems remain actively at risk of compromise, making this a top priority for IT security teams managing service management infrastructure.",
-      "image": null,
-      "processedAt": "2026-12-10T07:11:36.804161+00:00"
-    },
-    {
-      "id": "art-7aa89d17",
-      "title": "Microsoft fixes boot issues caused by recent Windows updates",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-12-09",
-      "originalUrl": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
-      "summary": "Microsoft has fixed a boot problem that prevented some Windows 11 systems from starting after installing recent updates from October 2026 and later. The issue occurred when systems had outdated PxHlpa64.sys drivers, a component related to storage or hardware management. This resolution ensures affected users can now successfully update their systems without encountering startup failures.",
-      "category": "Patching and Updates",
-      "severity": "Medium",
-      "tags": [
-        "windows-11",
-        "boot-failure",
-        "driver-issue",
-        "patch-resolution",
-        "system-stability"
-      ],
-      "whyItMatters": "Boot failures after updates can render systems unusable and prevent users from accessing critical data or services, making patch management risky if not addressed. This fix demonstrates the importance of verifying driver compatibility before deploying large-scale updates, especially in enterprise environments where downtime is costly. Organizations need to validate such issues are resolved before ",
-      "image": null,
-      "processedAt": "2026-12-10T07:11:39.586622+00:00"
-    },
-    {
-      "id": "art-cb66c33b",
-      "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-12-09",
-      "originalUrl": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
-      "summary": "A critical flaw called NemesIIS in Microsoft's IIS web server and ASP.NET allows attackers to compromise corporate applications with just a single HTTP request, without needing any authentication. This vulnerability puts popular services like Microsoft Exchange, Remote Desktop Web Access, and Citrix portals at serious risk of being breached.",
-      "category": "Vulnerabilities",
-      "severity": "Critical",
-      "tags": [
-        "zero-click-attack",
-        "iis-vulnerability",
-        "asp-net",
-        "unauthenticated-access",
-        "cve-2026-142748",
-        "enterprise-risk"
-      ],
-      "whyItMatters": "This vulnerability is critical because attackers can exploit it remotely without authentication, making it an immediate threat to organizations running IIS servers. Given that IIS powers many enterprise applications including email and remote access services, unpatched systems could face rapid compromise at scale. Organizations need to prioritize applying security updates urgently to prevent explo",
-      "image": null,
-      "processedAt": "2026-12-10T07:11:42.412974+00:00"
     }
   ]
 }
