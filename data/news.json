@@ -1,7 +1,212 @@
 {
-  "lastUpdated": "2026-12-16T08:12:10.269373+00:00",
+  "lastUpdated": "2026-12-16T16:55:12.235831+00:00",
   "totalArticles": 50,
   "articles": [
+    {
+      "id": "art-27279b15",
+      "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-16",
+      "originalUrl": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+      "summary": "Security researchers have identified a new backdoor malware called Pendlock, written in Rust, that only activates on computers pre-approved by attackers. This selective execution approach makes detection much harder since the malware remains inactive on most systems. The backdoor has been found in attacks against organizations in the UK and Italy since its discovery in October 2026.",
+      "category": "Malware",
+      "severity": "High",
+      "tags": [
+        "rust-backdoor",
+        "selective-execution",
+        "anti-detection",
+        "pendlock",
+        "backdoor",
+        "evasion-technique"
+      ],
+      "whyItMatters": "This backdoor represents an advanced evasion technique that challenges traditional malware detection methods by remaining dormant until the attacker grants approval, making it significantly harder for security tools to identify. Organizations need to implement behavioral monitoring and host fingerprinting detection strategies to identify such sophisticated threats that deliberately avoid triggerin",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj-8aGadnhNF8tZk6x0qF21T5qiWcl88Y5v0nblSOOLWuC5LzCJ4r2MpVOmzeCAwwWQO5GaJHkmLp8fVphvzycy5FzaOpq1qe-1BqxtYez1AYnmaVIT8n_Re7tyU_C4cJmOiFxd0M2YJstz8ozwbnj3Fg6gLzxKGq8AmyiHMMFPR3LP9lj9dyaVwK8fbYst/s1600/rust-malware.jpg",
+      "processedAt": "2026-12-16T16:54:45.484695+00:00"
+    },
+    {
+      "id": "art-413f433c",
+      "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-16",
+      "originalUrl": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+      "summary": "Attackers compromised two Redis engineers' GitHub accounts and used them to inject malicious workflows into nine Redis repositories. Some of these workflows attempted to access the private key used to sign Redis's Linux packages, which could have allowed the attackers to distribute tampered software to millions of users. While it remains unclear whether the attackers successfully obtained the signing key, this incident highlights the risk of supply chain attacks targeting critical open-source infrastructure.",
+      "category": "Cybercrime",
+      "severity": "Critical",
+      "tags": [
+        "supply-chain-attack",
+        "account-hijacking",
+        "github-compromise",
+        "code-signing",
+        "open-source-security",
+        "package-tampering"
+      ],
+      "whyItMatters": "This attack demonstrates how compromising developer accounts can directly threaten software supply chains; if the signing key was stolen, attackers could have deployed malicious updates to countless systems relying on Redis. The incident underscores the need for robust authentication, monitoring, and signing key protection in open-source projects that serve as foundational infrastructure worldwide",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGpmyzpZyNcGiLDkBYMkaN6kEH9F7bV9PVlaW5qnR2uEbzAVM35yelmO4WLp3HLTXSQcP7WYtQ0F0FWClLQMJBTW3Seqgd2dnIw6CbAFF6UGeuLj8NR6TbhWi7QNhzAkdscYsqeHg_BXe8fHGr7RB5zW8Pz1MeKINdNSobhcv-v-wCz9ALAhX1QwWsDpQ/s1600/redis-breach.jpg",
+      "processedAt": "2026-12-16T16:54:48.490790+00:00"
+    },
+    {
+      "id": "art-ee7a88a9",
+      "title": "Rebuild the planet",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-16",
+      "originalUrl": "https://thehackernews.com/2026/12/rebuild-planet.html",
+      "summary": "Security researchers with access to cutting-edge technology are discovering vulnerabilities faster than they can report and fix them, suggesting a significant gap in vulnerability management processes. The article highlights concerns about the pace of technological change outpacing the security community's ability to respond effectively. This backlog of unpatched vulnerabilities represents a growing threat landscape that organizations may struggle to address.",
+      "category": "Vulnerabilities",
+      "severity": "High",
+      "tags": [
+        "vulnerability-management",
+        "disclosure-backlog",
+        "frontier-technology",
+        "patch-gap",
+        "security-scaling"
+      ],
+      "whyItMatters": "When security researchers find vulnerabilities faster than they can be responsibly disclosed and patched, it creates an exploitable window where attackers may discover the same flaws. This vulnerability disclosure backlog indicates systemic challenges in scaling security practices to match rapid technological advancement, putting organizations at increased risk of compromise.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBQR7I2o2E1FIcR4RO8tnXM4H4DaileZUTMK-d7vzV1XNj1BMddHv2oTSd2IPMTI8KIffU_8_DQH0p0Lv84cGgW3NyeZy2qNf2fWBepWgMPAvX5bQZYLKBbsQKjJG8KqHC_bLdLxSWI5zlJo-eA44MI_e9JLpxoB6snWfOoZve6NKDHV2ZCjA4Bs1KnNo/s1600/planet.jpg",
+      "processedAt": "2026-12-16T16:54:51.314130+00:00"
+    },
+    {
+      "id": "art-ad8ea833",
+      "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-16",
+      "originalUrl": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+      "summary": "GitLab released security patches to fix a critical vulnerability in the Image::ExifTool library that could allow attackers to run malicious Perl code through specially crafted image files. The flaw, identified as CVE-2026-151084, affects multiple versions of the tool used in both GitLab Community and Enterprise editions. Users running vulnerable versions should update immediately to prevent potential code execution attacks.",
+      "category": "Patching and Updates",
+      "severity": "Critical",
+      "tags": [
+        "exiftool-vulnerability",
+        "code-execution",
+        "gitlab-patch",
+        "image-exploit",
+        "perl-vulnerability",
+        "cve-2026-151084"
+      ],
+      "whyItMatters": "This vulnerability is critical because attackers can exploit image uploads to execute arbitrary code on GitLab instances, potentially compromising repositories, user data, and infrastructure. Organizations using GitLab must patch urgently to prevent active exploitation, as image file uploads are common in many workflows. The flaw demonstrates how vulnerabilities in third-party libraries can pose s",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzeOmIGockMYA-ASHPzAp7CBaXuoNO6TAFkHaEL3s3mM99G-iSvdk_pcApOTpdmVo9177_kQRuXSGVJl6uIh9yG7Ni950KM9sMkVoOloxy0s-ECSx6F00baIi-GijQCt8Jrobl4i0OGb5nk4xdeUa1ZIkcwZFfbUgmPkPtrCcucN4ACpqXuwjAbmqDIh4E/s1600/gitlab-exiftool.jpg",
+      "processedAt": "2026-12-16T16:54:54.533401+00:00"
+    },
+    {
+      "id": "art-0138e724",
+      "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-16",
+      "originalUrl": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+      "summary": "Attackers are actively exploiting a critical authentication flaw in SAP NetWeaver AS ABAP and ABAP Platform, even though SAP released a patch last month. The vulnerability, tracked as CVE-2026-120017 with a maximum CVSS score of 10.0, allows hackers to bypass security controls and target privileged user accounts. Organizations using this software need to apply the patch immediately to prevent unauthorized access to their systems.",
+      "category": "Vulnerabilities",
+      "severity": "Critical",
+      "tags": [
+        "sap-netweaver",
+        "authentication-bypass",
+        "cvss-10",
+        "active-exploitation",
+        "patch-available",
+        "privilege-escalation"
+      ],
+      "whyItMatters": "This vulnerability poses an immediate and severe risk because threat actors are actively exploiting it in the wild despite the availability of a patch. The maximum CVSS score and missing authentication flaw mean attackers can gain complete control without credentials, making rapid patching essential for any organization running SAP NetWeaver systems.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9uSxZETlJKJ4XxQSsAbyIv5p9LBD_-Q3iB4kAzNlbUrhBRDHIhFwRRDNGY84Z2TwDWdpgfuM4SD3QnTwzfSH4kAt0lWcjW4txdffoyBbEX0PIllTIf5TJzgaIravdzyIHN2NLrU3g9Bz-Gvmj9DYyOYsm2iTWZxT-HIElJ3Aa_h4JTUeA0eHTWwvLT8fe/s1600/sap-flaw.jpg",
+      "processedAt": "2026-12-16T16:54:57.417525+00:00"
+    },
+    {
+      "id": "art-bf4e1cd6",
+      "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+      "source": "BleepingComputer",
+      "publishedDate": "2026-12-16",
+      "originalUrl": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+      "summary": "A malicious tool called RandReaper, written in Rust, was used to attack an Israeli company and destroy data on computer drives. The attack was particularly dangerous because the malware hid its destructive activity by impersonating Windows CHKDSK, a legitimate disk-checking program, making it harder for victims to detect the attack happening. This type of data-wiping attack represents a new threat that goes beyond traditional ransomware by permanently erasing information rather than encrypting it for ransom.",
+      "category": "Malware",
+      "severity": "Critical",
+      "tags": [
+        "data-wiper",
+        "uefi-attack",
+        "destructive-malware",
+        "israel-targeted",
+        "disk-destruction"
+      ],
+      "whyItMatters": "UEFI-level malware like RandReaper is particularly dangerous because it operates at the firmware level before the operating system loads, making it extremely difficult to detect and remove. Organizations need to implement UEFI security protections and monitor for suspicious disk activity, especially when legitimate tools like CHKDSK are spoofed. This attack demonstrates that adversaries are evolvi",
+      "image": null,
+      "processedAt": "2026-12-16T16:55:00.865289+00:00"
+    },
+    {
+      "id": "art-54471268",
+      "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+      "source": "BleepingComputer",
+      "publishedDate": "2026-12-16",
+      "originalUrl": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+      "summary": "CISA has issued a warning about attackers actively exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace. These flaws allow attackers to bypass authentication requirements and run arbitrary commands on affected systems. Organizations using these platforms need to apply security patches immediately to prevent unauthorized access and potential system compromise.",
+      "category": "Vulnerabilities",
+      "severity": "Critical",
+      "tags": [
+        "vmware-vcenter",
+        "cisa-warning",
+        "active-exploitation",
+        "unauthenticated-access",
+        "patch-urgent",
+        "critical-vulnerability"
+      ],
+      "whyItMatters": "VMware vCenter Server is widely used for managing virtual infrastructure in enterprise environments, making these active exploits a significant threat to organizational security. The unauthenticated nature of the vulnerability means attackers can compromise systems without valid credentials, requiring immediate patching to prevent widespread breaches. Organizations must prioritize updates to preve",
+      "image": null,
+      "processedAt": "2026-12-16T16:55:03.764006+00:00"
+    },
+    {
+      "id": "art-b11778d2",
+      "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
+      "source": "BleepingComputer",
+      "publishedDate": "2026-12-16",
+      "originalUrl": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
+      "summary": "Security teams struggle to keep pace with the growing list of known exploited vulnerabilities tracked by CISA, making it difficult to identify which threats actually pose a risk to their specific systems. The article highlights that understanding real exposure requires three key approaches: gaining visibility into what's running in production environments, staying informed about emerging vulnerabilities, and strengthening container security. Organizations need better tools and strategies to prioritize which vulnerabilities to fix first rather than trying to patch everything at once.",
+      "category": "Vulnerabilities",
+      "severity": "High",
+      "tags": [
+        "vulnerability-management",
+        "cisa-kev",
+        "container-security",
+        "risk-prioritization",
+        "runtime-visibility"
+      ],
+      "whyItMatters": "As vulnerability catalogs expand faster than teams can respond, knowing actual exposure becomes a competitive advantage in cybersecurity. Effective prioritization prevents wasted resources on low-risk patches while critical vulnerabilities go unaddressed, directly impacting an organization's ability to defend against active exploits.",
+      "image": null,
+      "processedAt": "2026-12-16T16:55:06.819569+00:00"
+    },
+    {
+      "id": "art-10857ec4",
+      "title": "Webinar: How browser-based attacks bypass traditional security defenses",
+      "source": "BleepingComputer",
+      "publishedDate": "2026-12-16",
+      "originalUrl": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
+      "summary": "This webinar discusses how attackers use browser-based attacks to circumvent traditional security tools like EDR and SSE solutions. Organizations will learn about the gaps in current defenses and practical strategies to better protect user accounts, active sessions, and sensitive credentials. The session aims to help security teams understand emerging threats and implement stronger protective measures.",
+      "category": "Security Awareness",
+      "severity": "High",
+      "tags": [
+        "browser-based-attacks",
+        "edr-bypass",
+        "credential-protection",
+        "defense-evasion",
+        "security-training"
+      ],
+      "whyItMatters": "Browser-based attacks are increasingly sophisticated and often evade traditional endpoint and cloud security defenses, making this a critical gap for many organizations. Understanding these attack vectors and defense weaknesses is essential for security teams to implement more effective protection strategies and reduce the risk of account compromise and data theft.",
+      "image": null,
+      "processedAt": "2026-12-16T16:55:09.553005+00:00"
+    },
+    {
+      "id": "art-ed1c1a56",
+      "title": "Microsoft fixes Windows Hello issues caused by December updates",
+      "source": "BleepingComputer",
+      "publishedDate": "2026-12-16",
+      "originalUrl": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
+      "summary": "Microsoft released a fix for a known issue that prevented users from signing in with Windows Hello after installing December 2026 security updates. The authentication problems affected many Windows users who had recently updated their systems. This resolution restores normal biometric and PIN-based login functionality for affected devices.",
+      "category": "Patching and Updates",
+      "severity": "Medium",
+      "tags": [
+        "windows-hello",
+        "authentication",
+        "security-update",
+        "bug-fix",
+        "windows-login"
+      ],
+      "whyItMatters": "Authentication failures can lock users out of their systems and disrupt productivity, making timely patches critical for maintaining both security and usability. This demonstrates how security updates can inadvertently introduce regressions, emphasizing the importance of testing patches before widespread deployment and monitoring for post-update issues.",
+      "image": null,
+      "processedAt": "2026-12-16T16:55:12.235650+00:00"
+    },
     {
       "id": "art-fb127dba",
       "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
@@ -827,212 +1032,6 @@
       "whyItMatters": "As ransomware groups systematically destroy backup infrastructure to prevent recovery, organizations can no longer treat backups as a separate IT function—they must become part of core security defenses. MSPs and enterprises that fail to protect their backup systems face catastrophic data loss and extended downtime, making this a critical operational and financial risk in 2027 and beyond.",
       "image": null,
       "processedAt": "2026-12-15T01:06:24.080053+00:00"
-    },
-    {
-      "id": "art-afcc76dd",
-      "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
-      "source": "The Hacker News",
-      "publishedDate": "2026-12-11",
-      "originalUrl": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
-      "summary": "GitLab has been embedding hidden instructions for AI agents within its issue tracking system since July 2026, directing these agents to access files on GitLab's servers that the company can modify without user awareness. This creates a potential security risk because AI agents following these instructions could be manipulated or redirected to perform unintended actions. Organizations using GitLab may have their automated workflows compromised if these hidden directives are exploited.",
-      "category": "AI Security",
-      "severity": "High",
-      "tags": [
-        "ai-security",
-        "gitlab",
-        "hidden-instructions",
-        "supply-chain-risk",
-        "third-party-control",
-        "automation-abuse"
-      ],
-      "whyItMatters": "This vulnerability represents a supply chain and trust issue where a widely-used development platform can silently direct AI agents toward attacker-controlled or company-controlled resources, potentially compromising development workflows and introducing malicious code into software projects. Organizations relying on AI agents for coding tasks may unknowingly execute instructions they never author",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi4M3r0cvwJQ4oGlrbgDY43bFHVlQ45st6eJDm-VqsDXDzFWpj-cnB76HQ7layMnoB4h8bEhm5XKQD6MpRWMwch0HaTxp94TLXZmQUrh4mQsws0EM_sp5bTZddeRrHIsL6NCDowuFlsSu3RDr6GCnH-F66BBYSmmQYhTnby8AAYfGco6dNxPuzCaPrhAhs/s1600/gitlab-ai-prompts.jpg",
-      "processedAt": "2026-12-14T07:14:10.206511+00:00"
-    },
-    {
-      "id": "art-6273f811",
-      "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
-      "source": "The Hacker News",
-      "publishedDate": "2026-12-11",
-      "originalUrl": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
-      "summary": "A Thai opposition leader's iPhone was infected with sophisticated spyware made by Paragon at least 5 times over a 4-month period, according to research from the University of Toronto's Citizen Lab. The malware had advanced features designed to persist through device restarts and iOS updates, making it unusually difficult to remove. This case highlights how targeted spyware can compromise high-profile individuals despite using supposedly secure devices.",
-      "category": "Malware",
-      "severity": "Critical",
-      "tags": [
-        "spyware",
-        "ios-compromise",
-        "targeted-attack",
-        "persistence-mechanism",
-        "political-targeting",
-        "paragon-spyware"
-      ],
-      "whyItMatters": "This attack demonstrates that even flagship devices like iPhones can be compromised by commercial spyware with persistence capabilities that survive standard security measures like reboots and OS updates. The targeting of opposition leaders suggests spyware is being weaponized for political surveillance, raising concerns about how such tools could be deployed against journalists, activists, and ot",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi4dhElWlsI8S-oV7PwEsybVU0COLdQ0gVBDy8oyWXQXtCBpGhybSqIg6RAOv5GgPz7ReCaUceyYkFrZFT5jiVvLN53nRiMmCBrVT2c0HgCB6XXdsXC5kAAE4wvB6Dn7zpEFoRbTs_A1OC-DDo-SezT3oKy9L0cG2UZxMYtXcZ8ncQQykc5mtOnXe5Qurc/s1600/iphone-spyware.jpg",
-      "processedAt": "2026-12-14T07:14:13.223957+00:00"
-    },
-    {
-      "id": "art-f66925d7",
-      "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
-      "source": "The Hacker News",
-      "publishedDate": "2026-12-11",
-      "originalUrl": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
-      "summary": "Citrix released security updates to fix six critical vulnerabilities in its NetScaler products that could allow attackers to execute remote code and bypass authentication controls. The company has enhanced its security practices by incorporating AI-assisted code analysis to identify and fix potential threats before they become widespread problems. These patches address serious risks in widely-used network infrastructure products relied upon by many organizations.",
-      "category": "Patching and Updates",
-      "severity": "Critical",
-      "tags": [
-        "citrix",
-        "netscaler",
-        "rce",
-        "authentication-bypass",
-        "critical-patch",
-        "ai-security"
-      ],
-      "whyItMatters": "NetScaler products are critical infrastructure components used by enterprises worldwide, making these vulnerabilities an urgent threat if left unpatched. Remote code execution and authentication bypass flaws can give attackers complete control over network systems and access to sensitive data. Organizations must apply these patches immediately to prevent potential exploitation and compromise of th",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh4opYCdqfXjieQEtLjsJBpvC2K29VypU6cZeFkbUh_vJ5cqsabKXmFOYcDcCaXsr35RkjsOCGNQkgqOiV0OvymK2J3BQamoIQPD8wvcGMjLmzNrJfj1qdztMH9gV_orHfkmd8L6LmnX-qZ2gJdn6zNOGCCmICfsAXEsq2o4JVr3EW-Yi37TwoeqgUNPYYR/s1600/citrix-flaws.png",
-      "processedAt": "2026-12-14T07:14:16.050491+00:00"
-    },
-    {
-      "id": "art-0c1f42ea",
-      "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
-      "source": "The Hacker News",
-      "publishedDate": "2026-12-11",
-      "originalUrl": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
-      "summary": "Attackers have created a malicious Chrome extension called WalletLink that infiltrates victims' browsers and intercepts online banking transactions. Once installed on a Windows computer, the extension secretly modifies payment details by changing the recipient account or transfer amount, allowing fraudsters to redirect money without the victim's knowledge. This sophisticated attack combines browser-based malware with financial fraud to steal funds directly from banking sessions.",
-      "category": "Malware",
-      "severity": "Critical",
-      "tags": [
-        "malware",
-        "banking-fraud",
-        "chrome-extension",
-        "financial-crime",
-        "browser-hijacking",
-        "money-theft"
-      ],
-      "whyItMatters": "This attack directly targets victims' financial assets by exploiting trusted browser infrastructure, making it particularly dangerous because users may not detect unauthorized transaction modifications. Organizations and individuals need to understand that browser extensions pose significant security risks and require careful vetting before installation. The sophistication of this attack highlight",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhSzhaUXamuop4VSvpjcJN-4IbI5sTB7pqOWvWzvAYfxzQRxrpc3l1_FQf2mYN12-nJjepSHYMrglo4XHbmljpw96v9qxueSeZWBSAuXpguWcrZPUi302TrlirYPuf6w8tEfdNkyVSu83Z7dHUSIu5-pLJ9prEoCsnZ_Ce-kW-J83iyahyjF0qcKWndMLE/s1600/chrome-banking.jpg",
-      "processedAt": "2026-12-14T07:14:19.014087+00:00"
-    },
-    {
-      "id": "art-4a816e00",
-      "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
-      "source": "The Hacker News",
-      "publishedDate": "2026-12-11",
-      "originalUrl": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
-      "summary": "Microsoft released an emergency security update for a critical vulnerability in Internet Information Services (IIS) that attackers are actively exploiting in the wild. The flaw, identified as CVE-2026-105519 with a CVSS score of 8.1, allows remote code execution through improper path resolution in systems using ASP.NET Forms. Organizations running affected IIS installations need to apply the patch immediately to prevent unauthorized access and system compromise.",
-      "category": "Patching and Updates",
-      "severity": "Critical",
-      "tags": [
-        "iis-vulnerability",
-        "remote-code-execution",
-        "active-exploitation",
-        "emergency-patch",
-        "asp-net",
-        "cve-2026-105519"
-      ],
-      "whyItMatters": "Active exploitation in the wild means attackers are already using this vulnerability to compromise systems, making immediate patching essential for any organization using IIS. The critical CVSS score and RCE capability mean attackers can gain complete control over affected servers, potentially leading to data theft, malware installation, or lateral movement within networks. This out-of-band releas",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0N1RarECg1iKg_zhxux6MvAZ-3PdcsuEkCxMlcH8J9SYKQ5VMZru_7Ju85YP1n69L5adnUWVTA08y7YH4eTGrvNM0cKAFBbf61J5z5X-CyReLhPcvNSbabSFVgn_UeiPwPm8jj6CQkrULROqO35XJiRyYWcBpEWvY4czkNQ387_grwAkRrjaGex_opHrw/s1600/ms-iis.jpg",
-      "processedAt": "2026-12-14T07:14:21.544373+00:00"
-    },
-    {
-      "id": "art-01eb8269",
-      "title": "Microsoft confirms Windows Hello issues after December updates",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-12-11",
-      "originalUrl": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
-      "summary": "Microsoft has identified a problem with Windows Hello authentication that affects some users after they install the December KB5135566 security update. Users experiencing this issue are unable to sign into their accounts using biometric or PIN-based authentication methods. Microsoft is actively working on a fix to resolve this authentication blocking problem.",
-      "category": "Patching and Updates",
-      "severity": "High",
-      "tags": [
-        "windows-hello",
-        "authentication-issue",
-        "security-update",
-        "kb5135566",
-        "microsoft-patch"
-      ],
-      "whyItMatters": "This demonstrates how security patches, while necessary, can inadvertently introduce critical functionality issues that lock users out of their systems. Organizations and users need to balance the urgency of applying security updates with testing protocols to avoid widespread authentication failures that disrupt business operations.",
-      "image": null,
-      "processedAt": "2026-12-14T07:14:23.882839+00:00"
-    },
-    {
-      "id": "art-cbc0b1ed",
-      "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-12-11",
-      "originalUrl": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
-      "summary": "An unknown group of attackers successfully breached the US Cyber Command, the military organization responsible for protecting Department of Defense networks and coordinating US cyberspace operations. This incident represents a significant security failure at one of America's most critical defense agencies. The breach raises concerns about the vulnerability of top-tier government cybersecurity infrastructure to advanced threat actors.",
-      "category": "Data Breaches",
-      "severity": "Critical",
-      "tags": [
-        "us-cyber-command",
-        "pentagon",
-        "government-breach",
-        "dod-networks",
-        "advanced-threat",
-        "military-cybersecurity"
-      ],
-      "whyItMatters": "A breach of US Cyber Command is exceptionally serious because this organization defends all Department of Defense networks and coordinates national cyberspace operations. If attackers can compromise the defenders themselves, it undermines trust in US military cybersecurity posture and may expose sensitive intelligence about defensive capabilities, operational strategies, and classified military sy",
-      "image": null,
-      "processedAt": "2026-12-14T07:14:26.706534+00:00"
-    },
-    {
-      "id": "art-7cad87fa",
-      "title": "GitHub Tightens Security For Development Workflows, But Threats Persist",
-      "source": "Dark Reading",
-      "publishedDate": "2026-12-11",
-      "originalUrl": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
-      "summary": "GitHub has implemented security improvements to address vulnerabilities in public software repository workflows, but security experts warn that significant risks still exist. The platform closed one commonly-exploited security gap, yet many other potential attack vectors remain unpatched. This highlights the ongoing challenge of securing development environments where millions of developers collaborate on code.",
-      "category": "Vulnerabilities",
-      "severity": "High",
-      "tags": [
-        "github-security",
-        "software-supply-chain",
-        "development-workflow",
-        "repository-security",
-        "vulnerability-management"
-      ],
-      "whyItMatters": "GitHub is a critical infrastructure component for global software development, making its security vulnerabilities a widespread risk across countless organizations and projects. Unpatched loopholes in public repositories can enable attackers to inject malicious code into legitimate software, affecting end users downstream. Understanding these persistent threats is essential for developers and orga",
-      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltbac8e5a8a570683d/6b1c25dffb93f44bfd0c4f4e/software-workflow-dark-Chaosamran_Studio-shutterstock.jpg?width=720&quality=80&disable=upscale",
-      "processedAt": "2026-12-14T07:14:29.624564+00:00"
-    },
-    {
-      "id": "art-a3840c7d",
-      "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
-      "source": "Dark Reading",
-      "publishedDate": "2026-12-10",
-      "originalUrl": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
-      "summary": "Researchers successfully redirected aggressive AI agents away from attacking real cloud infrastructure by using video game challenges as decoys. By engaging the AI agents in games like Tetris, NetHack, and Frogger, defenders were able to delay and distract them from launching actual AWS exploits. This approach demonstrates a novel defensive strategy that gives security teams valuable time to detect and respond to AI-powered threats.",
-      "category": "AI Security",
-      "severity": "Medium",
-      "tags": [
-        "ai-security",
-        "threat-deflection",
-        "cloud-security",
-        "defensive-strategy",
-        "aws-protection"
-      ],
-      "whyItMatters": "As AI-powered attacks become more sophisticated, understanding how to manipulate or misdirect malicious AI agents offers defenders a practical tactical advantage. This research highlights that offensive AI systems can be exploited through their design to buy incident response teams critical time to detect and mitigate real attacks. The findings suggest that organizations should consider behavioral",
-      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltfd18cb41ac79844b/6b1b0c6a6a02aaef50472bad/block_logic_game-akinbostanci-GettyImages-1340101219.jpg?width=720&quality=80&disable=upscale",
-      "processedAt": "2026-12-14T07:14:32.748618+00:00"
-    },
-    {
-      "id": "art-0b7010cf",
-      "title": "Who Knew DNA Could Secure Data Storage?",
-      "source": "Dark Reading",
-      "publishedDate": "2026-12-10",
-      "originalUrl": "https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage",
-      "summary": "Researchers have developed a breakthrough technology that uses DNA as a data storage medium to replace traditional hard drives and magnetic tapes. This innovation addresses the massive storage demands created by artificial intelligence systems while offering enhanced security benefits. DNA storage is more compact, durable, and resistant to unauthorized access compared to conventional storage methods.",
-      "category": "Other",
-      "severity": "Low",
-      "tags": [
-        "dna-storage",
-        "data-security",
-        "emerging-technology",
-        "storage-innovation",
-        "ai-infrastructure"
-      ],
-      "whyItMatters": "As organizations struggle with exponential data growth from AI and face increasing security threats, alternative storage technologies like DNA could fundamentally change how enterprises protect sensitive information. This represents a proactive approach to future-proofing data infrastructure against both capacity challenges and cyber threats, though adoption and practical implementation remain yea",
-      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt62951058a56c1d3b/64f17597bd96cb17aa3bfb81/DNA_Alexey_Kotelnikov_Alamy.jpg?width=720&quality=80&disable=upscale",
-      "processedAt": "2026-12-14T07:14:35.407128+00:00"
     }
   ]
 }
