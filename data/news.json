@@ -1,7 +1,214 @@
 {
-  "lastUpdated": "2026-12-16T16:55:12.235831+00:00",
+  "lastUpdated": "2026-12-16T23:37:22.527058+00:00",
   "totalArticles": 50,
   "articles": [
+    {
+      "id": "art-6548ed90",
+      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-16",
+      "originalUrl": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+      "summary": "A critical Linux kernel vulnerability named Dirty Wrap has been discovered that allows regular users without special permissions to gain root access on affected systems. The flaw, tracked as CVE-2026-145930, exists in kTLS, the kernel component responsible for handling TLS encryption, and researchers have demonstrated it can even be used to escape Docker containers to reach the host system. This vulnerability affects multiple major Linux distributions and poses a serious risk to system security.",
+      "category": "Vulnerabilities",
+      "severity": "Critical",
+      "tags": [
+        "linux-kernel",
+        "privilege-escalation",
+        "cve-2026-145930",
+        "ktls",
+        "docker-escape",
+        "root-access"
+      ],
+      "whyItMatters": "This vulnerability is critical because any unprivileged user can exploit it to gain complete system control, and it can break container isolation—a fundamental security boundary in modern infrastructure. Organizations running affected Linux distributions must prioritize patching immediately, as this flaw undermines both local system security and containerized application isolation.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjg1boKryzGTFBrxFtWmWJQUXURxTAfUUp4HljN7haAxZTPjCSe3zfw838VMBiHH41ctENCEzGtUoU_K7BmA8pzQsVDKq4ofinxwRM_A6rdWtMSHko99kF-rOEkOhbOUPy7_uhaqe8X85CdcXZ5C5wlfZv5i1OqlwNO8hnw4333Wczo2caFQM178kErdCs/s1600/dirty-linux.jpg",
+      "processedAt": "2026-12-16T23:36:55.618053+00:00"
+    },
+    {
+      "id": "art-7f1dcb1c",
+      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-16",
+      "originalUrl": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+      "summary": "Cisco has disclosed a critical vulnerability (CVE-2026-131524) with a perfect CVSS score of 10.0 affecting its Secure Firewall ASA and FTD software. This flaw resides in the VPN web server and allows attackers without credentials to execute code as root or disable the device entirely. Attackers are already actively exploiting this vulnerability in real-world attacks, making it an urgent threat to organizations using these firewalls.",
+      "category": "Zero-Day Exploits",
+      "severity": "Critical",
+      "tags": [
+        "cisco-firewall",
+        "vpn-vulnerability",
+        "rce",
+        "active-exploitation",
+        "patch-urgent",
+        "asa-ftd"
+      ],
+      "whyItMatters": "This vulnerability is already being exploited in the wild and affects widely-deployed enterprise firewalls, putting organizations at immediate risk of network compromise and device takeover. The perfect CVSS 10.0 score and remote unauthenticated nature mean any organization using Cisco ASA or FTD without a patch is potentially vulnerable, making rapid patching a business-critical priority.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPJc81fzYeD-ugzaWDxjhbMFiuJ2wLTcL_GD7HnYWsJa_X1diFzdxM_tTQce6m9jZPBm51zZkPd7Qe4Nc0mjTaLaCZli3KiKacpwHkGIYyDeBShnReqcq_rkbanqxhBMq8Ik7uoQ2JosX9AgDAxmLLiUcIol3tR9PXtCtZRkN8KfQ8sApOQOaphqIBgek/s1600/cisco-score.jpg",
+      "processedAt": "2026-12-16T23:36:58.784235+00:00"
+    },
+    {
+      "id": "art-d78178bf",
+      "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-16",
+      "originalUrl": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+      "summary": "Germany's Federal Office for Information Security (BSI) has discovered that low-cost Android tablets come pre-infected with Keenadu, a backdoor malware installed directly in the device firmware and preinstalled apps. Rather than leaving devices vulnerable, the BSI is using the malware's own communication channels to send security warnings to infected users, effectively hijacking the backdoor to alert them of the compromise. This represents a creative response to a widespread supply-chain attack that affects devices at the point of manufacture.",
+      "category": "Malware",
+      "severity": "High",
+      "tags": [
+        "android-malware",
+        "backdoor",
+        "supply-chain-attack",
+        "firmware-compromise",
+        "keenadu",
+        "device-security"
+      ],
+      "whyItMatters": "This incident demonstrates a significant supply-chain vulnerability where malware is embedded in devices before they reach consumers, making traditional post-purchase defenses ineffective. The BSI's approach of leveraging the malware itself to warn users highlights how widespread and difficult some infections are to remediate. Organizations and consumers need to be cautious about budget-priced dev",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhMNIKsQhDTBTXvkjeRrwjB1ck4STFE_OFaTrIaBLU7aCP6LmUbb7F663JFcrjZQ4k8kQtqgHadsKnZHjrWo2GLeqrsRrgqanuXoFFTFSwsVEwNT7CHGoHeg6lGQbm_kxalhdK3XKZlGFtaI0S8VYPr4H_CD9el8QjfzqRZSP3fTqtMLUMNBYzQjkl_MIU/s1600/germany-malware.jpg",
+      "processedAt": "2026-12-16T23:37:02.453451+00:00"
+    },
+    {
+      "id": "art-ac091132",
+      "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-16",
+      "originalUrl": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+      "summary": "Attackers successfully infiltrated the Julia programming language's continuous integration systems and stole sensitive credentials, including 4 AWS access keys and 2 PyPI publishing tokens. The Julia team quickly responded to mitigate the access and confirmed that no malicious code was injected into released software. While users don't need to take immediate action, the incident highlights how compromised build systems can pose significant supply chain risks.",
+      "category": "Data Breaches",
+      "severity": "High",
+      "tags": [
+        "ci-cd-security",
+        "credential-theft",
+        "supply-chain-attack",
+        "aws-keys",
+        "pypi-tokens",
+        "build-system-compromise"
+      ],
+      "whyItMatters": "This breach demonstrates a critical vulnerability in software supply chains where CI/CD systems hold powerful credentials that could be weaponized to distribute malicious code to millions of users. Stolen PyPI and AWS tokens could have enabled attackers to publish compromised packages or access cloud infrastructure at scale. The incident underscores the importance of securing build pipelines and i",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiSHqJ0jdjxMRu4XuG_ZuD3aYntaHlWX1Hr1r7T2bGzP1FY4_ajG9ErsDPdKarGoz3wKTVsniEiPxJ3_CzerwtSF4lfDJrwHiTHKW_p5Pplu4O0SXn2PtBlMTXG8ThJ9QuhYXhZ3jRkPrdCm3NE2jR35EK8GSy7ka3LvGCKd2p-H2kYFhZSr994rc0k2Wg/s1600/julia.jpg",
+      "processedAt": "2026-12-16T23:37:05.631029+00:00"
+    },
+    {
+      "id": "art-bae6078e",
+      "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-16",
+      "originalUrl": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
+      "summary": "An Iran-linked threat group has deployed a new UEFI wiper malware called RandReaper against an Israeli defense-related manufacturing company. This Rust-based tool is designed to destroy disk data and render computer systems completely non-functional. The attack highlights how adversaries are targeting critical infrastructure and defense contractors with destructive malware rather than traditional theft-focused attacks.",
+      "category": "Malware",
+      "severity": "Critical",
+      "tags": [
+        "uefi-wiper",
+        "firmware-attack",
+        "iran-linked",
+        "destructive-malware",
+        "defense-sector",
+        "rust-malware"
+      ],
+      "whyItMatters": "UEFI-level malware bypasses traditional operating system security controls and can permanently damage or destroy systems before they even boot, making it exceptionally difficult to detect and recover from. This attack on defense contractors demonstrates that nation-state actors are actively weaponizing firmware-level threats against critical infrastructure, requiring organizations to implement fir",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgE0P81S3HEtGtQqXVCMAICBPziIqUsSHpwqa1wq1KrtPu4VXdc10Iy0DYVFkPJ0uqun-Bo4XW8obvjEbE46uxcoi17mCJt-gI-GTQS-J37nQgdzTxOTLcOnEHgWHjyJxgm4sqEod3ZYrF7lf4uOrFY4ZwKHwB_v-Kl_pIA4vi0qdczrtMkgN21Wbgel8nA/s1600/randreaper.jpg",
+      "processedAt": "2026-12-16T23:37:08.762371+00:00"
+    },
+    {
+      "id": "art-1f6e71f2",
+      "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+      "source": "BleepingComputer",
+      "publishedDate": "2026-12-16",
+      "originalUrl": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+      "summary": "Luxury watchmaker OMEGA suffered a data breach after attackers exploited a vulnerability in a third-party component used by the company. The breach exposed personal information belonging to OMEGA customers. This incident highlights how security weaknesses in external software and services can put consumer data at risk, even at major established companies.",
+      "category": "Data Breaches",
+      "severity": "High",
+      "tags": [
+        "data-breach",
+        "third-party-vulnerability",
+        "customer-data",
+        "luxury-brand",
+        "supply-chain-security"
+      ],
+      "whyItMatters": "This breach demonstrates that even well-known, established companies are vulnerable to attacks through third-party components, a common attack vector that organizations often overlook. For customers, it underscores the importance of monitoring accounts and credit for fraudulent activity. For security professionals, it emphasizes the critical need for robust vendor management and continuous monitor",
+      "image": null,
+      "processedAt": "2026-12-16T23:37:11.579298+00:00"
+    },
+    {
+      "id": "art-5b3027a4",
+      "title": "Hostelworld data breach exposes guest bookings, contact details",
+      "source": "BleepingComputer",
+      "publishedDate": "2026-12-16",
+      "originalUrl": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+      "summary": "Hostelworld, a popular online booking platform, suffered a data breach where attackers exploited a vulnerability in its systems to access customer booking information and contact details. The company is currently notifying affected users about the incident. This breach highlights how vulnerabilities in widely-used travel platforms can expose sensitive personal and booking data to cybercriminals.",
+      "category": "Data Breaches",
+      "severity": "High",
+      "tags": [
+        "data-breach",
+        "vulnerability-exploitation",
+        "customer-data",
+        "booking-platform",
+        "incident-notification"
+      ],
+      "whyItMatters": "This breach demonstrates the real-world risk that vulnerabilities pose to major platforms handling sensitive customer data. Users of travel booking services should monitor their accounts for suspicious activity, and organizations must prioritize patching vulnerabilities quickly to prevent attackers from gaining unauthorized access to customer information.",
+      "image": null,
+      "processedAt": "2026-12-16T23:37:14.059567+00:00"
+    },
+    {
+      "id": "art-1f5c81b7",
+      "title": "Resy dining reservation service taken offline after security incident",
+      "source": "BleepingComputer",
+      "publishedDate": "2026-12-16",
+      "originalUrl": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+      "summary": "Resy, a popular restaurant reservation platform, experienced a security incident that forced its service offline for over seven hours on Wednesday. The company is currently investigating suspicious activity detected on its systems. This outage affected users' ability to book dining reservations during the incident period.",
+      "category": "Cybercrime",
+      "severity": "High",
+      "tags": [
+        "service-outage",
+        "incident-response",
+        "suspicious-activity",
+        "restaurant-platform",
+        "system-compromise"
+      ],
+      "whyItMatters": "This incident demonstrates how security breaches can disrupt critical consumer-facing services and business operations, affecting both restaurants and customers. It highlights the importance of robust incident detection and rapid response protocols for platforms handling user transactions and data. Organizations must implement strong security monitoring to minimize downtime and prevent potential d",
+      "image": null,
+      "processedAt": "2026-12-16T23:37:16.821206+00:00"
+    },
+    {
+      "id": "art-aa2e1951",
+      "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+      "source": "BleepingComputer",
+      "publishedDate": "2026-12-16",
+      "originalUrl": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+      "summary": "A critical vulnerability in Fortinet's FortiWeb product is being actively exploited by attackers to bypass authentication mechanisms and create unauthorized administrator accounts. Through this flaw, hackers can steal sensitive device configurations and gain unauthorized access to internal applications and networks. This attack chain poses a severe risk to organizations relying on FortiWeb for web application security.",
+      "category": "Vulnerabilities",
+      "severity": "Critical",
+      "tags": [
+        "fortinet",
+        "authentication-bypass",
+        "backdoor",
+        "web-application-firewall",
+        "privilege-escalation",
+        "exploit-active"
+      ],
+      "whyItMatters": "FortiWeb is widely deployed as a critical security gateway in enterprise environments, making this vulnerability exceptionally dangerous since attackers can establish persistent admin access to bypass security controls. Organizations using FortiWeb must patch immediately as the flaw is already being actively exploited in the wild. This type of vulnerability directly undermines the security infrast",
+      "image": null,
+      "processedAt": "2026-12-16T23:37:19.601760+00:00"
+    },
+    {
+      "id": "art-6184f7fa",
+      "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+      "source": "BleepingComputer",
+      "publishedDate": "2026-12-16",
+      "originalUrl": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+      "summary": "Cisco has disclosed a critical remote code execution vulnerability affecting its Secure Firewall ASA and FTD products that attackers are already actively exploiting. This flaw allows hackers to gain complete control over vulnerable firewalls, potentially compromising entire network infrastructure. Organizations using these widely-deployed Cisco firewall products need to apply security patches immediately to prevent unauthorized access.",
+      "category": "Zero-Day Exploits",
+      "severity": "Critical",
+      "tags": [
+        "cisco-firewall",
+        "remote-code-execution",
+        "active-exploitation",
+        "asa-ftd",
+        "patch-urgent",
+        "network-security"
+      ],
+      "whyItMatters": "Cisco ASA and FTD firewalls are core security infrastructure components used by thousands of organizations worldwide. Active exploitation of this vulnerability means attackers are already targeting systems, making immediate patching essential to prevent network breaches and loss of critical security controls. Delayed response could result in complete compromise of an organization's perimeter defen",
+      "image": null,
+      "processedAt": "2026-12-16T23:37:22.526896+00:00"
+    },
     {
       "id": "art-27279b15",
       "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
@@ -825,213 +1032,6 @@
       "whyItMatters": "This breach demonstrates the critical importance of supply chain security—companies are only as secure as their weakest vendor connections. Organizations must implement strict vendor risk assessments and security requirements, as breaches through service providers can affect millions of customers and damage brand reputation significantly.",
       "image": null,
       "processedAt": "2026-12-15T13:31:16.611000+00:00"
-    },
-    {
-      "id": "art-f6fc0ce7",
-      "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
-      "source": "The Hacker News",
-      "publishedDate": "2026-12-14",
-      "originalUrl": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
-      "summary": "A sophisticated phishing campaign called SoftSeal has been exploiting a vulnerability in Microsoft 365 to impersonate over 100 well-known companies like GitHub, Cisco, and American Airlines. By bypassing email authentication checks, attackers have successfully delivered tens of millions of fraudulent emails to users' inboxes since October 2026. This campaign demonstrates how attackers can weaponize trusted cloud services to make their deceptive messages appear legitimate.",
-      "category": "Phishing",
-      "severity": "Critical",
-      "tags": [
-        "microsoft-365",
-        "email-spoofing",
-        "authentication-bypass",
-        "phishing-campaign",
-        "brand-impersonation",
-        "cloud-security"
-      ],
-      "whyItMatters": "This vulnerability allows attackers to bypass standard email security controls that organizations rely on to protect users, making it significantly harder to detect malicious emails. The scale of the campaign (tens of millions of emails impersonating major brands) demonstrates an active, widespread threat that could lead to credential theft, financial fraud, or further compromise. Organizations us",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPHNN-yaPi2Su1tbICIkeq-ommC1Gx_Uz1PVNmZYOGfx9Nrj4T1_rsxZM-klq1WFgSifWSkhSWvwGQnq3GOBGLW1bO-_yVQDothWn8QtiTdeCjqLgFEXpxBryv6jnizQ6KpWSwJNq8joN4ycnfDDTCSfPKdd5AdDaV6Dd3HyENN30xX_1xWnnz-gThMu04/s1600/gmail-spoof.jpg",
-      "processedAt": "2026-12-15T01:05:57.636911+00:00"
-    },
-    {
-      "id": "art-d4b5e836",
-      "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
-      "source": "The Hacker News",
-      "publishedDate": "2026-12-14",
-      "originalUrl": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
-      "summary": "International law enforcement completed a major operation called Dystopia on December 9, 2026, that shut down infrastructure used by Akira, a ransomware group that has victimized hundreds of organizations and stolen hundreds of millions of dollars. The takedown resulted in the seizure of over 300 servers and domains, the recovery of €3 million, and the arrest of a 25-year-old Ukrainian suspect in Romania. This operation demonstrates coordinated global efforts to dismantle sophisticated cybercriminal operations.",
-      "category": "Ransomware",
-      "severity": "High",
-      "tags": [
-        "akira-ransomware",
-        "law-enforcement-takedown",
-        "cybercrime",
-        "infrastructure-seizure",
-        "ransomware-group"
-      ],
-      "whyItMatters": "This takedown shows that even large-scale ransomware operations can be disrupted through international cooperation, providing hope for victims and deterrence for future attackers. Organizations should view this as a reminder that law enforcement is actively pursuing ransomware groups, though it also emphasizes the ongoing need for robust defenses since new groups may emerge to fill the void.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiy_UtJkTQoPHdqy_QF2QOaxd3BLlDIL1kEphyphenhyphenBVQUbbV_4STdFN_ThIwL47nQtkWGdYcP3mk7XIMizIJQcfiRsPu_7TUFeiY2DhSVHBNBuJZGro5zh3cbsCD7mUoISUCaJ25K2DZUQLMOUyhvtcop6XxVhg1k-Q1Z6YaHrQPrWOpQ7iV7oocgMEMBQL6Uq/s1600/akira-ransomware.jpg",
-      "processedAt": "2026-12-15T01:06:00.797463+00:00"
-    },
-    {
-      "id": "art-1e045ea6",
-      "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
-      "source": "The Hacker News",
-      "publishedDate": "2026-12-14",
-      "originalUrl": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
-      "summary": "This week's security incidents demonstrate sophisticated attack methods that bypass traditional defenses. Attackers exploited legitimate communication channels like plugin notice boards to distribute malware, manipulated cloud services to exfiltrate data, compromised hardware wallets before delivery, and weaponized company automation tools. These incidents show that verifying the sender alone is insufficient protection against modern threats.",
-      "category": "Vulnerabilities",
-      "severity": "Critical",
-      "tags": [
-        "zero-day",
-        "supply-chain",
-        "malware-distribution",
-        "cloud-security",
-        "hardware-compromise",
-        "ai-security"
-      ],
-      "whyItMatters": "These incidents highlight that attackers are targeting trust mechanisms and legitimate infrastructure channels, making traditional security warnings ineffective. Organizations and users must implement defense-in-depth strategies beyond sender verification, including code signing validation, API access controls, hardware integrity checks, and bot activity monitoring.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhkvNFKEm3jNommpAtd-LGHp60A-ZRAYYlgOHphF7h_L3PHaItWwN0x8XvybQWGewOVW0fi6qZtGkOgtOuzqsLspk8jspZfjBxfskNPJUET4dG95Y4SqAJ7IdFpRoJ4RpWvROWqNk90XfdYAt7fIAroU6sRwALdOQy3PXcCmiNsyPO_MdSQ0oSId0KkFOhr/s1600/recap-monday.jpg",
-      "processedAt": "2026-12-15T01:06:03.766533+00:00"
-    },
-    {
-      "id": "art-06fc1e6e",
-      "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
-      "source": "The Hacker News",
-      "publishedDate": "2026-12-14",
-      "originalUrl": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
-      "summary": "A U.S. security firm called Kryptos Logic has been exposed for supplying zero-day exploits to Intellexa, whose Predator spyware used these vulnerabilities to infiltrate phones between 2021 and 2024. Amnesty International and investigative journalists uncovered this arrangement, raising serious questions about how security companies handle dangerous exploits. The company acknowledged the relationship but claims it ended after U.S. Treasury sanctions were placed on Intellexa.",
-      "category": "Zero-Day Exploits",
-      "severity": "Critical",
-      "tags": [
-        "zero-day",
-        "spyware",
-        "predator",
-        "intellexa",
-        "exploit-supply",
-        "surveillance"
-      ],
-      "whyItMatters": "This case demonstrates how zero-day exploits can be weaponized through commercial supply chains, potentially compromising millions of users worldwide. It highlights the critical need for stricter oversight of security companies and raises concerns about which organizations have access to dangerous vulnerabilities. Understanding these supply chains helps organizations and regulators better protect ",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgS7yDrgXqeIu1V0SougaXbCEu7-4F2Qo0QGXsQNiUETWg-uBrfQoaGGdhHYBi6UMwTmryk6w-IyUIm3G31LWMSJrE-oWSFF4uzNAecFL_6ismQlrMNLm3qmJkgJET_8xzVJyKg68xhLySfhApCKcWGJvdJd4XqY6-aC1KawAri1JJhGfW5as3_KKZOqI8/s1600/iphone-hacking.jpg",
-      "processedAt": "2026-12-15T01:06:06.778987+00:00"
-    },
-    {
-      "id": "art-a8fe24dc",
-      "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
-      "source": "The Hacker News",
-      "publishedDate": "2026-12-14",
-      "originalUrl": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
-      "summary": "Attackers compromised the zotero-mcp-server Python package, which connects AI assistants to Zotero reference management software, to distribute malware targeting both Windows and macOS devices. This supply chain attack exploited a trusted software package to deliver a malware loader to unsuspecting users. The incident highlights how threat actors can weaponize legitimate development tools to bypass security defenses.",
-      "category": "Malware",
-      "severity": "Critical",
-      "tags": [
-        "supply-chain-attack",
-        "malware-loader",
-        "python-package",
-        "ai-tools",
-        "cross-platform",
-        "software-compromise"
-      ],
-      "whyItMatters": "This attack demonstrates a critical supply chain vulnerability where compromised legitimate packages can reach thousands of users across multiple operating systems, making it a widespread and urgent threat. Organizations relying on AI-assisted research tools and Python packages need immediate verification of their dependencies and security posture. The incident underscores the need for robust soft",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgUQzeLXjj09vZGu-27pFPB8Epa2JaIeplYofMSTlQqVFEmmkC7h_KjMmqOIrl6rLF-qw-TEwKL__K-0eJJX79r3OyaiStqP3yecVlIeYbWDrhTVbcuWBt6VwFoTETmDhFF4jk1_tvKysEal9pSlKwjVhYnQjJMbStzV-BkyBvZSe_EJp1sd40ydiVmN8vi/s1600/zzz.jpg",
-      "processedAt": "2026-12-15T01:06:09.983782+00:00"
-    },
-    {
-      "id": "art-d1fae4a2",
-      "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-12-14",
-      "originalUrl": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
-      "summary": "Attackers compromised the official notification feed for the Popup Maker WordPress plugin and used it to distribute malicious JavaScript code to websites using the plugin. This supply-chain attack leveraged the trust users place in legitimate plugin update channels to inject backdoors into affected WordPress installations. The attack demonstrates how hackers can target popular plugins to reach many vulnerable websites at once.",
-      "category": "Malware",
-      "severity": "Critical",
-      "tags": [
-        "wordpress-plugin",
-        "supply-chain-attack",
-        "malicious-javascript",
-        "backdoor",
-        "plugin-security",
-        "web-application"
-      ],
-      "whyItMatters": "This attack is critical because it exploited the legitimate update mechanism that users trust, making it difficult to detect and potentially affecting thousands of WordPress sites simultaneously. Supply-chain compromises of widely-used plugins pose a systemic risk to web infrastructure and demonstrate that security must extend beyond individual website configurations to include plugin vendors and ",
-      "image": null,
-      "processedAt": "2026-12-15T01:06:12.803551+00:00"
-    },
-    {
-      "id": "art-0f246772",
-      "title": "Official Windows Mailbird installer compromised to push malware",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-12-14",
-      "originalUrl": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
-      "summary": "Attackers compromised the official Mailbird email client installer and update packages in a supply-chain attack designed to deliver malware to Windows users. By modifying legitimate installation files, the attackers gained unauthorized access to affected systems. This attack demonstrates how trusted software distribution channels can be weaponized to reach a large number of users who believe they are installing genuine, safe software.",
-      "category": "Malware",
-      "severity": "Critical",
-      "tags": [
-        "supply-chain-attack",
-        "malware-distribution",
-        "mailbird",
-        "windows",
-        "compromised-installer",
-        "system-access"
-      ],
-      "whyItMatters": "Supply-chain attacks targeting official software installers are particularly dangerous because users trust these distribution channels and may not apply extra scrutiny during installation. This incident highlights the need for users to verify software authenticity and for organizations to implement robust endpoint protection, as legitimate-looking downloads can harbor malicious payloads.",
-      "image": null,
-      "processedAt": "2026-12-15T01:06:15.559412+00:00"
-    },
-    {
-      "id": "art-b2c1d50e",
-      "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-12-14",
-      "originalUrl": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
-      "summary": "A serious vulnerability in fastcore, a popular Python library, has remained unfixed for five months despite being disclosed responsibly to the developers. Working exploit code has become publicly available, increasing the risk to anyone using the affected library. This delay in patching puts many projects and systems at potential risk of compromise.",
-      "category": "Vulnerabilities",
-      "severity": "Critical",
-      "tags": [
-        "python-vulnerability",
-        "fastcore",
-        "unpatched",
-        "exploit-available",
-        "patching-failure"
-      ],
-      "whyItMatters": "When widely-used libraries remain unpatched with public exploits available, it creates a critical window of vulnerability for all dependent projects and applications. This situation highlights the importance of timely patch management and the risks when open-source maintainers cannot or do not address security issues promptly, leaving developers exposed to preventable attacks.",
-      "image": null,
-      "processedAt": "2026-12-15T01:06:18.306327+00:00"
-    },
-    {
-      "id": "art-75f02e93",
-      "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-12-14",
-      "originalUrl": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
-      "summary": "Law enforcement agencies worldwide coordinated a major operation against the Akira ransomware group, resulting in the arrest of a suspected member in Romania and the disruption of over 300 servers and domains. The takedown also secured more than €3 million in cryptocurrency and traditional currency seized from the criminal operation. This coordinated international effort demonstrates how governments can effectively target organized cybercrime networks and disrupt their infrastructure.",
-      "category": "Ransomware",
-      "severity": "High",
-      "tags": [
-        "ransomware",
-        "takedown",
-        "law-enforcement",
-        "akira",
-        "cybercrime",
-        "international-operation"
-      ],
-      "whyItMatters": "This successful disruption of Akira's infrastructure significantly impacts the ransomware threat landscape by demonstrating that law enforcement can effectively coordinate across borders to dismantle criminal operations. Organizations previously targeted by Akira may experience reduced threats, and the operation serves as a deterrent to other ransomware groups regarding the consequences of their a",
-      "image": null,
-      "processedAt": "2026-12-15T01:06:21.084379+00:00"
-    },
-    {
-      "id": "art-234e345a",
-      "title": "Backup is now a security control: Building the 2027 MSP stack",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-12-14",
-      "originalUrl": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
-      "summary": "Ransomware criminals are increasingly attacking backup systems to eliminate recovery options before encrypting an organization's data, making backups a critical security priority. Kaseya emphasizes that managed service providers (MSPs) should integrate prevention, detection, and recovery strategies to strengthen their clients' ability to withstand ransomware attacks. This shift reflects the evolving threat landscape where attackers target the entire recovery chain rather than just production systems.",
-      "category": "Ransomware",
-      "severity": "Critical",
-      "tags": [
-        "ransomware",
-        "backup-security",
-        "msp-security",
-        "incident-recovery",
-        "cyber-resilience"
-      ],
-      "whyItMatters": "As ransomware groups systematically destroy backup infrastructure to prevent recovery, organizations can no longer treat backups as a separate IT function—they must become part of core security defenses. MSPs and enterprises that fail to protect their backup systems face catastrophic data loss and extended downtime, making this a critical operational and financial risk in 2027 and beyond.",
-      "image": null,
-      "processedAt": "2026-12-15T01:06:24.080053+00:00"
     }
   ]
 }
