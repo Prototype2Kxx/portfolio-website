@@ -1,7 +1,216 @@
 {
-  "lastUpdated": "2026-12-18T21:22:04.693785+00:00",
+  "lastUpdated": "2026-12-19T11:44:14.913082+00:00",
   "totalArticles": 50,
   "articles": [
+    {
+      "id": "art-667262f6",
+      "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-19",
+      "originalUrl": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+      "summary": "Google researchers discovered a critical Linux kernel vulnerability in TCP code that can be exploited through a standard TCP connection, even when Multipath TCP is disabled. This finding contradicts the previous assumption that servers without Multipath TCP enabled would be safe from this flaw. Although a kernel patch has been available since October, the new attack method demonstrates the vulnerability is more dangerous and widespread than initially understood.",
+      "category": "Vulnerabilities",
+      "severity": "Critical",
+      "tags": [
+        "linux-kernel",
+        "tcp-vulnerability",
+        "critical-flaw",
+        "kernel-patch",
+        "network-security",
+        "privilege-escalation"
+      ],
+      "whyItMatters": "This discovery is significant because it shows that systems administrators cannot rely on simply disabling Multipath TCP to protect against this critical kernel flaw—the vulnerability remains exploitable through standard connections. Organizations must prioritize applying the available kernel patch immediately, as the attack surface is much broader than previously thought, affecting most Linux dep",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1-f8jWAlpgO2yNXevoT48AZpPpg7bi8Ti4mrMpa2JB_amf2oHKqPnXxrIqvlLFe_5DtLWhTMKGJ5BGCsPyjvFcpax21IpFf5Yk4l3sA3ahcu7uo1AGapPjoVDmg2fpi1bg-_sfui7xqVsyje2rGLZv3MW0JdaXWqbVTUXbY116b_J0uJGfjr8wfd4F6c/s1600/linux-tcp%20%281%29.png",
+      "processedAt": "2026-12-19T11:43:48.763057+00:00"
+    },
+    {
+      "id": "art-a047d72b",
+      "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-19",
+      "originalUrl": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+      "summary": "Fraudulent apps impersonating Meta's Muse AI were discovered on Apple's App Store, designed to steal Facebook account credentials even from users with two-factor authentication enabled. These fake applications deceived users into providing login information by mimicking the legitimate Muse service. The incident highlights how attackers exploit popular new products to conduct account takeover attacks through deceptive app store listings.",
+      "category": "Phishing",
+      "severity": "Critical",
+      "tags": [
+        "phishing",
+        "account-takeover",
+        "malicious-apps",
+        "app-store-security",
+        "two-factor-authentication-bypass",
+        "social-engineering"
+      ],
+      "whyItMatters": "This attack demonstrates that app store verification systems can be bypassed to distribute credential-stealing malware at scale, and that two-factor authentication alone may not prevent account compromise if users are tricked into voluntarily providing their credentials. Organizations and users must remain vigilant about verifying app authenticity and understanding that 2FA protects against unauth",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwoo4Wap-jwbcwy1IStNORHtrjfliSjkLrvdKoOZqfdkJCcMMbxAtjht0QEt5aD-3CUw2cKFgQEBGR6_UJ0ECE_K2mygff9o5wnkkaTnDz9jfM7lhGJ2dwfjHj3xP-L7TEESsFHNb7ighp6pICPDj66UMQeHl5hNmIVOgTJzFyHXQi8HUpidty6rS0w0E/s1600/muse-agen.png",
+      "processedAt": "2026-12-19T11:43:51.916030+00:00"
+    },
+    {
+      "id": "art-ab04b21a",
+      "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-19",
+      "originalUrl": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+      "summary": "Two high-severity security vulnerabilities in the Acronis Backup plugin for cPanel and WHM hosting servers on Linux systems are being actively exploited by hackers. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added these flaws to its Known Exploited Vulnerabilities catalog, signaling an immediate threat to hosting providers and their clients. These weaknesses could potentially allow attackers to compromise backup systems and access sensitive data stored on web hosting servers.",
+      "category": "Vulnerabilities",
+      "severity": "Critical",
+      "tags": [
+        "acronis-backup",
+        "linux-servers",
+        "cpanel-vulnerability",
+        "active-exploitation",
+        "hosting-security",
+        "patch-urgent"
+      ],
+      "whyItMatters": "This vulnerability poses a critical risk to web hosting providers and their customers because backup systems are essential infrastructure; compromising them could lead to data theft or ransomware deployment. The active exploitation reported by CISA means attackers are already weaponizing these flaws, making immediate patching essential for anyone using Acronis Backup on cPanel/WHM. With hosting se",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6C_sZ2CzzYizrj3pXzfsG56pdn_O9BNXwI8LtgFoCEuSK_lqoWII3akszeDsuZ4xD4L_O_Vr5Btw0xpiSPsEbdUhpPXVdpH640En2yV-0dVMKQpSCxkySJ_9G9WHQPygmhU6Y94oTZgBAqpu2S0NN0Ve1yl2NPD0RI5KMTgfpGTyHwQg8QLFosGDH5uzT/s1600/whm.jpg",
+      "processedAt": "2026-12-19T11:43:55.339102+00:00"
+    },
+    {
+      "id": "art-cb05d773",
+      "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-18",
+      "originalUrl": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+      "summary": "SonicWall has released security updates for a critical vulnerability in SMA 1000 Series appliances that allows attackers to bypass authentication on the management API. The vulnerability, identified as CVE-2026-152654 with a CVSS score of 9.8, is already being exploited in real-world attacks. Organizations using these appliances need to apply patches immediately to prevent unauthorized access to their network management systems.",
+      "category": "Vulnerabilities",
+      "severity": "Critical",
+      "tags": [
+        "authentication-bypass",
+        "sonicwall",
+        "sma-1000",
+        "critical-patch",
+        "active-exploitation",
+        "api-vulnerability"
+      ],
+      "whyItMatters": "This vulnerability poses an immediate and severe risk because it allows attackers to bypass authentication entirely, granting them control over critical network appliances without valid credentials. The fact that exploitation attempts are already occurring in the wild means organizations must prioritize patching to prevent complete compromise of their network infrastructure and security perimeter.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcqHX1P09VevLqWKIONCkdJwc3Bf-TqlEAvOkLlFQdi4EFg1ql9nEZcKtoTwSrrMLO5rVRVE2Buu9GX7DzxIW9C7HHpIOyFn3PsUMwX_zKtzAR6KrSQ54M5ov1j-pr8iw0W_Q-q3Pb6Sd7sOCddc7q59se5NLFki-IN0Pn5k4QvgsopVyLFgSK3zPqt-x1/s1600/sonicwall-flaws.png",
+      "processedAt": "2026-12-19T11:43:57.982238+00:00"
+    },
+    {
+      "id": "art-2f7151bd",
+      "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-18",
+      "originalUrl": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+      "summary": "Broadcom released security patches for 13 vulnerabilities across VMware products, including three critical flaws that could allow attackers to run malicious code directly on host systems. Four of these vulnerabilities specifically enable code execution, which could lead to complete system compromise. This update addresses serious risks in widely-used virtualization software that many organizations depend on for their IT infrastructure.",
+      "category": "Vulnerabilities",
+      "severity": "Critical",
+      "tags": [
+        "vmware",
+        "code-execution",
+        "vm-escape",
+        "patch-now",
+        "critical-vulnerability",
+        "broadcom"
+      ],
+      "whyItMatters": "VMware virtualization platforms are core infrastructure for most enterprises, making these critical vulnerabilities an immediate threat to thousands of organizations. VM escape vulnerabilities are particularly dangerous because they allow attackers to break out of virtual machines and compromise the entire host system and other VMs running on it. Organizations must apply these patches urgently to ",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0m0O_3vZbG-BtOTGRibAnWhkTWs3OlIXkcY3n6rVhVzDGgHYxklvb-bq8fhZ8j2H60yL5nAibG4bKwu2HD1HVGJo6Foscb-O_Dl95wjUoJ6IneTJATQocVpehyphenhyphenuyibC5dC4AWRm3aLnpNQLK-j_n3XEeUXy3jnPma7Xp1DY4fYxyOt9SlOpaffkIB86on/s1600/vmware-flaws.png",
+      "processedAt": "2026-12-19T11:44:00.666167+00:00"
+    },
+    {
+      "id": "art-81feb1d7",
+      "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+      "source": "BleepingComputer",
+      "publishedDate": "2026-12-18",
+      "originalUrl": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+      "summary": "Quest Diagnostics, a major clinical laboratory company, experienced a significant data breach that compromised the personal and medical information of approximately 2.45 million patients. The breach was initially disclosed in October but has now been officially confirmed by the company. This incident highlights the vulnerability of large healthcare organizations to cyberattacks and the potential exposure of sensitive health records.",
+      "category": "Data Breaches",
+      "severity": "Critical",
+      "tags": [
+        "data-breach",
+        "healthcare",
+        "patient-data",
+        "quest-diagnostics",
+        "health-records",
+        "privacy-violation"
+      ],
+      "whyItMatters": "Healthcare data breaches are critical because they expose sensitive personal and medical information that can be used for identity theft, insurance fraud, and targeted phishing attacks against vulnerable populations. Large-scale breaches affecting millions of patients demonstrate the need for robust security controls in healthcare organizations and underscore the importance of rapid breach disclos",
+      "image": null,
+      "processedAt": "2026-12-19T11:44:03.258257+00:00"
+    },
+    {
+      "id": "art-d1e5ec93",
+      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+      "source": "Krebs on Security",
+      "publishedDate": "2026-12-16",
+      "originalUrl": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "summary": "AI-powered cyberattack tools are becoming increasingly accessible to criminals, leading to widespread data breaches and system outages across major organizations and government agencies. Rather than exploiting new zero-day vulnerabilities, attackers are using these platforms to quickly identify and target existing security weaknesses and unpatched systems. Security experts warn that organizations with poor maintenance practices and overlooked technical debt are especially vulnerable to these streamlined attack campaigns.",
+      "category": "AI Security",
+      "severity": "Critical",
+      "tags": [
+        "ai-attacks",
+        "data-breaches",
+        "technical-debt",
+        "cybercrime",
+        "zero-day-alternative",
+        "vulnerability-exploitation"
+      ],
+      "whyItMatters": "This demonstrates that the biggest cybersecurity threats often aren't sophisticated zero-days but rather organizations' failure to patch systems and address known vulnerabilities. The democratization of AI attack tools means even lower-skilled threat actors can now conduct effective large-scale intrusions, making patching and security hygiene practices literally business-critical for survival.",
+      "image": null,
+      "processedAt": "2026-12-19T11:44:06.025737+00:00"
+    },
+    {
+      "id": "art-24767465",
+      "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
+      "source": "Krebs on Security",
+      "publishedDate": "2026-12-11",
+      "originalUrl": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
+      "summary": "Cryptomus, a cryptocurrency exchange recently sanctioned by the UK for handling billions in Russian transactions, is rebranding to Enigmoss and adopting a botnet-style infrastructure. This new model allows the exchange to rapidly change its storefront and branding if its domains are seized or sanctioned, making it harder for authorities to shut down. The move represents the exchange's fifth major reincarnation and demonstrates how cybercriminal operations are evolving to evade regulatory action.",
+      "category": "Cybercrime",
+      "severity": "Critical",
+      "tags": [
+        "cryptocurrency-exchange",
+        "sanctions-evasion",
+        "botnet-infrastructure",
+        "money-laundering",
+        "russian-banks",
+        "regulatory-evasion"
+      ],
+      "whyItMatters": "This demonstrates how sanctioned financial infrastructure is becoming increasingly resilient through technical innovation, making it harder for law enforcement and regulatory bodies to disrupt illicit financial flows. The botnet-model approach represents a critical evolution in cybercriminal operational security that could be adopted by other threat actors. Understanding these evasion tactics is e",
+      "image": null,
+      "processedAt": "2026-12-19T11:44:09.460264+00:00"
+    },
+    {
+      "id": "art-3512e59d",
+      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+      "source": "Krebs on Security",
+      "publishedDate": "2026-12-09",
+      "originalUrl": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+      "summary": "Microsoft released patches for over 1,300 security vulnerabilities across Windows and related software in one of its largest Patch Tuesday updates. Additionally, the company warned of an active zero-day vulnerability in Outlook Web Access that attackers are currently exploiting to access and manipulate emails in Exchange Server systems. Organizations need to prioritize updates and monitor for suspicious email activity immediately.",
+      "category": "Zero-Day Exploits",
+      "severity": "Critical",
+      "tags": [
+        "zero-day",
+        "exchange-server",
+        "patch-tuesday",
+        "outlook-web-access",
+        "active-exploitation",
+        "microsoft-security"
+      ],
+      "whyItMatters": "Active exploitation of an unpatched vulnerability in widely-used Exchange Server software poses immediate risk to organizations' email security and data confidentiality. The massive volume of patches (1,300+) reflects systemic security issues requiring urgent deployment, and the combination of unpatched zero-days with hundreds of known vulnerabilities creates a critical window of exposure for atta",
+      "image": null,
+      "processedAt": "2026-12-19T11:44:12.366772+00:00"
+    },
+    {
+      "id": "art-261d62c9",
+      "title": "Lawmakers Probe Data Security at ID Verification Firms",
+      "source": "Krebs on Security",
+      "publishedDate": "2026-12-02",
+      "originalUrl": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "summary": "U.S. lawmakers are investigating data security practices at ID verification companies after IDScan.net suffered a major breach exposing digital scans of over 153 million driver's licenses from the U.S. and Canada. A recent study found that many ID verification vendors lack transparent policies about how they handle and store sensitive identity images, leaving these decisions to individual businesses and integrators rather than following industry standards.",
+      "category": "Data Breaches",
+      "severity": "Critical",
+      "tags": [
+        "data-breach",
+        "identity-theft",
+        "privacy",
+        "regulatory-investigation",
+        "vendor-security"
+      ],
+      "whyItMatters": "This breach affects a massive number of citizens and reveals systemic weaknesses in how identity verification firms protect sensitive biometric data. The lack of standardized security and retention policies across the industry creates widespread risk for identity theft and fraud, making this a critical issue for both individuals and organizations relying on these services.",
+      "image": null,
+      "processedAt": "2026-12-19T11:44:14.912935+00:00"
+    },
     {
       "id": "art-1cb0d771",
       "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
@@ -835,213 +1044,6 @@
       "whyItMatters": "This vulnerability poses an immediate threat to countless organizations running Oracle Database with default configurations, as attackers can gain complete system control without credentials. The 24-year window of exposure means many systems may already be compromised, making urgent patching and security audits essential for any enterprise using Oracle databases.",
       "image": null,
       "processedAt": "2026-12-17T12:42:00.682219+00:00"
-    },
-    {
-      "id": "art-6548ed90",
-      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-      "source": "The Hacker News",
-      "publishedDate": "2026-12-16",
-      "originalUrl": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-      "summary": "A critical Linux kernel vulnerability named Dirty Wrap has been discovered that allows regular users without special permissions to gain root access on affected systems. The flaw, tracked as CVE-2026-145930, exists in kTLS, the kernel component responsible for handling TLS encryption, and researchers have demonstrated it can even be used to escape Docker containers to reach the host system. This vulnerability affects multiple major Linux distributions and poses a serious risk to system security.",
-      "category": "Vulnerabilities",
-      "severity": "Critical",
-      "tags": [
-        "linux-kernel",
-        "privilege-escalation",
-        "cve-2026-145930",
-        "ktls",
-        "docker-escape",
-        "root-access"
-      ],
-      "whyItMatters": "This vulnerability is critical because any unprivileged user can exploit it to gain complete system control, and it can break container isolation—a fundamental security boundary in modern infrastructure. Organizations running affected Linux distributions must prioritize patching immediately, as this flaw undermines both local system security and containerized application isolation.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjg1boKryzGTFBrxFtWmWJQUXURxTAfUUp4HljN7haAxZTPjCSe3zfw838VMBiHH41ctENCEzGtUoU_K7BmA8pzQsVDKq4ofinxwRM_A6rdWtMSHko99kF-rOEkOhbOUPy7_uhaqe8X85CdcXZ5C5wlfZv5i1OqlwNO8hnw4333Wczo2caFQM178kErdCs/s1600/dirty-linux.jpg",
-      "processedAt": "2026-12-16T23:36:55.618053+00:00"
-    },
-    {
-      "id": "art-7f1dcb1c",
-      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-      "source": "The Hacker News",
-      "publishedDate": "2026-12-16",
-      "originalUrl": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-      "summary": "Cisco has disclosed a critical vulnerability (CVE-2026-131524) with a perfect CVSS score of 10.0 affecting its Secure Firewall ASA and FTD software. This flaw resides in the VPN web server and allows attackers without credentials to execute code as root or disable the device entirely. Attackers are already actively exploiting this vulnerability in real-world attacks, making it an urgent threat to organizations using these firewalls.",
-      "category": "Zero-Day Exploits",
-      "severity": "Critical",
-      "tags": [
-        "cisco-firewall",
-        "vpn-vulnerability",
-        "rce",
-        "active-exploitation",
-        "patch-urgent",
-        "asa-ftd"
-      ],
-      "whyItMatters": "This vulnerability is already being exploited in the wild and affects widely-deployed enterprise firewalls, putting organizations at immediate risk of network compromise and device takeover. The perfect CVSS 10.0 score and remote unauthenticated nature mean any organization using Cisco ASA or FTD without a patch is potentially vulnerable, making rapid patching a business-critical priority.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPJc81fzYeD-ugzaWDxjhbMFiuJ2wLTcL_GD7HnYWsJa_X1diFzdxM_tTQce6m9jZPBm51zZkPd7Qe4Nc0mjTaLaCZli3KiKacpwHkGIYyDeBShnReqcq_rkbanqxhBMq8Ik7uoQ2JosX9AgDAxmLLiUcIol3tR9PXtCtZRkN8KfQ8sApOQOaphqIBgek/s1600/cisco-score.jpg",
-      "processedAt": "2026-12-16T23:36:58.784235+00:00"
-    },
-    {
-      "id": "art-d78178bf",
-      "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
-      "source": "The Hacker News",
-      "publishedDate": "2026-12-16",
-      "originalUrl": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
-      "summary": "Germany's Federal Office for Information Security (BSI) has discovered that low-cost Android tablets come pre-infected with Keenadu, a backdoor malware installed directly in the device firmware and preinstalled apps. Rather than leaving devices vulnerable, the BSI is using the malware's own communication channels to send security warnings to infected users, effectively hijacking the backdoor to alert them of the compromise. This represents a creative response to a widespread supply-chain attack that affects devices at the point of manufacture.",
-      "category": "Malware",
-      "severity": "High",
-      "tags": [
-        "android-malware",
-        "backdoor",
-        "supply-chain-attack",
-        "firmware-compromise",
-        "keenadu",
-        "device-security"
-      ],
-      "whyItMatters": "This incident demonstrates a significant supply-chain vulnerability where malware is embedded in devices before they reach consumers, making traditional post-purchase defenses ineffective. The BSI's approach of leveraging the malware itself to warn users highlights how widespread and difficult some infections are to remediate. Organizations and consumers need to be cautious about budget-priced dev",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhMNIKsQhDTBTXvkjeRrwjB1ck4STFE_OFaTrIaBLU7aCP6LmUbb7F663JFcrjZQ4k8kQtqgHadsKnZHjrWo2GLeqrsRrgqanuXoFFTFSwsVEwNT7CHGoHeg6lGQbm_kxalhdK3XKZlGFtaI0S8VYPr4H_CD9el8QjfzqRZSP3fTqtMLUMNBYzQjkl_MIU/s1600/germany-malware.jpg",
-      "processedAt": "2026-12-16T23:37:02.453451+00:00"
-    },
-    {
-      "id": "art-ac091132",
-      "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-      "source": "The Hacker News",
-      "publishedDate": "2026-12-16",
-      "originalUrl": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-      "summary": "Attackers successfully infiltrated the Julia programming language's continuous integration systems and stole sensitive credentials, including 4 AWS access keys and 2 PyPI publishing tokens. The Julia team quickly responded to mitigate the access and confirmed that no malicious code was injected into released software. While users don't need to take immediate action, the incident highlights how compromised build systems can pose significant supply chain risks.",
-      "category": "Data Breaches",
-      "severity": "High",
-      "tags": [
-        "ci-cd-security",
-        "credential-theft",
-        "supply-chain-attack",
-        "aws-keys",
-        "pypi-tokens",
-        "build-system-compromise"
-      ],
-      "whyItMatters": "This breach demonstrates a critical vulnerability in software supply chains where CI/CD systems hold powerful credentials that could be weaponized to distribute malicious code to millions of users. Stolen PyPI and AWS tokens could have enabled attackers to publish compromised packages or access cloud infrastructure at scale. The incident underscores the importance of securing build pipelines and i",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiSHqJ0jdjxMRu4XuG_ZuD3aYntaHlWX1Hr1r7T2bGzP1FY4_ajG9ErsDPdKarGoz3wKTVsniEiPxJ3_CzerwtSF4lfDJrwHiTHKW_p5Pplu4O0SXn2PtBlMTXG8ThJ9QuhYXhZ3jRkPrdCm3NE2jR35EK8GSy7ka3LvGCKd2p-H2kYFhZSr994rc0k2Wg/s1600/julia.jpg",
-      "processedAt": "2026-12-16T23:37:05.631029+00:00"
-    },
-    {
-      "id": "art-bae6078e",
-      "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
-      "source": "The Hacker News",
-      "publishedDate": "2026-12-16",
-      "originalUrl": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
-      "summary": "An Iran-linked threat group has deployed a new UEFI wiper malware called RandReaper against an Israeli defense-related manufacturing company. This Rust-based tool is designed to destroy disk data and render computer systems completely non-functional. The attack highlights how adversaries are targeting critical infrastructure and defense contractors with destructive malware rather than traditional theft-focused attacks.",
-      "category": "Malware",
-      "severity": "Critical",
-      "tags": [
-        "uefi-wiper",
-        "firmware-attack",
-        "iran-linked",
-        "destructive-malware",
-        "defense-sector",
-        "rust-malware"
-      ],
-      "whyItMatters": "UEFI-level malware bypasses traditional operating system security controls and can permanently damage or destroy systems before they even boot, making it exceptionally difficult to detect and recover from. This attack on defense contractors demonstrates that nation-state actors are actively weaponizing firmware-level threats against critical infrastructure, requiring organizations to implement fir",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgE0P81S3HEtGtQqXVCMAICBPziIqUsSHpwqa1wq1KrtPu4VXdc10Iy0DYVFkPJ0uqun-Bo4XW8obvjEbE46uxcoi17mCJt-gI-GTQS-J37nQgdzTxOTLcOnEHgWHjyJxgm4sqEod3ZYrF7lf4uOrFY4ZwKHwB_v-Kl_pIA4vi0qdczrtMkgN21Wbgel8nA/s1600/randreaper.jpg",
-      "processedAt": "2026-12-16T23:37:08.762371+00:00"
-    },
-    {
-      "id": "art-1f6e71f2",
-      "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-12-16",
-      "originalUrl": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
-      "summary": "Luxury watchmaker OMEGA suffered a data breach after attackers exploited a vulnerability in a third-party component used by the company. The breach exposed personal information belonging to OMEGA customers. This incident highlights how security weaknesses in external software and services can put consumer data at risk, even at major established companies.",
-      "category": "Data Breaches",
-      "severity": "High",
-      "tags": [
-        "data-breach",
-        "third-party-vulnerability",
-        "customer-data",
-        "luxury-brand",
-        "supply-chain-security"
-      ],
-      "whyItMatters": "This breach demonstrates that even well-known, established companies are vulnerable to attacks through third-party components, a common attack vector that organizations often overlook. For customers, it underscores the importance of monitoring accounts and credit for fraudulent activity. For security professionals, it emphasizes the critical need for robust vendor management and continuous monitor",
-      "image": null,
-      "processedAt": "2026-12-16T23:37:11.579298+00:00"
-    },
-    {
-      "id": "art-5b3027a4",
-      "title": "Hostelworld data breach exposes guest bookings, contact details",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-12-16",
-      "originalUrl": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
-      "summary": "Hostelworld, a popular online booking platform, suffered a data breach where attackers exploited a vulnerability in its systems to access customer booking information and contact details. The company is currently notifying affected users about the incident. This breach highlights how vulnerabilities in widely-used travel platforms can expose sensitive personal and booking data to cybercriminals.",
-      "category": "Data Breaches",
-      "severity": "High",
-      "tags": [
-        "data-breach",
-        "vulnerability-exploitation",
-        "customer-data",
-        "booking-platform",
-        "incident-notification"
-      ],
-      "whyItMatters": "This breach demonstrates the real-world risk that vulnerabilities pose to major platforms handling sensitive customer data. Users of travel booking services should monitor their accounts for suspicious activity, and organizations must prioritize patching vulnerabilities quickly to prevent attackers from gaining unauthorized access to customer information.",
-      "image": null,
-      "processedAt": "2026-12-16T23:37:14.059567+00:00"
-    },
-    {
-      "id": "art-1f5c81b7",
-      "title": "Resy dining reservation service taken offline after security incident",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-12-16",
-      "originalUrl": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
-      "summary": "Resy, a popular restaurant reservation platform, experienced a security incident that forced its service offline for over seven hours on Wednesday. The company is currently investigating suspicious activity detected on its systems. This outage affected users' ability to book dining reservations during the incident period.",
-      "category": "Cybercrime",
-      "severity": "High",
-      "tags": [
-        "service-outage",
-        "incident-response",
-        "suspicious-activity",
-        "restaurant-platform",
-        "system-compromise"
-      ],
-      "whyItMatters": "This incident demonstrates how security breaches can disrupt critical consumer-facing services and business operations, affecting both restaurants and customers. It highlights the importance of robust incident detection and rapid response protocols for platforms handling user transactions and data. Organizations must implement strong security monitoring to minimize downtime and prevent potential d",
-      "image": null,
-      "processedAt": "2026-12-16T23:37:16.821206+00:00"
-    },
-    {
-      "id": "art-aa2e1951",
-      "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-12-16",
-      "originalUrl": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
-      "summary": "A critical vulnerability in Fortinet's FortiWeb product is being actively exploited by attackers to bypass authentication mechanisms and create unauthorized administrator accounts. Through this flaw, hackers can steal sensitive device configurations and gain unauthorized access to internal applications and networks. This attack chain poses a severe risk to organizations relying on FortiWeb for web application security.",
-      "category": "Vulnerabilities",
-      "severity": "Critical",
-      "tags": [
-        "fortinet",
-        "authentication-bypass",
-        "backdoor",
-        "web-application-firewall",
-        "privilege-escalation",
-        "exploit-active"
-      ],
-      "whyItMatters": "FortiWeb is widely deployed as a critical security gateway in enterprise environments, making this vulnerability exceptionally dangerous since attackers can establish persistent admin access to bypass security controls. Organizations using FortiWeb must patch immediately as the flaw is already being actively exploited in the wild. This type of vulnerability directly undermines the security infrast",
-      "image": null,
-      "processedAt": "2026-12-16T23:37:19.601760+00:00"
-    },
-    {
-      "id": "art-6184f7fa",
-      "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-12-16",
-      "originalUrl": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
-      "summary": "Cisco has disclosed a critical remote code execution vulnerability affecting its Secure Firewall ASA and FTD products that attackers are already actively exploiting. This flaw allows hackers to gain complete control over vulnerable firewalls, potentially compromising entire network infrastructure. Organizations using these widely-deployed Cisco firewall products need to apply security patches immediately to prevent unauthorized access.",
-      "category": "Zero-Day Exploits",
-      "severity": "Critical",
-      "tags": [
-        "cisco-firewall",
-        "remote-code-execution",
-        "active-exploitation",
-        "asa-ftd",
-        "patch-urgent",
-        "network-security"
-      ],
-      "whyItMatters": "Cisco ASA and FTD firewalls are core security infrastructure components used by thousands of organizations worldwide. Active exploitation of this vulnerability means attackers are already targeting systems, making immediate patching essential to prevent network breaches and loss of critical security controls. Delayed response could result in complete compromise of an organization's perimeter defen",
-      "image": null,
-      "processedAt": "2026-12-16T23:37:22.526896+00:00"
     }
   ]
 }
