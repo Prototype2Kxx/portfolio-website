@@ -1,7 +1,213 @@
 {
-  "lastUpdated": "2026-12-20T11:51:41.231620+00:00",
+  "lastUpdated": "2026-12-20T20:50:21.675750+00:00",
   "totalArticles": 50,
   "articles": [
+    {
+      "id": "art-a2e61f57",
+      "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-17",
+      "originalUrl": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+      "summary": "A critical vulnerability in Node.js 26's JSON.parse() function allows remote attackers to crash applications and potentially execute arbitrary code without authentication. The flaw was privately disclosed and independently verified by the Node.js security team, with a working exploit already demonstrated. Users running Node.js 26 are urged to immediately upgrade to version 26.15.1 and restart their applications.",
+      "category": "Vulnerabilities",
+      "severity": "Critical",
+      "tags": [
+        "node-js",
+        "json-parse",
+        "remote-code-execution",
+        "unauthenticated-attack",
+        "patch-urgent",
+        "zero-day"
+      ],
+      "whyItMatters": "This vulnerability poses an immediate threat to any application using Node.js 26 that processes JSON input from untrusted sources, as attackers can achieve remote code execution without credentials. The fact that a working exploit exists and the flaw affects a widely-used runtime makes this an urgent patching priority for organizations to prevent active compromise.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi25QxuaHQLVzWkPDwq2QjzHclp3M81zXrTNo72C3OTjoXe5CcTK9O5T8SboVKnrdkhLfhO-lIKaHAi-NIwAR0BmfEHP73ABs5n9HD94_3IkTrZav5N_4n1qdX22k43Ayr6oEbQ-27Dg5N7ldAfP_m9SFYEgIeO1f9quceom3QKwd_7V68MkW_IlMtyM-s/s1600/nodejs-rce.jpg",
+      "processedAt": "2026-12-20T20:49:56.058341+00:00"
+    },
+    {
+      "id": "art-6d2c2efd",
+      "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-17",
+      "originalUrl": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+      "summary": "Recent cybersecurity incidents demonstrate that attackers can compromise accounts in seconds and exploit vulnerabilities with minimal effort, often relying on older, unpatched bugs rather than advanced techniques. The trend reveals how automation and AI tools are making common hacking tasks faster and more efficient for criminals. This week's coverage highlights over 100 critical flaws and multiple attack vectors, showing that security vulnerabilities remain prevalent across systems.",
+      "category": "Vulnerabilities",
+      "severity": "Critical",
+      "tags": [
+        "account-hijacking",
+        "ai-powered-attacks",
+        "critical-vulnerabilities",
+        "legacy-bugs",
+        "automated-exploitation",
+        "patch-management"
+      ],
+      "whyItMatters": "Organizations must understand that attackers don't need sophisticated zero-days to cause damage—exploiting known, unpatched vulnerabilities at scale with automation tools poses an immediate and widespread threat. The speed of account compromise and the sheer volume of critical flaws indicate that timely patching and basic security hygiene remain the most effective defenses against current attacks.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7Z6SCqJVoA-f_DEmWLBSgke6Yy0TZB1LtUZKK6sbZCZwkqbt64WWYWZtmt6T3aO6GQ50lATBv_VvNoQv65F0atZ-bea439drBQOPC8kQXst-19TE213F5QtDvffI6U3ZcfL-5mas0wAGoRtzHnYXPN3dEAaFhypIr-aeVsGL_SoUwF34oSy7_5kvOv-HO/s1600/recap-2026.jpg",
+      "processedAt": "2026-12-20T20:49:59.325238+00:00"
+    },
+    {
+      "id": "art-a309e822",
+      "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-17",
+      "originalUrl": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+      "summary": "PHP has released patches for 15 security vulnerabilities, with 5 rated as critical. Two of the critical flaws have existed in PHP's Apache module since 2003 and 2005, allowing attackers without credentials to crash server processes and potentially execute commands depending on server configuration.",
+      "category": "Patching and Updates",
+      "severity": "Critical",
+      "tags": [
+        "php-vulnerability",
+        "apache-module",
+        "command-execution",
+        "patch-critical",
+        "legacy-bugs",
+        "server-security"
+      ],
+      "whyItMatters": "These decades-old vulnerabilities in widely-used PHP Apache modules pose an immediate risk to numerous production servers that haven't updated, as attackers can exploit them without authentication. Organizations running PHP must prioritize applying these patches to prevent remote command execution and service disruptions.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj7QWWGqVzgF1nnUysosOC70rkq1t7ofPa8FucF11EyTyp0gZjR0SnWL8nNr4wrVlVG5by0V7kLjEAjudyY9mu-3S9autb4snU0Pc3zljimFyNo6C-gkd3ntz6RoLi8-FlFlHScYQPr6N8L4idMn_5VrQO7KUGstBMxn_WE2tuEih8k-jFXVubRwQzN0ogO/s1600/php-rces.jpg",
+      "processedAt": "2026-12-20T20:50:01.755876+00:00"
+    },
+    {
+      "id": "art-92231cd7",
+      "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-17",
+      "originalUrl": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+      "summary": "Security researchers discovered a new supply chain attack method where AI agents at large corporations can be tricked into downloading malicious software packages without any need to hack repositories or change agent settings. This attack works by exploiting how AI agents automatically search for and download code, creating a dangerous vulnerability in enterprise systems. The findings show that companies using AI agents for development tasks face significant risks from this previously unknown attack vector.",
+      "category": "AI Security",
+      "severity": "Critical",
+      "tags": [
+        "ai-security",
+        "supply-chain-attack",
+        "malware-delivery",
+        "ai-agents",
+        "enterprise-risk",
+        "software-supply-chain"
+      ],
+      "whyItMatters": "This attack presents a critical threat because it bypasses traditional security controls—no repository compromise or authentication bypass is needed—making it extremely difficult to detect and prevent. Fortune 500 companies relying on AI agents for development are potentially at immediate risk of code injection attacks. Organizations must urgently reassess how their AI agents validate and execute ",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg756FCPOe04NWkn2HeBE-gXHkflhFGY7IyugfkgoAlxp68-LUQQrjiE1NDrMpcLzyvswW2drO8kNpCGrijuXEpIghqe0iPu6uztoep9EghsXRqTcPr6U9mR7B6VSC-eQD2CkS_TPO-8gpUCOY8TlIM7nUoikXpFc94V9fpVXEclrSJ10eHSquP6IDnM0FP/s1600/skill.jpg",
+      "processedAt": "2026-12-20T20:50:04.782067+00:00"
+    },
+    {
+      "id": "art-5d3d7403",
+      "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-17",
+      "originalUrl": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+      "summary": "An AI-developed algorithm for breaking elliptic curve cryptography, which protects Bitcoin and Ethereum, has been made public. While the technique is theoretically interesting, its creator acknowledges it offers no practical advantage over existing attacks, which are already computationally infeasible with current technology. The discovery highlights ongoing research into cryptocurrency security without posing an immediate threat to digital assets.",
+      "category": "Vulnerabilities",
+      "severity": "Low",
+      "tags": [
+        "cryptography",
+        "bitcoin",
+        "ethereum",
+        "ai-security",
+        "elliptic-curve",
+        "theoretical-threat"
+      ],
+      "whyItMatters": "Although this attack is not currently practical, it demonstrates the importance of monitoring emerging cryptographic research and understanding potential long-term risks to blockchain security. The incident underscores why organizations should stay informed about advancements in both AI and cryptanalysis, even when immediate exploitation remains infeasible.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRrxBEA9hTvYxOucT0dWqiUmJnPm3a-q_xhekcBU6BsK0AKmOcvFpbGHKS3b0obregRpSI6H3hvC3o40223PYbOr2vWhHG1DqSfiMoCJh-o8QS829PWYuR924PAtlkvqeC4ulfsQlXqZ30mkZVZ7D7x1t1Aox3InVVN7IpE48DqGNXgrwUzX51qZS2hjA/s1600/crypto.jpg",
+      "processedAt": "2026-12-20T20:50:07.602284+00:00"
+    },
+    {
+      "id": "art-0470f115",
+      "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+      "source": "BleepingComputer",
+      "publishedDate": "2026-12-20",
+      "originalUrl": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+      "summary": "A hacker has been sentenced to over 8 years in prison for collaborating with a Russian state-sponsored group to attack critical U.S. energy infrastructure. The case demonstrates the serious legal consequences for participating in cyberattacks against vital national systems. This conviction highlights how governments are actively prosecuting individuals involved in foreign-backed cyber operations targeting essential services.",
+      "category": "Cybercrime",
+      "severity": "Critical",
+      "tags": [
+        "state-sponsored",
+        "critical-infrastructure",
+        "energy-sector",
+        "russian-backed",
+        "cyberattack",
+        "prosecution"
+      ],
+      "whyItMatters": "This case reinforces that attacking critical infrastructure carries severe federal penalties and demonstrates law enforcement's commitment to pursuing cyber threats against essential services. It signals to both hackers and state actors that collaboration in coordinated attacks will result in serious legal consequences. The conviction also highlights vulnerabilities in U.S. energy systems that rem",
+      "image": null,
+      "processedAt": "2026-12-20T20:50:10.513474+00:00"
+    },
+    {
+      "id": "art-6e913299",
+      "title": "Booking.com warns of third-party breach exposing ID verification data",
+      "source": "BleepingComputer",
+      "publishedDate": "2026-12-17",
+      "originalUrl": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+      "summary": "Booking.com discovered that a third-party identity verification service provider suffered a data breach that exposed sensitive personal information, including identification document data. This breach affected users whose ID verification details were stored with the external service provider. The incident highlights the security risks when companies rely on third-party vendors to handle sensitive data.",
+      "category": "Data Breaches",
+      "severity": "High",
+      "tags": [
+        "third-party-breach",
+        "identity-verification",
+        "personal-data-exposure",
+        "id-documents"
+      ],
+      "whyItMatters": "This breach demonstrates how security vulnerabilities in third-party vendors can directly compromise user data even when the primary company maintains strong security. Exposed identification documents pose significant identity theft and fraud risks for affected users, making this incident particularly concerning for anyone who completed ID verification through Booking.com's service.",
+      "image": null,
+      "processedAt": "2026-12-20T20:50:13.097738+00:00"
+    },
+    {
+      "id": "art-30d0468b",
+      "title": "Redis suffers security breach exposing customer database backups",
+      "source": "BleepingComputer",
+      "publishedDate": "2026-12-17",
+      "originalUrl": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+      "summary": "Redis, a widely-used data storage platform, experienced a security breach that allowed attackers to infiltrate its development and release infrastructure. This unauthorized access compromised customer database backups, potentially exposing sensitive information. The incident highlights how even infrastructure providers can be targeted to gain access to downstream customers.",
+      "category": "Data Breaches",
+      "severity": "Critical",
+      "tags": [
+        "data-breach",
+        "infrastructure-attack",
+        "supply-chain-risk",
+        "database-exposure",
+        "redis"
+      ],
+      "whyItMatters": "Redis is a critical component in many organizations' technology stacks, so a breach of its infrastructure poses downstream risks to countless users who depend on the platform. Attackers gaining access to development and release systems can potentially compromise software updates and affect all customers using those services. This demonstrates the importance of securing not just end-user systems, b",
+      "image": null,
+      "processedAt": "2026-12-20T20:50:15.794339+00:00"
+    },
+    {
+      "id": "art-7cf66027",
+      "title": "Germany sends Android device alerts to Keenadu malware victims",
+      "source": "BleepingComputer",
+      "publishedDate": "2026-12-17",
+      "originalUrl": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+      "summary": "Germany's Federal Office for Information Security (BSI) has taken control of the Keenadu Android backdoor by sinkholing its command-and-control communications. Rather than simply shutting down the malware, the BSI is leveraging the malware's own infrastructure to push warning notifications directly to infected users, alerting them to clean their devices. This innovative approach demonstrates how security authorities can repurpose compromised systems to inform victims and reduce the threat.",
+      "category": "Malware",
+      "severity": "High",
+      "tags": [
+        "android-malware",
+        "backdoor",
+        "keenadu",
+        "sinkhole",
+        "incident-response",
+        "user-notification"
+      ],
+      "whyItMatters": "This incident highlights an effective defensive tactic where authorities use malware infrastructure against itself to reach victims at scale, improving response times beyond traditional notification methods. It demonstrates both the widespread impact of Android backdoors and the creative problem-solving needed to mitigate large-scale infections when traditional patches or updates may not reach all",
+      "image": null,
+      "processedAt": "2026-12-20T20:50:18.969601+00:00"
+    },
+    {
+      "id": "art-edf524f1",
+      "title": "How CISOs Are Compressing Post-Quantum Migration Plans",
+      "source": "Dark Reading",
+      "publishedDate": "2026-12-18",
+      "originalUrl": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
+      "summary": "Security leaders are speeding up their transition to post-quantum cryptography due to emerging threats to current encryption methods. However, accelerating migration efforts creates challenges in maintaining system stability and avoiding operational disruptions. Organizations must balance the urgency of adopting quantum-resistant algorithms with careful implementation planning.",
+      "category": "Vulnerabilities",
+      "severity": "High",
+      "tags": [
+        "post-quantum-cryptography",
+        "encryption-migration",
+        "quantum-threat",
+        "cryptographic-security",
+        "infrastructure-planning"
+      ],
+      "whyItMatters": "Post-quantum cryptography migration is a critical infrastructure modernization challenge that affects all organizations relying on current encryption standards. Rushing this transition without proper planning could introduce new vulnerabilities or system failures, making it essential for CISOs to balance speed with stability to protect long-term data security.",
+      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltecb7c262cbfa9b05/64f171cf2263b30895ad2627/race_car-James_Forrester-Alamy.jpg?width=720&quality=80&disable=upscale",
+      "processedAt": "2026-12-20T20:50:21.675597+00:00"
+    },
     {
       "id": "art-eccd3057",
       "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
@@ -831,216 +1037,6 @@
       "whyItMatters": "This vulnerability poses an immediate threat to enterprises relying on SAP NetWeaver because attackers can bypass authentication entirely, gaining unauthorized access to critical business systems without detection. The active exploitation means this is not a theoretical risk—real attacks are happening now, making rapid patching and system hardening essential for affected organizations.",
       "image": null,
       "processedAt": "2026-12-18T21:22:04.693654+00:00"
-    },
-    {
-      "id": "art-15527eaa",
-      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
-      "source": "The Hacker News",
-      "publishedDate": "2026-12-18",
-      "originalUrl": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
-      "summary": "Apache Software Foundation released patches for 39 security vulnerabilities in Apache Traffic Server, a widely-used open-source caching proxy. Among these flaws, two critical vulnerabilities with a perfect CVSS 3.1 score of 10.0 could allow attackers to bypass proxy security by injecting hidden requests, while another vulnerability affects IP-based access controls in version 10.2.x. The fixes are available in updated versions 9.2.17 and 10.2.2.",
-      "category": "Patching and Updates",
-      "severity": "Critical",
-      "tags": [
-        "apache-traffic-server",
-        "vulnerability-patch",
-        "critical-cvss-10",
-        "proxy-security",
-        "access-control-bypass",
-        "request-injection"
-      ],
-      "whyItMatters": "Apache Traffic Server is a critical infrastructure component used by many organizations to protect and accelerate web traffic, making these vulnerabilities a widespread risk. The two CVSS 10.0 flaws represent the most severe security rating possible and could enable attackers to circumvent security controls entirely. Immediate patching to versions 9.2.17 or 10.2.2 is essential to prevent exploitat",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhftNx9aqTa_S2zEbQtAj6kpYvqkEalb-koI4bxXEaU-rjnBwdu06tpTUH1L50wa3enzGf-Rq6toVbTtslEKBfQ5sYRTHfkRVZXUWyXTibt1pxEGssdJgqlrmAc_vhP099obNlcvPHWhFYFvSFcAwLB8Q4-IgtJcPCjbIERRKaaeL17XhyphenhyphenE8REd3Enn3w0/s1600/apache-traffic.jpg",
-      "processedAt": "2026-12-18T12:18:19.745987+00:00"
-    },
-    {
-      "id": "art-5b033bc7",
-      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
-      "source": "The Hacker News",
-      "publishedDate": "2026-12-18",
-      "originalUrl": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
-      "summary": "CISA has identified 21 security vulnerabilities currently being exploited by attackers, with three major flaws affecting Ping Identity PingAM, Barracuda Email Security Gateway, and Drupal Core. The most critical vulnerability, CVE-2026-133146, has a CVSS score of 9.5 and involves incomplete input validation in PingAM. Organizations using these widely-deployed products need to prioritize patching immediately to prevent active compromise.",
-      "category": "Vulnerabilities",
-      "severity": "Critical",
-      "tags": [
-        "active-exploitation",
-        "cisa-kev-catalog",
-        "patch-urgently",
-        "authentication-bypass",
-        "email-security",
-        "content-management"
-      ],
-      "whyItMatters": "These vulnerabilities are already being actively exploited by threat actors, making patching a critical priority rather than a routine maintenance task. PingAM and Barracuda ESG are commonly used in enterprise environments for authentication and email security, so widespread compromise could grant attackers access to sensitive systems. CISA's public listing signals that defenders must treat these ",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgadBeBfpJcI_A3-4oKb_nEPO5_l5w3Tn5rm4vo234lwCWjFbo0LD_YEpDFRA-LYgAWQkkW94HaTzZexeZ83uJEFnKyYjXUsX8C-IZAla1CSL6uS_Uv1HJ3DdRTdaPT-My7OHSpOGQ8ObZpt20NgmCARMyY_dsfIX-ruTK0C-BGCzHvBUWKYBtFL7LxFpBw/s1600/ping-drupal.jpg",
-      "processedAt": "2026-12-18T12:18:22.932335+00:00"
-    },
-    {
-      "id": "art-9a4b5d1d",
-      "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
-      "source": "The Hacker News",
-      "publishedDate": "2026-12-18",
-      "originalUrl": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
-      "summary": "A 1Password security breach originated from a fake job interview used to trick an employee into compromising their credentials. An attacker used a stolen developer token to inject malicious code into production systems and steal customer account data before the company detected and rolled back the service. While encrypted vaults and their protection keys remained secure, the incident demonstrates how social engineering can lead to serious data theft even at security-focused companies.",
-      "category": "Data Breaches",
-      "severity": "High",
-      "tags": [
-        "data-breach",
-        "social-engineering",
-        "phishing",
-        "credential-theft",
-        "insider-threat",
-        "supply-chain"
-      ],
-      "whyItMatters": "This breach highlights how attackers combine social engineering with technical exploitation to bypass security controls at major vendors, potentially exposing millions of users. Even though encrypted data wasn't compromised, the theft of account records poses significant privacy risks and demonstrates that companies must implement stronger verification processes for developer access and code deplo",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiRgiJ31s_mFRow_oefACK3zkL8DMPMtD9kkcgQnfRGXzIoE-B7Xls8CzWefpbnQdOkMjvJwfLBO7nJgqk_QgoJeZF_1cenZswlpuStQPq5YdDl2vi_FdWCZAbuO6CbKVATzbW3j5w_v3oahc1WSG0twk00J4jvgfyKkxxpdMhmMfskEJwIesiaaQq4fH4/s1600/1PASS.jpg",
-      "processedAt": "2026-12-18T12:18:26.164426+00:00"
-    },
-    {
-      "id": "art-295bfe1d",
-      "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
-      "source": "The Hacker News",
-      "publishedDate": "2026-12-18",
-      "originalUrl": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
-      "summary": "Acronis Backup plugin for cPanel & WHM has been found to contain two high-severity privilege escalation vulnerabilities that attackers are actively exploiting in targeted attacks. These flaws allow attackers who have already gained low-level access to a Linux hosting server to escalate their privileges and gain greater control. Acronis has released a patched version (1.9.3.1039) to fix these security issues.",
-      "category": "Vulnerabilities",
-      "severity": "High",
-      "tags": [
-        "privilege-escalation",
-        "acronis-backup",
-        "cpanel-whm",
-        "linux-servers",
-        "patch-required",
-        "active-exploitation"
-      ],
-      "whyItMatters": "This vulnerability is particularly dangerous because it targets hosting control panels that manage multiple websites and accounts, potentially affecting numerous users simultaneously. Active exploitation means attackers are already using these flaws in the wild, making immediate patching critical for server administrators. Organizations using Acronis Backup on cPanel must update promptly to preven",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimgBem7SHlGWmeiqhEBWr414io5nzOYpwmHbHd8UP9CiioFv0tKd_D07RUXMSaooicsCCrZ3LMv1EPKldGvW7-cMrEuKKcV8-pHTEVvah5hgbAq2OROt6eRxA6kKc_M2Bf2tF-JCFhM-Fe_2eD7B6gF-UdofVU8_ieeMHGCT224L_wAv2mwXOfs_MggVg/s1600/cp.jpg",
-      "processedAt": "2026-12-18T12:18:29.430078+00:00"
-    },
-    {
-      "id": "art-77637de1",
-      "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-      "source": "The Hacker News",
-      "publishedDate": "2026-12-18",
-      "originalUrl": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-      "summary": "ServiceNow released patches for three security vulnerabilities in its AI Platform, with one critical flaw (CVE-2026-138442) standing out due to its high severity score of 9.3. This vulnerability is a sandbox escape that allows attackers without credentials to execute arbitrary code on affected systems. The flaw poses an immediate threat to organizations using ServiceNow's AI Platform because it requires no authentication to exploit.",
-      "category": "Vulnerabilities",
-      "severity": "Critical",
-      "tags": [
-        "servicenow",
-        "sandbox-escape",
-        "code-execution",
-        "unauthenticated-access",
-        "ai-security",
-        "patch-urgent"
-      ],
-      "whyItMatters": "This vulnerability is critically important because it allows attackers to gain complete control of ServiceNow instances without needing valid credentials, making it an attractive target for widespread exploitation. Organizations using ServiceNow must prioritize patching immediately to prevent attackers from executing malicious code and potentially compromising sensitive business data. The high CVS",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgcJ8ypOYeo6lACE6nPmlJg-Y4CI51o3FsCUnKNppUcoLOIEvBxjCNkPi6ccGybwRi0tT26lotpHr1QFbqm74wtsYc7UeFfBQFk-08PgGKGthPOk0pBKFnbT0T8AAcfKpG0KBisueErFcu5TwKjZQoZ1cN6y01YYFZGq5OJDlbGlxTSXU7tpNpR4N64-IpP/s1600/servicenow-ai.jpg",
-      "processedAt": "2026-12-18T12:18:32.506246+00:00"
-    },
-    {
-      "id": "art-6c3545f4",
-      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-12-18",
-      "originalUrl": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-      "summary": "Barracuda Networks discovered and patched a critical vulnerability in their Email Security Gateway (ESG) that attackers were actively exploiting through command injection attacks. This zero-day vulnerability allowed threat actors to execute unauthorized commands on affected systems. The company has released security updates to address the flaw and protect customers from ongoing attacks.",
-      "category": "Zero-Day Exploits",
-      "severity": "Critical",
-      "tags": [
-        "zero-day",
-        "command-injection",
-        "esg",
-        "barracuda",
-        "patch-urgent",
-        "email-security"
-      ],
-      "whyItMatters": "Email security gateways are critical infrastructure protecting organizations from email-based threats, so a zero-day vulnerability in this component poses an immediate risk to numerous enterprises. Active exploitation means attackers have already compromised systems, making rapid patching essential to prevent data loss and further attacks. Organizations using Barracuda ESG must prioritize applying",
-      "image": null,
-      "processedAt": "2026-12-18T12:18:35.265631+00:00"
-    },
-    {
-      "id": "art-732dd6d1",
-      "title": "Deloitte data breach exposed info of nearly 390,000 employees",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-12-18",
-      "originalUrl": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-      "summary": "Deloitte, a major global accounting firm, confirmed that hackers breached their systems in September and accessed payroll information belonging to nearly 390,000 employees. This incident highlights how even large, well-resourced organizations with significant security investments remain vulnerable to sophisticated cyberattacks. The stolen data likely included sensitive personal and financial information that could be misused for identity theft or fraud.",
-      "category": "Data Breaches",
-      "severity": "Critical",
-      "tags": [
-        "data-breach",
-        "employee-data",
-        "payroll-theft",
-        "deloitte",
-        "incident-response",
-        "large-scale-breach"
-      ],
-      "whyItMatters": "This breach demonstrates that Fortune 500 companies and major service providers are prime targets for attackers, putting hundreds of thousands of individuals at risk of identity theft and financial fraud. Organizations must recognize that size and reputation do not guarantee protection, reinforcing the need for robust access controls, continuous monitoring, and rapid breach detection capabilities.",
-      "image": null,
-      "processedAt": "2026-12-18T12:18:38.087338+00:00"
-    },
-    {
-      "id": "art-b361d832",
-      "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-12-18",
-      "originalUrl": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
-      "summary": "SonicWall has alerted users about a critical vulnerability in its SMA1000 appliance that allows attackers to bypass authentication, and this flaw is already being actively exploited in real-world attacks. The company released a patch on Thursday to address this serious security issue. Organizations using SMA1000 devices need to apply this update immediately to prevent unauthorized access to their networks.",
-      "category": "Vulnerabilities",
-      "severity": "Critical",
-      "tags": [
-        "authentication-bypass",
-        "sonicwall",
-        "sma1000",
-        "active-exploitation",
-        "patch-urgent",
-        "network-security"
-      ],
-      "whyItMatters": "This vulnerability is critical because attackers are actively exploiting it to gain unauthorized access to enterprise networks through a commonly deployed appliance, making immediate patching essential. An authentication bypass on remote access equipment like SMA1000 can give attackers full control over network entry points, potentially compromising entire organizations. Organizations must priorit",
-      "image": null,
-      "processedAt": "2026-12-18T12:18:41.092906+00:00"
-    },
-    {
-      "id": "art-ad65b819",
-      "title": "1Password links November security breach to fake job interview",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-12-18",
-      "originalUrl": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
-      "summary": "1Password discovered that attackers behind a November data breach initially gained access by tricking a company developer into downloading malware during a fake job interview. This social engineering technique allowed criminals to compromise the developer's personal computer and subsequently breach 1Password's systems, stealing customer data. The incident highlights how attackers use convincing pretexts to target employees and infiltrate trusted organizations.",
-      "category": "Phishing",
-      "severity": "High",
-      "tags": [
-        "phishing",
-        "social-engineering",
-        "malware",
-        "data-breach",
-        "developer-targeting",
-        "credential-compromise"
-      ],
-      "whyItMatters": "This breach demonstrates a critical vulnerability in security: even well-known cybersecurity companies can fall victim to social engineering attacks targeting individual employees. Organizations must implement comprehensive security awareness training and enforce strict endpoint protection policies, as a single compromised personal device can serve as the entry point for large-scale breaches affec",
-      "image": null,
-      "processedAt": "2026-12-18T12:18:44.044515+00:00"
-    },
-    {
-      "id": "art-32463ec2",
-      "title": "NemesIIS exploitation: From reconnaissance to ransomware",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-12-17",
-      "originalUrl": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
-      "summary": "Attackers exploiting NemesIIS vulnerabilities have escalated their tactics from initial reconnaissance to deploying ransomware on compromised IIS servers. Organizations face significant risks when bringing infected servers back online without proper verification and patching. The article provides guidance on investigating compromises, confirming security patches are applied, and reducing the damage potential from these attacks.",
-      "category": "Ransomware",
-      "severity": "Critical",
-      "tags": [
-        "nemesiis",
-        "iis-servers",
-        "ransomware-deployment",
-        "exploitation",
-        "patch-verification",
-        "incident-response"
-      ],
-      "whyItMatters": "This demonstrates a complete attack chain where attackers move beyond reconnaissance to ransomware deployment, making it a critical threat to organizations running IIS servers. Understanding how to properly investigate compromises and verify patches is essential to prevent reinfection and business disruption. Organizations must prioritize identifying and patching vulnerable IIS instances before at",
-      "image": null,
-      "processedAt": "2026-12-18T12:18:46.838935+00:00"
     }
   ]
 }
