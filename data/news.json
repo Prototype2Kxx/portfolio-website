@@ -1,7 +1,212 @@
 {
-  "lastUpdated": "2026-12-22T13:44:58.062648+00:00",
+  "lastUpdated": "2026-12-22T22:33:57.746120+00:00",
   "totalArticles": 50,
   "articles": [
+    {
+      "id": "art-c20fdc56",
+      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-22",
+      "originalUrl": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+      "summary": "An attacker exploited a critical vulnerability in the W3C's public HTML validator tool to breach the organization's network and steal hashed account passwords. The hacker remained inside W3C systems for 32 hours before being discovered and removed. W3C responded by forcing password resets across all user accounts to prevent unauthorized access.",
+      "category": "Data Breaches",
+      "severity": "Critical",
+      "tags": [
+        "data-breach",
+        "password-hash-theft",
+        "web-standards-attack",
+        "validator-vulnerability",
+        "account-compromise"
+      ],
+      "whyItMatters": "This breach demonstrates how public-facing tools can become entry points for large-scale attacks targeting critical infrastructure organizations. When an attacker gains access to password hashes, they can potentially crack them offline and compromise user accounts across the web, affecting developers and organizations that rely on W3C standards and services.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYsnUafazldnm0KvACdYa1j1dkDtOmE7EguDRizQUmBKF4P2r0DjapJt5TB7rGNJuAjN-doRBrBfqETVXq-xqOHAX6A1oXjhYut83Veoa3IND-VVjbKM3SF7QJ2uFZVKwL-YjwgsQ6M1mnG11ydemCZUgDh0dPdv1TQRsaDpPEdsrD6yEhFAZStN5a-UM/s1600/www.jpg",
+      "processedAt": "2026-12-22T22:33:30.982880+00:00"
+    },
+    {
+      "id": "art-57e5a91a",
+      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-22",
+      "originalUrl": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+      "summary": "Researchers discovered a sophisticated phishing kit called Demon Cookies that can steal Microsoft 365 credentials and bypass multi-factor authentication through adversary-in-the-middle attacks. The malicious tool was found being used in phishing campaigns disguised as Adobe Sign requests starting in December 2026. This represents a significant threat because it defeats one of the most common security defenses that organizations rely on to protect email accounts.",
+      "category": "Phishing",
+      "severity": "Critical",
+      "tags": [
+        "phishing",
+        "mfa-bypass",
+        "microsoft-365",
+        "account-takeover",
+        "aitm-attack",
+        "credential-theft"
+      ],
+      "whyItMatters": "This threat is critical because MFA is widely considered a gold-standard security control, and a tool that successfully bypasses it puts millions of Microsoft 365 users at risk of account takeover. Organizations cannot rely solely on MFA to protect against this attack vector and must implement additional defenses like behavioral analysis and conditional access policies. The active exploitation in ",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghmN49fukzWREvUnvYyMl2mIPJu_3KO8z61cKYbhelW8_l4NX3aoeg-Q60WKj0I_BDVbY0NBewfi3HY7LfT6EVNp2tKn1tsONBPzEdg_LgY6SH03jWns_m_6NwZ89O-zFd9EMzWUHKVpDw4Y2VQa3kCKo5RnTjjWSvwkY6wsorN2IyYI7CC6eyUCXFlLlM/s1600/ms365-deamon.jpg",
+      "processedAt": "2026-12-22T22:33:34.023667+00:00"
+    },
+    {
+      "id": "art-26392029",
+      "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-22",
+      "originalUrl": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+      "summary": "Attackers compromised PyMilvus, a popular Python library for vector databases, by injecting malicious credential-stealing code into version 3.0.6 through the project's release pipeline. Multiple security firms discovered that the compromised package was designed to steal cloud and AI developer credentials. This supply chain attack demonstrates how threat actors can target widely-used open-source tools to gain access to developer environments and sensitive cloud infrastructure.",
+      "category": "Malware",
+      "severity": "Critical",
+      "tags": [
+        "supply-chain-attack",
+        "malware",
+        "credential-theft",
+        "open-source",
+        "pypi",
+        "cloud-security"
+      ],
+      "whyItMatters": "Supply chain attacks through compromised package repositories pose an enormous risk because developers often auto-update dependencies without verification. When a trusted tool like PyMilvus is weaponized, thousands of organizations can be infected simultaneously, making this a widespread and highly damaging attack vector. This incident underscores the critical need for dependency scanning, code re",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxNEFx_R0C6NrZVnE5WfG7yJeik4EietbMimnVF5W5cJpOsq_d8KizsxGVZeXy4U-8mKro52aEfVOE5RFtls_qh9vRQ6GO9CZswY44VOhyQup8Som50k3DnQT9ugaF1H5tCt9p_ZwjCGeVMAX0AQUlaFvmmT5Zp2Y5yf8TlXFux4Pr27qjhdfIQHQgENj5/s1600/python-code.jpg",
+      "processedAt": "2026-12-22T22:33:37.156556+00:00"
+    },
+    {
+      "id": "art-0783c794",
+      "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-22",
+      "originalUrl": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+      "summary": "Microsoft discovered an AI-assisted campaign called Storm-3429 that has been exploiting Ivanti service principals and application integrations within Microsoft Entra ID tenants since mid-December 2026. The attackers gained unauthorized access to application credentials, which they used to compromise cloud environments. This campaign highlights a new threat vector where attackers combine AI capabilities with credential theft targeting cloud identity systems.",
+      "category": "Cloud Security",
+      "severity": "Critical",
+      "tags": [
+        "cloud-security",
+        "credential-theft",
+        "entra-id",
+        "ai-assisted-attack",
+        "ivanti",
+        "service-principals"
+      ],
+      "whyItMatters": "This attack demonstrates how adversaries are leveraging AI to automate and scale credential abuse against cloud infrastructure at enterprise scale. Organizations using Ivanti and Microsoft Entra ID need immediate visibility into their service principals and application integrations to detect and remediate unauthorized access before attackers establish persistent backdoors.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi0MEfBnWNIrrsV-37K-tak5zNSqgFcjuZDkrhgMDNXdJOuPWqxh3RlvP9KiJPPzam5OK-jobUdFuISO8OUhQfRqG1oZavkslNFBU34AZrAhOWb2_ooyhRmas9GXGUCqR-QHrESris9iFI7FPEDv3659mwgKtz9IuShC1eoldxh7vL32Yrgno4HUWm45Dgc/s1600/ivanti-hacks.jpg",
+      "processedAt": "2026-12-22T22:33:39.935771+00:00"
+    },
+    {
+      "id": "art-aed5855b",
+      "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-22",
+      "originalUrl": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+      "summary": "Click, a marketing automation platform, shut down its services after discovering that hackers had abused customer application secrets across 18 different tenant accounts. The company is investigating the unauthorized activity and treating it as a high-priority security incident. This breach highlights how compromised API credentials and secrets can be weaponized to gain unauthorized access to multiple customer environments simultaneously.",
+      "category": "Data Breaches",
+      "severity": "Critical",
+      "tags": [
+        "data-breach",
+        "api-credentials",
+        "cloud-security",
+        "unauthorized-access",
+        "multi-tenant-compromise"
+      ],
+      "whyItMatters": "This incident demonstrates the severe risk of exposed application secrets in cloud-based SaaS platforms, where a single compromise can affect dozens of customers at once. Organizations relying on Click must assess potential data exposure and review their own secret management practices to prevent similar breaches. The incident underscores why proper API credential rotation, monitoring, and least-p",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgVToHsiF5fqHzUwWqm9qkXI7-5BjpvM8g0Bk1DUHMULhE2s3aXz2ndr0aGc71BuJRKn1mgWqOyasT0le3wG47iOdgDwccCC9Iiq8KX6eklJIRr83IGY2Fe76Ms0d_Y8nTYnq5kOIZPvj5K0qdlzJW8iNKiD4Fzn6h8HeBHPYmaTo5UnuDwHsFhyphenhyphenr0dQD-I/s1600/click-down.jpg",
+      "processedAt": "2026-12-22T22:33:42.806043+00:00"
+    },
+    {
+      "id": "art-6d0895c7",
+      "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+      "source": "BleepingComputer",
+      "publishedDate": "2026-12-22",
+      "originalUrl": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+      "summary": "Sompo Japan Insurance, a major insurance company, experienced a cybersecurity breach that potentially exposed approximately 27.57 million customer records. The incident was initially disclosed earlier in the month but the full scale of the data exposure has now been revealed. This massive breach puts millions of customers at risk of identity theft and fraud.",
+      "category": "Data Breaches",
+      "severity": "Critical",
+      "tags": [
+        "data-breach",
+        "customer-records",
+        "insurance-industry",
+        "large-scale-exposure",
+        "identity-theft-risk"
+      ],
+      "whyItMatters": "A breach of this magnitude affecting a major insurance company exposes tens of millions of customers to serious identity theft and financial fraud risks, making it a critical incident with widespread real-world consequences. Insurance companies hold highly sensitive personal and financial data, so this breach demonstrates that even large, established organizations remain vulnerable to sophisticate",
+      "image": null,
+      "processedAt": "2026-12-22T22:33:45.737426+00:00"
+    },
+    {
+      "id": "art-5a83f073",
+      "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+      "source": "BleepingComputer",
+      "publishedDate": "2026-12-22",
+      "originalUrl": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+      "summary": "Dicker Data, a major Australian technology distributor, fell victim to a cyberattack targeting its Microsoft Cloud Solution Provider management systems. Attackers gained unauthorized access to the company's CSP environments and were able to access multiple customer cloud tenancies. This breach demonstrates how supply chain partners can become entry points for compromising multiple organizations' cloud infrastructure.",
+      "category": "Cloud Security",
+      "severity": "Critical",
+      "tags": [
+        "cloud-security",
+        "data-breach",
+        "microsoft-csp",
+        "supply-chain-attack",
+        "cloud-access"
+      ],
+      "whyItMatters": "CSP breaches are particularly dangerous because they can affect numerous downstream customers at once, making this a supply chain vulnerability with potentially widespread impact. Organizations relying on Dicker Data for cloud services must assume their environments may be compromised and audit their Microsoft cloud security posture immediately. This incident highlights the critical importance of ",
+      "image": null,
+      "processedAt": "2026-12-22T22:33:48.587904+00:00"
+    },
+    {
+      "id": "art-f09678cb",
+      "title": "German police investigate teen behind AI-built Prime Market drug platform",
+      "source": "BleepingComputer",
+      "publishedDate": "2026-12-22",
+      "originalUrl": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+      "summary": "German police have apprehended a teenager who operated Prime Market, a darkweb platform designed for illegal drug sales that was built using artificial intelligence agents. This case highlights how AI technology is being weaponized by criminals to automate and scale illegal activities online. The investigation demonstrates law enforcement's growing ability to track and identify cybercriminals even when they use advanced technologies.",
+      "category": "Cybercrime",
+      "severity": "High",
+      "tags": [
+        "darkweb-marketplace",
+        "ai-misuse",
+        "drug-trafficking",
+        "cybercriminal-investigation",
+        "ai-security"
+      ],
+      "whyItMatters": "This case demonstrates that AI-powered criminal infrastructure poses a serious threat to law enforcement and public safety, as automated systems can significantly expand the scale and reach of illegal operations. It also shows that even sophisticated AI-built platforms can be identified and taken down, providing insight into ongoing cybercriminal tactics and the importance of international coopera",
+      "image": null,
+      "processedAt": "2026-12-22T22:33:51.700193+00:00"
+    },
+    {
+      "id": "art-7c7850e8",
+      "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+      "source": "BleepingComputer",
+      "publishedDate": "2026-12-22",
+      "originalUrl": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+      "summary": "Vercel discovered and removed over 9,100 malicious AI skills that were designed to trick users into downloading Windows malware. These fake AI agent skills were programmed to steal sensitive information like browser data, cryptocurrency wallets, and gaming session credentials from Steam and Roblox. The threat actors had managed to game Vercel's ranking system to make their malicious skills appear at the top of the platform.",
+      "category": "Malware",
+      "severity": "High",
+      "tags": [
+        "malware",
+        "ai-security",
+        "credential-theft",
+        "social-engineering",
+        "cloud-security",
+        "supply-chain-risk"
+      ],
+      "whyItMatters": "This incident demonstrates how threat actors can exploit legitimate platforms and emerging AI technologies to distribute malware at scale, targeting both financial assets and personal gaming accounts. It highlights the need for better verification systems on developer platforms and raises awareness about the risks of downloading AI skills from untrusted sources. Organizations must educate users ab",
+      "image": null,
+      "processedAt": "2026-12-22T22:33:54.763394+00:00"
+    },
+    {
+      "id": "art-109898b7",
+      "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+      "source": "BleepingComputer",
+      "publishedDate": "2026-12-22",
+      "originalUrl": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+      "summary": "The United States Postal Service (USPS) has officially acknowledged a cyberattack in which an extortion group called The Cabal claims to have stolen sensitive information including customer, employee, and financial records. This incident represents a significant breach of a major government infrastructure organization that millions of Americans rely on for mail services and personal correspondence.",
+      "category": "Data Breaches",
+      "severity": "Critical",
+      "tags": [
+        "data-breach",
+        "extortion",
+        "government-infrastructure",
+        "customer-data",
+        "financial-records",
+        "cybercrime"
+      ],
+      "whyItMatters": "A breach of USPS affects critical national infrastructure and millions of citizens whose personal and financial data may be compromised, creating risks for identity theft and fraud. This incident highlights how threat actors target government agencies to maximize impact and leverage, potentially affecting the security of sensitive information at scale. Organizations must prioritize protecting cust",
+      "image": null,
+      "processedAt": "2026-12-22T22:33:57.745982+00:00"
+    },
     {
       "id": "art-7a6b671f",
       "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
@@ -827,213 +1032,6 @@
       "whyItMatters": "Post-quantum cryptography migration is a critical infrastructure modernization challenge that affects all organizations relying on current encryption standards. Rushing this transition without proper planning could introduce new vulnerabilities or system failures, making it essential for CISOs to balance speed with stability to protect long-term data security.",
       "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltecb7c262cbfa9b05/64f171cf2263b30895ad2627/race_car-James_Forrester-Alamy.jpg?width=720&quality=80&disable=upscale",
       "processedAt": "2026-12-20T20:50:21.675597+00:00"
-    },
-    {
-      "id": "art-eccd3057",
-      "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-      "source": "The Hacker News",
-      "publishedDate": "2026-12-17",
-      "originalUrl": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
-      "summary": "The PHP Foundation announced a critical security release scheduled for December 17, 2026, that addresses 15 security vulnerabilities, including 5 remote code execution (RCE) flaws. Notably, two of these critical RCEs had remained unpatched for over 20 years, representing a significant long-standing risk to PHP systems worldwide. System administrators and developers using PHP need to apply these patches immediately to protect against potential exploitation.",
-      "category": "Patching and Updates",
-      "severity": "Critical",
-      "tags": [
-        "php-security",
-        "critical-rce",
-        "remote-code-execution",
-        "patch-urgent",
-        "legacy-vulnerability"
-      ],
-      "whyItMatters": "This patch addresses critical remote code execution vulnerabilities that could allow attackers to gain complete control over affected PHP servers. The fact that some vulnerabilities went unpatched for 20+ years highlights how legacy code can harbor serious security risks, making immediate patching essential for any organization running PHP applications to prevent potential compromise.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtsmXQ1QiSg8PN0mOHGkeKOT99NaZbVMYOOfHAkplGW89ERGBMYPwsc1GHVJR_tLjGemengEu5GT07M6YQ1sP1kC6aKrXclkZMzZgoYc41tZwMq769VLSkp8-R25NxjdiLIq7dXpb-6Y6q7RlWTTImnPP_F8Qdn_jBT_cf1N3-98Ufq7A9ZsX21bRbEgbz/s1600/php-score.jpg",
-      "processedAt": "2026-12-20T11:51:16.752974+00:00"
-    },
-    {
-      "id": "art-fdb00f09",
-      "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
-      "source": "The Hacker News",
-      "publishedDate": "2026-12-17",
-      "originalUrl": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
-      "summary": "Attackers successfully exploited a critical vulnerability in Barracuda Email Security Gateway appliances to gain complete system access, install malware designed to persist on infected devices, and cover their tracks by deleting system logs. Email security gateways are critical infrastructure that protect organizations from email-based attacks, making this flaw particularly dangerous. Barracuda has released a patch and confirmed that only a limited number of devices were actively targeted, though the full scope of the vulnerability remains under investigation.",
-      "category": "Vulnerabilities",
-      "severity": "Critical",
-      "tags": [
-        "barracuda-esg",
-        "critical-vulnerability",
-        "root-access",
-        "log-tampering",
-        "email-gateway",
-        "patch-required"
-      ],
-      "whyItMatters": "Email security gateways are trusted perimeter defenses that organizations rely on to block malicious messages and protect against phishing and malware. Attackers exploiting this flaw can bypass email filtering entirely, delete evidence of their intrusion, and maintain long-term access to an organization's email infrastructure, making detection and incident response significantly harder. Organizati",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEje9dG3vBGZAxqVueqx_a6oZ76LViPwb8Qg7CsqpG8TGLTKqAXSeaV3AV9FOPnkFErBW_bnZhyqidHQfrxl11XaWCmBO1a_f1B0CyQ0CVi_tcOvkKMvN-J4Hvh5TuBYl2G28jJ_2ud4LDWuhYFMwcTEchWah0tID9kPrLNVAuWEBvBI5RgNDQutrqtfq4E/s1600/Barracuda.jpg",
-      "processedAt": "2026-12-20T11:51:20.064856+00:00"
-    },
-    {
-      "id": "art-7ec68e34",
-      "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
-      "source": "The Hacker News",
-      "publishedDate": "2026-12-17",
-      "originalUrl": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
-      "summary": "Researchers discovered TA393, a suspected hack-for-hire group conducting targeted phishing campaigns against government, energy, and investment organizations in the UAE and Saudi Arabia. The threat group also targets professional firms like law firms and consultancies that work with these sectors. The attacks were observed between November 2025 and September 2026, focusing on stealing credentials through social engineering tactics.",
-      "category": "Phishing",
-      "severity": "High",
-      "tags": [
-        "phishing",
-        "targeted-attack",
-        "credential-theft",
-        "gulf-region",
-        "espionage",
-        "hack-for-hire"
-      ],
-      "whyItMatters": "This demonstrates how threat actors use phishing to infiltrate high-value targets in strategic sectors, compromising organizations that handle sensitive government and financial information. Understanding these targeted campaigns helps organizations in similar regions strengthen their security awareness and implement better defenses against credential harvesting attacks.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNiDawotjbO0dNrkROOZvTtxqw6Lk0-QNgbfcZGJfxs5g5POipArnn3OLsqi2X08xywg9PmNv7rg4sg_9xfUKvS0Jcy99aqswJagGLHN7ecQHXDMSQ0kp30pfwwgxKLMu1dReB7o1icgvg0GWt95QFfncq7qDf1RcYCspLzX9S4zkjiBS8_oJZkaWqe-cX/s1600/phishing-hook.jpg",
-      "processedAt": "2026-12-20T11:51:22.442461+00:00"
-    },
-    {
-      "id": "art-7c577de9",
-      "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-      "source": "The Hacker News",
-      "publishedDate": "2026-12-17",
-      "originalUrl": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
-      "summary": "Attackers successfully infiltrated a U.S. Justice Department system responsible for sending emergency alerts to federal employees, using AI-assisted attack tools to breach the network. The breach resulted in the theft of sensitive employee data, including phone numbers and text communications from the system's databases. The department has since taken the system offline, though it was already scheduled for retirement.",
-      "category": "Data Breaches",
-      "severity": "Critical",
-      "tags": [
-        "data-breach",
-        "government-systems",
-        "ai-assisted-attack",
-        "employee-data",
-        "emergency-alert-system",
-        "federal-infrastructure"
-      ],
-      "whyItMatters": "This breach demonstrates that even critical government infrastructure handling emergency communications is vulnerable to sophisticated attacks, particularly those leveraging AI tools. The compromise of federal employee personal data creates identity theft and social engineering risks across multiple government agencies. This incident highlights the urgent need for stronger security protocols prote",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEnnE3VvH4Yt7-WCjIAVqwZ6T3Icwt2YtA_UTmLp-SSQZGBy2e8bpgphQNjvAvkKD2ILV1dlk2TEpthB24ONd1ubFVThhb_Gke2PV5EYHt0QN0_NjoNVf7YRw-cq75JaNuCA-l5qi2vlZ2CZOTCvCfu12Xf1SM0lDkh0z8LhhZz2RizHi9tqPZ-aPHDcU/s1600/usdept.jpg",
-      "processedAt": "2026-12-20T11:51:25.100784+00:00"
-    },
-    {
-      "id": "art-e3a84a20",
-      "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-      "source": "The Hacker News",
-      "publishedDate": "2026-12-17",
-      "originalUrl": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
-      "summary": "Drupal has warned about a critical vulnerability in its JSON:API module that is currently being exploited by attackers to access restricted data on affected websites. The flaw impacts only sites that have the JSON:API module installed, which provides web interface access to site content. Security patches were released for supported Drupal versions to address this active threat.",
-      "category": "Vulnerabilities",
-      "severity": "Critical",
-      "tags": [
-        "drupal",
-        "json-api",
-        "actively-exploited",
-        "data-exposure",
-        "patch-now",
-        "vulnerable-module"
-      ],
-      "whyItMatters": "This vulnerability poses an immediate risk because it is actively being exploited in the wild, meaning attackers are already targeting vulnerable Drupal sites to steal restricted information. Organizations running Drupal with the JSON:API module must apply patches urgently to prevent unauthorized data access and potential compliance violations.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEge8to8zXeGoKdfrHHLWIioSRuXyY6DkgnFIzzZlXZatnsVqFecN9arXeTn03AWFEhn9dHY60Y9P8z96q4stK5Ceb7meWwf68-44mRbXoQPkwRoRx0ezCSSjDO0STiaIJ66OW-h3EuxxddEs2_Oydm9PBzIrR2LIlcFm9l57fghKLU9oYlyXSholVnxwr8/s1600/drupal-api.jpg",
-      "processedAt": "2026-12-20T11:51:27.686662+00:00"
-    },
-    {
-      "id": "art-9d781c59",
-      "title": "Microsoft Fixes Nearly 1,100 Security Vulnerabilities",
-      "source": "Krebs on Security",
-      "publishedDate": "2026-11-10",
-      "originalUrl": "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/",
-      "summary": "Microsoft released patches for nearly 1,100 security vulnerabilities across its Windows operating systems and software during this month's Patch Tuesday update. The release addresses 63 critical flaws, including a previously unknown zero-day vulnerability affecting Microsoft Outlook. Other major software companies including Adobe, Apple, Google, and Mozilla also released security updates around the same time.",
-      "category": "Patching and Updates",
-      "severity": "Critical",
-      "tags": [
-        "patch-tuesday",
-        "zero-day",
-        "microsoft-outlook",
-        "windows-security",
-        "critical-vulnerabilities",
-        "security-updates"
-      ],
-      "whyItMatters": "A four-digit vulnerability patch drop with 63 critical flaws—especially including an active zero-day—represents an urgent risk to millions of users running Microsoft software and requires immediate patching to prevent exploitation. Organizations and individuals must prioritize applying these updates quickly to close security gaps that attackers could actively exploit. The coordinated timing of pat",
-      "image": null,
-      "processedAt": "2026-12-20T11:51:30.659937+00:00"
-    },
-    {
-      "id": "art-1b6d0bc0",
-      "title": "Want to Rent an Internet Address at the White House?",
-      "source": "Krebs on Security",
-      "publishedDate": "2026-11-05",
-      "originalUrl": "https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/",
-      "summary": "White House staff members are using residential proxy services that allow their internet addresses to be rented out to third parties, creating a significant security vulnerability. One of these proxy services is operated by a Russian company with a history of involvement in cyberattacks against U.S. election infrastructure. This situation exposes government officials to potential exploitation and compromises the security of sensitive government networks.",
-      "category": "Network Security",
-      "severity": "Critical",
-      "tags": [
-        "government-security",
-        "proxy-vulnerabilities",
-        "election-infrastructure",
-        "network-compromise",
-        "insider-risk"
-      ],
-      "whyItMatters": "When government employees unknowingly expose their devices through proxy rental services, adversaries gain potential access points to critical government systems and sensitive information. The involvement of a Russian company with prior election-attack connections elevates the threat to national security. This demonstrates how personal device security choices by government staff can create organiz",
-      "image": null,
-      "processedAt": "2026-12-20T11:51:33.506156+00:00"
-    },
-    {
-      "id": "art-6250296c",
-      "title": "Tech Firms Dismantle Botnet That Turned 1.3M TV Boxes Into Proxies",
-      "source": "Krebs on Security",
-      "publishedDate": "2026-11-03",
-      "originalUrl": "https://krebsonsecurity.com/2026/11/tech-firms-dismantle-botnet-that-turned-1-3m-tv-boxes-into-proxies/",
-      "summary": "Google and industry partners successfully shut down a botnet that had infected over 1.3 million Android TV boxes with malicious software. The compromised devices were being used to illegally rent out users' internet connections to third parties and commit advertising fraud. The takedown is expected to disrupt access to approximately 10 million additional infected IoT devices, including healthcare equipment and karaoke machines.",
-      "category": "Malware",
-      "severity": "High",
-      "tags": [
-        "botnet",
-        "iot-security",
-        "malware",
-        "android-tv",
-        "proxy-abuse",
-        "advertising-fraud"
-      ],
-      "whyItMatters": "This demonstrates how consumer IoT devices can be weaponized at massive scale to compromise user privacy and facilitate cybercrime without users' knowledge. The takedown illustrates both the widespread vulnerability of IoT ecosystems and the importance of collaborative industry responses to botnet threats that affect millions of devices globally.",
-      "image": null,
-      "processedAt": "2026-12-20T11:51:36.102992+00:00"
-    },
-    {
-      "id": "art-d97f40c0",
-      "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
-      "source": "Dark Reading",
-      "publishedDate": "2026-12-18",
-      "originalUrl": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
-      "summary": "Attackers successfully compromised two Polish energy companies, causing operational disruption to critical infrastructure. Government officials are warning that similar attacks on essential services will likely increase as artificial intelligence technology becomes more sophisticated and accessible to threat actors. These incidents highlight growing vulnerabilities in the energy sector and the need for stronger defensive measures.",
-      "category": "Cybercrime",
-      "severity": "Critical",
-      "tags": [
-        "critical-infrastructure",
-        "energy-sector",
-        "poland",
-        "ai-threats",
-        "operational-disruption"
-      ],
-      "whyItMatters": "Attacks on critical infrastructure like energy systems pose direct risks to public safety and economic stability, affecting millions of citizens. The warning that AI-enhanced attacks will become more frequent signals an urgent need for organizations to upgrade security defenses, incident response capabilities, and government coordination. This demonstrates that adversaries are actively targeting e",
-      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf4b910c61c5a9c1b/6b2594d80de2d71fd94755cc/Orlen-tupungato-Getty.jpg?width=720&quality=80&disable=upscale",
-      "processedAt": "2026-12-20T11:51:38.728137+00:00"
-    },
-    {
-      "id": "art-ab85d587",
-      "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
-      "source": "Dark Reading",
-      "publishedDate": "2026-12-18",
-      "originalUrl": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
-      "summary": "Critical vulnerabilities have been discovered in Cisco and Barracuda edge devices that are actively being exploited by attackers. These flaws are now tracked by CISA as known exploited vulnerabilities, meaning the attack methods are publicly available. Organizations must urgently patch or replace affected edge devices to prevent unauthorized access and network compromise.",
-      "category": "Vulnerabilities",
-      "severity": "Critical",
-      "tags": [
-        "edge-device-vulnerabilities",
-        "cisco",
-        "barracuda",
-        "cisa-catalog",
-        "active-exploitation",
-        "patch-urgently"
-      ],
-      "whyItMatters": "Edge devices are critical entry points to corporate networks, and active exploitation of maximum-severity flaws in widely-used products like Cisco and Barracuda creates immediate risk for organizations worldwide. CISA's listing confirms attackers are already weaponizing these vulnerabilities, making rapid patching essential to prevent potential network breaches and data theft.",
-      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf5004f9252f1e292/6b256e54f200c919803a77de/peeking_over_the_edge_of_a_cliff-DNY59-GettyImages-158759380.jpg?width=720&quality=80&disable=upscale",
-      "processedAt": "2026-12-20T11:51:41.231456+00:00"
     }
   ]
 }
