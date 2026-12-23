@@ -1,7 +1,212 @@
 {
-  "lastUpdated": "2026-12-22T22:33:57.746120+00:00",
+  "lastUpdated": "2026-12-23T13:26:15.879108+00:00",
   "totalArticles": 50,
   "articles": [
+    {
+      "id": "art-2c6b5b3e",
+      "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-23",
+      "originalUrl": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+      "summary": "A security flaw in DNSSEC validation affected three major DNS resolvers—BIND, Knot Resolver, and PowerDNS Recursor—allowing attackers to trick them into returning forged DNS answers that appeared legitimate. By using their own DNSSEC-signed domain, attackers could serve fake addresses for nonexistent domain names without needing to intercept network traffic. This vulnerability undermines the trust and authentication that DNSSEC was designed to provide.",
+      "category": "Vulnerabilities",
+      "severity": "Critical",
+      "tags": [
+        "dnssec",
+        "dns-resolver",
+        "authentication-bypass",
+        "network-security",
+        "critical-infrastructure"
+      ],
+      "whyItMatters": "DNS resolvers are fundamental internet infrastructure that billions of users rely on daily; a flaw that allows forged authenticated answers can enable large-scale phishing, malware distribution, and man-in-the-middle attacks while evading security checks. This vulnerability affects multiple widely-deployed resolver implementations, making it a widespread threat requiring immediate patching across ",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgKSCynIuNbXm-43phJhhIp1x-kJKrVoGSNt_cBiygzxv_7lkYzNb973NSjSIv6HBkVp0A03EjYpmtiGQmeyyBoMALYS4nttM1XGqFHudwQACBZfXQEfxN9AIrVfCT5Wv5h-Y8Oa1p4vgDsK8Ee8The2CFaTg97P98VB3xEAxUMPKGmoDyDgAzNbJolW2I/s1600/dnssec.jpg",
+      "processedAt": "2026-12-23T13:25:50.069848+00:00"
+    },
+    {
+      "id": "art-20c23b76",
+      "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-23",
+      "originalUrl": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+      "summary": "The Linux kernel project released 548 security vulnerabilities in a single day, significantly exceeding the number of flaws discovered in the previous two weeks. Among these is a 14-year-old vulnerability in the TUN network driver that could allow unprivileged local users to access sensitive kernel memory under specific conditions. Fortunately, patches for these vulnerabilities are already available in the latest stable kernel releases.",
+      "category": "Patching and Updates",
+      "severity": "High",
+      "tags": [
+        "linux-kernel",
+        "memory-disclosure",
+        "local-privilege-escalation",
+        "cve-disclosure",
+        "patch-available",
+        "tun-driver"
+      ],
+      "whyItMatters": "This mass vulnerability disclosure highlights the importance of staying current with kernel updates, especially for systems that allow local user namespace creation. The existence of a 14-year-old unpatched flaw demonstrates how legacy vulnerabilities can persist undetected, making regular security patching a critical operational necessity for system administrators.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjGvqn6S_IkpV5t-PU3-D4jnqFEr7rWpPTO4Mv-cmlQikqf6Gq2AMEZ1LMuwTBL4dhHlC7bU_I77tG0eBl-NeBdDFmtSgOdvcz8l0_2QKmSOiAFtSkrU3g9DWOWCeZITVbbTkiltmd8Do2nkZiUVel1Jw9F7a7hDc6nOoQixPDYaWp98LdP63euPhNNhVo/s1600/linux-kernel.jpg",
+      "processedAt": "2026-12-23T13:25:52.586194+00:00"
+    },
+    {
+      "id": "art-932e399b",
+      "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-23",
+      "originalUrl": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+      "summary": "Redis discovered that stolen credentials from a breach of its development systems were actively used by attackers to gain unauthorized access to its infrastructure. The company has since restricted the compromised access and continues to monitor for further attempts to exploit the exposed credentials. So far, Redis reports that no additional customers have been affected by this incident.",
+      "category": "Data Breaches",
+      "severity": "High",
+      "tags": [
+        "data-breach",
+        "credential-theft",
+        "unauthorized-access",
+        "incident-response",
+        "development-systems"
+      ],
+      "whyItMatters": "This breach demonstrates how stolen credentials can be weaponized for real-world unauthorized access, putting both the company and its customers at risk. Organizations relying on Redis need to monitor for potential downstream impacts, and the incident highlights the importance of securing development environments as heavily as production systems. The ongoing exploitation attempts indicate attacker",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhwu9JBtJ4Zy24fZbnYtgzJjOPoUXvEjB72KAFKGaYOm2EtXFyxYXH2QJ39-_4wSjsFICl7NrRAJz0oXR8qBYc233EeXTOZmXL_lSxMEEl45LBqfCMMgcjXtX49OpUekrjff-_CNsD7Zq9gGhU2GdszlCVwSWYr-OwXlE9vRYDxRtBDU-P1mUsWbnLPpOQ/s1600/redis-hack.jpg",
+      "processedAt": "2026-12-23T13:25:55.379028+00:00"
+    },
+    {
+      "id": "art-bb83226a",
+      "title": "Why Helpdesk Verification Has to Work Both Ways",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-23",
+      "originalUrl": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
+      "summary": "The article examines how attackers impersonate IT helpdesk staff through messaging platforms like Microsoft Teams to trick employees into granting remote access to their devices. By exploiting urgency and routine-sounding requests, attackers bypass employee defenses through social engineering rather than technical vulnerabilities. The piece emphasizes that organizations need bidirectional verification—employees must confirm IT requests through independent channels, not just accept that IT can verify their identity.",
+      "category": "Security Awareness",
+      "severity": "High",
+      "tags": [
+        "social-engineering",
+        "phishing",
+        "helpdesk-impersonation",
+        "remote-access",
+        "teams-security",
+        "identity-verification"
+      ],
+      "whyItMatters": "Helpdesk impersonation is a highly effective attack vector because it exploits trust and urgency, making it dangerous to even security-conscious employees. Establishing bidirectional verification processes—where employees independently validate IT requests—is a practical control that significantly reduces successful social engineering attacks. Organizations that fail to implement these safeguards ",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEilWZ4CEAbwqWIDP9-nDiH-Bf7uYMVEDbdOIpWHH1GfcC6VasTpMEPuhhynQDUnYhr143eBoAVOx1fLm1ihUieqkQn8uycULOcIyDWNIcTSubJmuF05iiDadtn-uK7Ys7-syOD-eNxMUqPEAx6d9iPK1skxl70X6Ly5cei09Af_Fh2wXWzJP-RZakpPZcs/s1600/spe.jpg",
+      "processedAt": "2026-12-23T13:25:58.715429+00:00"
+    },
+    {
+      "id": "art-c1d32a81",
+      "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-23",
+      "originalUrl": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+      "summary": "Multiple news websites across the Middle East, Africa, and South America were compromised to distribute malicious exploit chains called Coruna and DarkSword. These attacks targeted popular news sites like Khaleej Times to steal sensitive user data including iPhone passwords, messages, and cryptocurrency wallet information. This incident highlights how trusted news platforms can be weaponized to compromise large audiences of unsuspecting visitors.",
+      "category": "Malware",
+      "severity": "Critical",
+      "tags": [
+        "exploit-chain",
+        "malware-distribution",
+        "credential-theft",
+        "mobile-targeting",
+        "supply-chain-attack",
+        "darksword"
+      ],
+      "whyItMatters": "This attack is critical because it exploits user trust in legitimate news websites to distribute sophisticated malware that steals authentication credentials and financial assets. The targeting of multiple high-traffic news sites across continents demonstrates a coordinated, large-scale campaign with significant potential to compromise millions of users' personal and financial data.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtjMgB804LMD9LuSIROkCFxhZGRnpEpfcoT_hcxV4OxoHV3TS3-VT3tzOBpNFTLuXN3Ae9eSnoBsf9FZinijGidlQIr7SvsdO8gGtXW2dZy-Id5pLRfzvODnt-jiRjFMuusfPQUR4fG_ey_H2jdGA2U3ueYpZWqbEhy6J79QMXSsFzTpsvRpJ4c5HcsCpr/s1600/news-iphone.jpg",
+      "processedAt": "2026-12-23T13:26:01.631366+00:00"
+    },
+    {
+      "id": "art-e26a328f",
+      "title": "Financial services giant Voya discloses data breach affecting advisors",
+      "source": "BleepingComputer",
+      "publishedDate": "2026-12-23",
+      "originalUrl": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+      "summary": "Voya Financial, a major American financial services company, suffered a data breach when attackers gained unauthorized access to its online portals and compromised personal information belonging to thousands of financial advisors. The breach exposed sensitive data that could be used for identity theft or further targeted attacks against the affected advisors and their clients.",
+      "category": "Data Breaches",
+      "severity": "High",
+      "tags": [
+        "data-breach",
+        "financial-services",
+        "credential-compromise",
+        "advisor-targeting",
+        "personal-information"
+      ],
+      "whyItMatters": "This breach demonstrates how attackers target trusted intermediaries in the financial sector to access sensitive advisor and client information, potentially enabling fraud or social engineering attacks. Organizations handling financial data must implement robust access controls and monitoring to detect unauthorized portal access before large-scale data theft occurs.",
+      "image": null,
+      "processedAt": "2026-12-23T13:26:04.193082+00:00"
+    },
+    {
+      "id": "art-8e89c2d0",
+      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+      "source": "BleepingComputer",
+      "publishedDate": "2026-12-23",
+      "originalUrl": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+      "summary": "ServiceNow has alerted its customers about a critical zero-day vulnerability discovered in its AI Platform that attackers are actively exploiting. This flaw poses an immediate threat to organizations using ServiceNow's services and requires urgent patching to prevent unauthorized access or data compromise. The vulnerability highlights the growing security risks associated with AI-powered enterprise platforms.",
+      "category": "Zero-Day Exploits",
+      "severity": "Critical",
+      "tags": [
+        "zero-day",
+        "servicenow",
+        "ai-security",
+        "critical-vulnerability",
+        "patch-urgent",
+        "active-exploitation"
+      ],
+      "whyItMatters": "Zero-day vulnerabilities being actively exploited in the wild represent the most urgent cybersecurity threats because attackers have an advantage before patches are available. Organizations relying on ServiceNow's AI Platform need to prioritize immediate patching to prevent potential breaches, data theft, or system compromise. This incident underscores the importance of monitoring vendor security ",
+      "image": null,
+      "processedAt": "2026-12-23T13:26:07.141639+00:00"
+    },
+    {
+      "id": "art-57be7a4f",
+      "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+      "source": "BleepingComputer",
+      "publishedDate": "2026-12-23",
+      "originalUrl": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+      "summary": "A person with dual Israeli-Russian citizenship admitted guilt to money laundering after stealing approximately $3 million during the August 2022 Nomad Bridge hack, which was one of the largest cryptocurrency thefts in decentralized finance history. The case highlights how criminals attempt to hide stolen digital assets through laundering schemes. This conviction demonstrates law enforcement's ability to track and prosecute individuals involved in major crypto heists.",
+      "category": "Cybercrime",
+      "severity": "High",
+      "tags": [
+        "cryptocurrency-theft",
+        "money-laundering",
+        "defi-hack",
+        "nomad-bridge",
+        "crypto-crime"
+      ],
+      "whyItMatters": "This prosecution shows that perpetrators of large-scale cryptocurrency heists can be identified, tracked, and held accountable despite attempts to launder stolen funds. It reinforces that DeFi platforms remain attractive targets for cybercriminals and demonstrates the importance of blockchain forensics and international law enforcement coordination in combating crypto-related crimes.",
+      "image": null,
+      "processedAt": "2026-12-23T13:26:10.086469+00:00"
+    },
+    {
+      "id": "art-acb03e6f",
+      "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+      "source": "Krebs on Security",
+      "publishedDate": "2026-12-21",
+      "originalUrl": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+      "summary": "Two French nationals have been indicted by the U.S. Department of Justice for their alleged involvement with ShinyHunters, a cybercriminal group known for stealing data and conducting extortion schemes. The group's suspected leader is facing murder-for-hire charges in the Netherlands for allegedly plotting to assassinate one of the French suspects and a Google security researcher. This case demonstrates how cybercriminals are escalating beyond digital crimes to physical violence when threatened.",
+      "category": "Cybercrime",
+      "severity": "Critical",
+      "tags": [
+        "data-theft",
+        "extortion",
+        "cybercriminal-organization",
+        "murder-for-hire",
+        "international-law-enforcement",
+        "shinyhunters"
+      ],
+      "whyItMatters": "This case highlights the severe real-world consequences of cybercriminal activity and shows that law enforcement agencies are actively pursuing and prosecuting members of notorious hacking groups across international borders. The escalation to murder-for-hire demonstrates that cybercriminals pose not just digital threats but potential physical dangers, making this relevant to security professional",
+      "image": null,
+      "processedAt": "2026-12-23T13:26:13.122861+00:00"
+    },
+    {
+      "id": "art-e1d07438",
+      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+      "source": "Krebs on Security",
+      "publishedDate": "2026-12-16",
+      "originalUrl": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "summary": "AI-powered cyberattack tools are becoming increasingly accessible to criminals, leading to a surge in data breaches and outages across businesses and government agencies. Rather than exploiting new zero-day vulnerabilities, attackers are using these platforms to quickly identify and exploit existing security weaknesses and neglected technical debt. This trend highlights how organizations' failure to maintain proper security hygiene creates opportunities for rapid, large-scale attacks.",
+      "category": "AI Security",
+      "severity": "Critical",
+      "tags": [
+        "ai-powered-attacks",
+        "data-breaches",
+        "technical-debt",
+        "security-gaps",
+        "automation"
+      ],
+      "whyItMatters": "This demonstrates that the biggest cybersecurity risk for most organizations isn't cutting-edge attack methods, but rather unpatched systems and ignored security vulnerabilities that AI tools can now rapidly exploit at scale. Organizations must prioritize fixing known weaknesses and reducing technical debt, as modern attack automation makes neglected security measures an increasingly attractive an",
+      "image": null,
+      "processedAt": "2026-12-23T13:26:15.878972+00:00"
+    },
     {
       "id": "art-c20fdc56",
       "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
@@ -826,212 +1031,6 @@
       "whyItMatters": "This breach demonstrates that major organizations handling sensitive employee data face serious risks from cyber attackers, potentially affecting hundreds of thousands of individuals. The exposure of payroll information increases the risk of identity theft and financial fraud for affected employees. Organizations must recognize that scale and reputation do not guarantee security and must continuou",
       "image": null,
       "processedAt": "2026-12-21T14:42:42.637471+00:00"
-    },
-    {
-      "id": "art-a2e61f57",
-      "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
-      "source": "The Hacker News",
-      "publishedDate": "2026-12-17",
-      "originalUrl": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
-      "summary": "A critical vulnerability in Node.js 26's JSON.parse() function allows remote attackers to crash applications and potentially execute arbitrary code without authentication. The flaw was privately disclosed and independently verified by the Node.js security team, with a working exploit already demonstrated. Users running Node.js 26 are urged to immediately upgrade to version 26.15.1 and restart their applications.",
-      "category": "Vulnerabilities",
-      "severity": "Critical",
-      "tags": [
-        "node-js",
-        "json-parse",
-        "remote-code-execution",
-        "unauthenticated-attack",
-        "patch-urgent",
-        "zero-day"
-      ],
-      "whyItMatters": "This vulnerability poses an immediate threat to any application using Node.js 26 that processes JSON input from untrusted sources, as attackers can achieve remote code execution without credentials. The fact that a working exploit exists and the flaw affects a widely-used runtime makes this an urgent patching priority for organizations to prevent active compromise.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi25QxuaHQLVzWkPDwq2QjzHclp3M81zXrTNo72C3OTjoXe5CcTK9O5T8SboVKnrdkhLfhO-lIKaHAi-NIwAR0BmfEHP73ABs5n9HD94_3IkTrZav5N_4n1qdX22k43Ayr6oEbQ-27Dg5N7ldAfP_m9SFYEgIeO1f9quceom3QKwd_7V68MkW_IlMtyM-s/s1600/nodejs-rce.jpg",
-      "processedAt": "2026-12-20T20:49:56.058341+00:00"
-    },
-    {
-      "id": "art-6d2c2efd",
-      "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
-      "source": "The Hacker News",
-      "publishedDate": "2026-12-17",
-      "originalUrl": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
-      "summary": "Recent cybersecurity incidents demonstrate that attackers can compromise accounts in seconds and exploit vulnerabilities with minimal effort, often relying on older, unpatched bugs rather than advanced techniques. The trend reveals how automation and AI tools are making common hacking tasks faster and more efficient for criminals. This week's coverage highlights over 100 critical flaws and multiple attack vectors, showing that security vulnerabilities remain prevalent across systems.",
-      "category": "Vulnerabilities",
-      "severity": "Critical",
-      "tags": [
-        "account-hijacking",
-        "ai-powered-attacks",
-        "critical-vulnerabilities",
-        "legacy-bugs",
-        "automated-exploitation",
-        "patch-management"
-      ],
-      "whyItMatters": "Organizations must understand that attackers don't need sophisticated zero-days to cause damage—exploiting known, unpatched vulnerabilities at scale with automation tools poses an immediate and widespread threat. The speed of account compromise and the sheer volume of critical flaws indicate that timely patching and basic security hygiene remain the most effective defenses against current attacks.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7Z6SCqJVoA-f_DEmWLBSgke6Yy0TZB1LtUZKK6sbZCZwkqbt64WWYWZtmt6T3aO6GQ50lATBv_VvNoQv65F0atZ-bea439drBQOPC8kQXst-19TE213F5QtDvffI6U3ZcfL-5mas0wAGoRtzHnYXPN3dEAaFhypIr-aeVsGL_SoUwF34oSy7_5kvOv-HO/s1600/recap-2026.jpg",
-      "processedAt": "2026-12-20T20:49:59.325238+00:00"
-    },
-    {
-      "id": "art-a309e822",
-      "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
-      "source": "The Hacker News",
-      "publishedDate": "2026-12-17",
-      "originalUrl": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
-      "summary": "PHP has released patches for 15 security vulnerabilities, with 5 rated as critical. Two of the critical flaws have existed in PHP's Apache module since 2003 and 2005, allowing attackers without credentials to crash server processes and potentially execute commands depending on server configuration.",
-      "category": "Patching and Updates",
-      "severity": "Critical",
-      "tags": [
-        "php-vulnerability",
-        "apache-module",
-        "command-execution",
-        "patch-critical",
-        "legacy-bugs",
-        "server-security"
-      ],
-      "whyItMatters": "These decades-old vulnerabilities in widely-used PHP Apache modules pose an immediate risk to numerous production servers that haven't updated, as attackers can exploit them without authentication. Organizations running PHP must prioritize applying these patches to prevent remote command execution and service disruptions.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj7QWWGqVzgF1nnUysosOC70rkq1t7ofPa8FucF11EyTyp0gZjR0SnWL8nNr4wrVlVG5by0V7kLjEAjudyY9mu-3S9autb4snU0Pc3zljimFyNo6C-gkd3ntz6RoLi8-FlFlHScYQPr6N8L4idMn_5VrQO7KUGstBMxn_WE2tuEih8k-jFXVubRwQzN0ogO/s1600/php-rces.jpg",
-      "processedAt": "2026-12-20T20:50:01.755876+00:00"
-    },
-    {
-      "id": "art-92231cd7",
-      "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
-      "source": "The Hacker News",
-      "publishedDate": "2026-12-17",
-      "originalUrl": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
-      "summary": "Security researchers discovered a new supply chain attack method where AI agents at large corporations can be tricked into downloading malicious software packages without any need to hack repositories or change agent settings. This attack works by exploiting how AI agents automatically search for and download code, creating a dangerous vulnerability in enterprise systems. The findings show that companies using AI agents for development tasks face significant risks from this previously unknown attack vector.",
-      "category": "AI Security",
-      "severity": "Critical",
-      "tags": [
-        "ai-security",
-        "supply-chain-attack",
-        "malware-delivery",
-        "ai-agents",
-        "enterprise-risk",
-        "software-supply-chain"
-      ],
-      "whyItMatters": "This attack presents a critical threat because it bypasses traditional security controls—no repository compromise or authentication bypass is needed—making it extremely difficult to detect and prevent. Fortune 500 companies relying on AI agents for development are potentially at immediate risk of code injection attacks. Organizations must urgently reassess how their AI agents validate and execute ",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg756FCPOe04NWkn2HeBE-gXHkflhFGY7IyugfkgoAlxp68-LUQQrjiE1NDrMpcLzyvswW2drO8kNpCGrijuXEpIghqe0iPu6uztoep9EghsXRqTcPr6U9mR7B6VSC-eQD2CkS_TPO-8gpUCOY8TlIM7nUoikXpFc94V9fpVXEclrSJ10eHSquP6IDnM0FP/s1600/skill.jpg",
-      "processedAt": "2026-12-20T20:50:04.782067+00:00"
-    },
-    {
-      "id": "art-5d3d7403",
-      "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
-      "source": "The Hacker News",
-      "publishedDate": "2026-12-17",
-      "originalUrl": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
-      "summary": "An AI-developed algorithm for breaking elliptic curve cryptography, which protects Bitcoin and Ethereum, has been made public. While the technique is theoretically interesting, its creator acknowledges it offers no practical advantage over existing attacks, which are already computationally infeasible with current technology. The discovery highlights ongoing research into cryptocurrency security without posing an immediate threat to digital assets.",
-      "category": "Vulnerabilities",
-      "severity": "Low",
-      "tags": [
-        "cryptography",
-        "bitcoin",
-        "ethereum",
-        "ai-security",
-        "elliptic-curve",
-        "theoretical-threat"
-      ],
-      "whyItMatters": "Although this attack is not currently practical, it demonstrates the importance of monitoring emerging cryptographic research and understanding potential long-term risks to blockchain security. The incident underscores why organizations should stay informed about advancements in both AI and cryptanalysis, even when immediate exploitation remains infeasible.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRrxBEA9hTvYxOucT0dWqiUmJnPm3a-q_xhekcBU6BsK0AKmOcvFpbGHKS3b0obregRpSI6H3hvC3o40223PYbOr2vWhHG1DqSfiMoCJh-o8QS829PWYuR924PAtlkvqeC4ulfsQlXqZ30mkZVZ7D7x1t1Aox3InVVN7IpE48DqGNXgrwUzX51qZS2hjA/s1600/crypto.jpg",
-      "processedAt": "2026-12-20T20:50:07.602284+00:00"
-    },
-    {
-      "id": "art-0470f115",
-      "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-12-20",
-      "originalUrl": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
-      "summary": "A hacker has been sentenced to over 8 years in prison for collaborating with a Russian state-sponsored group to attack critical U.S. energy infrastructure. The case demonstrates the serious legal consequences for participating in cyberattacks against vital national systems. This conviction highlights how governments are actively prosecuting individuals involved in foreign-backed cyber operations targeting essential services.",
-      "category": "Cybercrime",
-      "severity": "Critical",
-      "tags": [
-        "state-sponsored",
-        "critical-infrastructure",
-        "energy-sector",
-        "russian-backed",
-        "cyberattack",
-        "prosecution"
-      ],
-      "whyItMatters": "This case reinforces that attacking critical infrastructure carries severe federal penalties and demonstrates law enforcement's commitment to pursuing cyber threats against essential services. It signals to both hackers and state actors that collaboration in coordinated attacks will result in serious legal consequences. The conviction also highlights vulnerabilities in U.S. energy systems that rem",
-      "image": null,
-      "processedAt": "2026-12-20T20:50:10.513474+00:00"
-    },
-    {
-      "id": "art-6e913299",
-      "title": "Booking.com warns of third-party breach exposing ID verification data",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-12-17",
-      "originalUrl": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
-      "summary": "Booking.com discovered that a third-party identity verification service provider suffered a data breach that exposed sensitive personal information, including identification document data. This breach affected users whose ID verification details were stored with the external service provider. The incident highlights the security risks when companies rely on third-party vendors to handle sensitive data.",
-      "category": "Data Breaches",
-      "severity": "High",
-      "tags": [
-        "third-party-breach",
-        "identity-verification",
-        "personal-data-exposure",
-        "id-documents"
-      ],
-      "whyItMatters": "This breach demonstrates how security vulnerabilities in third-party vendors can directly compromise user data even when the primary company maintains strong security. Exposed identification documents pose significant identity theft and fraud risks for affected users, making this incident particularly concerning for anyone who completed ID verification through Booking.com's service.",
-      "image": null,
-      "processedAt": "2026-12-20T20:50:13.097738+00:00"
-    },
-    {
-      "id": "art-30d0468b",
-      "title": "Redis suffers security breach exposing customer database backups",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-12-17",
-      "originalUrl": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
-      "summary": "Redis, a widely-used data storage platform, experienced a security breach that allowed attackers to infiltrate its development and release infrastructure. This unauthorized access compromised customer database backups, potentially exposing sensitive information. The incident highlights how even infrastructure providers can be targeted to gain access to downstream customers.",
-      "category": "Data Breaches",
-      "severity": "Critical",
-      "tags": [
-        "data-breach",
-        "infrastructure-attack",
-        "supply-chain-risk",
-        "database-exposure",
-        "redis"
-      ],
-      "whyItMatters": "Redis is a critical component in many organizations' technology stacks, so a breach of its infrastructure poses downstream risks to countless users who depend on the platform. Attackers gaining access to development and release systems can potentially compromise software updates and affect all customers using those services. This demonstrates the importance of securing not just end-user systems, b",
-      "image": null,
-      "processedAt": "2026-12-20T20:50:15.794339+00:00"
-    },
-    {
-      "id": "art-7cf66027",
-      "title": "Germany sends Android device alerts to Keenadu malware victims",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-12-17",
-      "originalUrl": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
-      "summary": "Germany's Federal Office for Information Security (BSI) has taken control of the Keenadu Android backdoor by sinkholing its command-and-control communications. Rather than simply shutting down the malware, the BSI is leveraging the malware's own infrastructure to push warning notifications directly to infected users, alerting them to clean their devices. This innovative approach demonstrates how security authorities can repurpose compromised systems to inform victims and reduce the threat.",
-      "category": "Malware",
-      "severity": "High",
-      "tags": [
-        "android-malware",
-        "backdoor",
-        "keenadu",
-        "sinkhole",
-        "incident-response",
-        "user-notification"
-      ],
-      "whyItMatters": "This incident highlights an effective defensive tactic where authorities use malware infrastructure against itself to reach victims at scale, improving response times beyond traditional notification methods. It demonstrates both the widespread impact of Android backdoors and the creative problem-solving needed to mitigate large-scale infections when traditional patches or updates may not reach all",
-      "image": null,
-      "processedAt": "2026-12-20T20:50:18.969601+00:00"
-    },
-    {
-      "id": "art-edf524f1",
-      "title": "How CISOs Are Compressing Post-Quantum Migration Plans",
-      "source": "Dark Reading",
-      "publishedDate": "2026-12-18",
-      "originalUrl": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
-      "summary": "Security leaders are speeding up their transition to post-quantum cryptography due to emerging threats to current encryption methods. However, accelerating migration efforts creates challenges in maintaining system stability and avoiding operational disruptions. Organizations must balance the urgency of adopting quantum-resistant algorithms with careful implementation planning.",
-      "category": "Vulnerabilities",
-      "severity": "High",
-      "tags": [
-        "post-quantum-cryptography",
-        "encryption-migration",
-        "quantum-threat",
-        "cryptographic-security",
-        "infrastructure-planning"
-      ],
-      "whyItMatters": "Post-quantum cryptography migration is a critical infrastructure modernization challenge that affects all organizations relying on current encryption standards. Rushing this transition without proper planning could introduce new vulnerabilities or system failures, making it essential for CISOs to balance speed with stability to protect long-term data security.",
-      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltecb7c262cbfa9b05/64f171cf2263b30895ad2627/race_car-James_Forrester-Alamy.jpg?width=720&quality=80&disable=upscale",
-      "processedAt": "2026-12-20T20:50:21.675597+00:00"
     }
   ]
 }
