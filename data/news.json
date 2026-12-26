@@ -1,7 +1,212 @@
 {
-  "lastUpdated": "2026-12-26T12:42:45.055982+00:00",
+  "lastUpdated": "2026-12-26T21:08:55.711401+00:00",
   "totalArticles": 50,
   "articles": [
+    {
+      "id": "art-31a2995c",
+      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-23",
+      "originalUrl": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+      "summary": "Anthropic released an updated version of its OSS Scanner tool, which automatically identifies vulnerabilities in open-source software. Since launching in October 2026, the scanner has reported over 85,000 vulnerabilities, with maintainers successfully patching more than 21,000 of them in an average of 6.6 days. This demonstrates how AI-powered security tools can help the open-source community identify and fix security flaws at scale.",
+      "category": "Vulnerabilities",
+      "severity": "Medium",
+      "tags": [
+        "open-source-security",
+        "vulnerability-scanning",
+        "ai-security",
+        "patching",
+        "vulnerability-disclosure"
+      ],
+      "whyItMatters": "Open-source software powers much of the internet's infrastructure, so identifying and fixing vulnerabilities quickly reduces risk across countless applications and organizations. This tool demonstrates the practical value of using AI to automate vulnerability discovery, enabling maintainers to address security issues faster than traditional methods. The 6.6-day median patch time shows that proacti",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjuZv_Vw8WsU21XLRTAXnt8GLdDb3j9ln9Qs5GCPPuLR2wQWbeRxhoyMh9rBhqYz65Md_gPVHucgVeeCgk-zmyV2f3aWXd6cd2XbALPIe5xa-CTbdMsBfVwjAebkU_x4l451Xwm03CeONGPzUY24OkNqdkDg2zpxyCLm-6e-v1h_NC9WdolKsmvAiDN3l-A/s1600/oss-scanner.jpg",
+      "processedAt": "2026-12-26T21:08:32.481757+00:00"
+    },
+    {
+      "id": "art-3e3e4a25",
+      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-23",
+      "originalUrl": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+      "summary": "A malware called WA Sync is targeting small and medium-sized businesses in Southeast Asia by stealing WhatsApp Web sessions, browser cookies, and saved passwords. Attackers use this access to hijack corporate WhatsApp accounts and send fraudulent invoices to customers, while also stealing email, cloud storage, and banking credentials. This operation demonstrates how a single compromised device can be weaponized to compromise multiple business accounts and financial systems.",
+      "category": "Malware",
+      "severity": "Critical",
+      "tags": [
+        "whatsapp-theft",
+        "account-takeover",
+        "credential-stealing",
+        "smb-targeting",
+        "southeast-asia",
+        "business-fraud"
+      ],
+      "whyItMatters": "This attack directly threatens business operations by compromising trusted communication channels and financial systems, making it difficult for customers to distinguish legitimate from fraudulent communications. Organizations need immediate awareness that session hijacking and credential theft can lead to cascade compromises across email, cloud, and banking platforms. The focus on SMBs in specifi",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEitUHAP-RV31klMw9DjbaH9o8qwzd8zfbJe6uiwAxebyeSGdstCfu4cfsuBoLiWqt-LtoHGlgeeeop_kT3W2Zk8iZoTbOXEijTKFAOixA6Hak6KXTTacaGXqHMcMGZCAuTqXk3R8p-jJZLUjVCzSOPYUPiK0CeQo7FbMqB2SYs1PJlngTKsTk2pEpGqICE/s1600/whatup.jpg",
+      "processedAt": "2026-12-26T21:08:35.406226+00:00"
+    },
+    {
+      "id": "art-5ca1fcf6",
+      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-23",
+      "originalUrl": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+      "summary": "MongoDB Ops Manager contains a critical vulnerability (CVE-2026-155101) that allows attackers without credentials to reset passwords for any user account, including the highest-privileged Global Owner account. The flaw affects systems configured with the default setting that permits new user self-registration. This means attackers can potentially gain complete administrative control over MongoDB management consoles without needing legitimate access.",
+      "category": "Vulnerabilities",
+      "severity": "Critical",
+      "tags": [
+        "mongodb",
+        "authentication-bypass",
+        "privilege-escalation",
+        "ops-manager",
+        "password-reset",
+        "cve-2026-155101"
+      ],
+      "whyItMatters": "This vulnerability is critical because it allows complete compromise of MongoDB infrastructure management with zero authentication barriers, potentially affecting thousands of organizations relying on MongoDB Ops Manager. Attackers can immediately escalate to the highest privilege level and control all database operations, making this an urgent patching priority for any organization using the affe",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDAp3AjT6ltxu-JJd8fd0IeufuUEvDNng8oMM14ZygGock-WHHopgyFB_YQww1C_8wKDfr1XGsF6dqTWbplTSus_Cf2QzFegwAF7M5s6NddyuvSmig8M7jXZOuzJ9AslnqJRbkIzqoLD-RBAXCInUSh4250_A5PdU12LxgaRksieFkLUSDBsSSfS6snTU/s1600/mongodb.jpg",
+      "processedAt": "2026-12-26T21:08:37.803588+00:00"
+    },
+    {
+      "id": "art-4829a7bb",
+      "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-23",
+      "originalUrl": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+      "summary": "Grafana Labs released a security patch for a critical vulnerability in its monitoring software that could allow attackers to crash servers and execute arbitrary code. The flaw is particularly dangerous because it can be exploited by any user with Viewer permissions or even unauthenticated visitors, requiring minimal access to trigger the attack. Organizations using Grafana need to apply the patch immediately to prevent potential system compromise.",
+      "category": "Vulnerabilities",
+      "severity": "Critical",
+      "tags": [
+        "grafana",
+        "sql-injection",
+        "arbitrary-code-execution",
+        "patch-critical",
+        "authentication-bypass"
+      ],
+      "whyItMatters": "This vulnerability is critical because it bypasses normal access controls—attackers with minimal privileges or no authentication can compromise an entire Grafana instance. Many organizations rely on Grafana for infrastructure monitoring, so successful exploitation could lead to widespread system disruption and unauthorized access to sensitive monitoring data across enterprise environments.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgEO8WRdCTZoeeenkxoAL7mi1mp_PdB4O58c0nYj-mCTm8omixTOP1rGVo_ttvQ_Fd_djlc-OowxNIu5uhRS20xHE52M_Gvf1iPmj83EOmg-8HyZhyMtqk9E0Mz_V7BLbqWTQ3j67q2TcRE6gGZ6yM3UWvzkoBD8imhgFnrijyJoEXFyH0N5QoldPArb_k/s1600/grafana.jpg",
+      "processedAt": "2026-12-26T21:08:40.226719+00:00"
+    },
+    {
+      "id": "art-6bdb11ab",
+      "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-23",
+      "originalUrl": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+      "summary": "A Russian-language attacker used an AI-powered penetration testing tool to break into five gaming and software download websites, replacing legitimate files with malware that gives remote access to infected computers. This supply chain attack targeted popular download sites like Vimm's Lair, MyRealGames, and Ziperto, putting users who downloaded software from these platforms at risk. The incident demonstrates how attackers are leveraging AI tools to automate and scale their hacking campaigns.",
+      "category": "Malware",
+      "severity": "Critical",
+      "tags": [
+        "supply-chain-attack",
+        "malware-distribution",
+        "ai-exploitation",
+        "remote-access-trojan",
+        "gaming-sites",
+        "software-compromise"
+      ],
+      "whyItMatters": "This attack is critical because it compromises trusted download sources that millions of users rely on, making it difficult for victims to identify compromised software before infection. The use of AI-powered penetration testing tools shows how attackers are automating breach attempts at scale, making defenses harder to maintain. Users who downloaded files from these sites face immediate risk of s",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDiZsi-6HASuhGFt5o8BnlcRpMvfdrK6PAMpHXtPIne4u4J8WcWL_LpT9OtywMPqYwCd1vQEzxsr9bxJLBNbRhFct_UWmaFiBJCflqLheNLK2fqMROoHXpEZ4h_I7ejHZSaJ7mGCJ8LCSGRfWWmNpwTtHmz8RsTB8mrTn3KS4rSgTeng5bxkNA54paWj7O/s1600/zips.jpg",
+      "processedAt": "2026-12-26T21:08:43.257265+00:00"
+    },
+    {
+      "id": "art-75913b5d",
+      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "source": "BleepingComputer",
+      "publishedDate": "2026-12-26",
+      "originalUrl": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+      "summary": "Orlando Health, a major Florida healthcare system, experienced significant operational disruptions caused by an ARTEX AI-powered cyberattack that forced the organization to shut down critical IT systems. This incident highlights the emerging threat of sophisticated AI-driven attacks targeting essential healthcare infrastructure. The attack demonstrates how healthcare organizations remain prime targets for cybercriminals seeking to cause maximum disruption.",
+      "category": "AI Security",
+      "severity": "Critical",
+      "tags": [
+        "ai-powered-attack",
+        "healthcare-breach",
+        "ransomware",
+        "critical-infrastructure",
+        "artex",
+        "system-outage"
+      ],
+      "whyItMatters": "This attack demonstrates the real-world threat of AI-enhanced cyberattacks against critical infrastructure, particularly healthcare systems where downtime directly impacts patient care and safety. Healthcare organizations must urgently reassess their defenses against sophisticated AI-powered threats and implement advanced detection systems to identify and respond to such attacks faster.",
+      "image": null,
+      "processedAt": "2026-12-26T21:08:45.563205+00:00"
+    },
+    {
+      "id": "art-23e25566",
+      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+      "source": "BleepingComputer",
+      "publishedDate": "2026-12-26",
+      "originalUrl": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+      "summary": "Coinbase, a major cryptocurrency exchange, was exploited by attackers on Christmas Day who took advantage of a platform vulnerability to steal over $80 million in corporate cryptocurrency funds. The incident highlights how even large, well-known financial platforms can be targeted by sophisticated threat actors seeking to access high-value assets. This breach demonstrates the importance of robust security measures and rapid vulnerability patching in the cryptocurrency and financial technology sectors.",
+      "category": "Vulnerabilities",
+      "severity": "Critical",
+      "tags": [
+        "cryptocurrency",
+        "exploit",
+        "vulnerability",
+        "financial-breach",
+        "platform-security",
+        "large-scale-theft"
+      ],
+      "whyItMatters": "This incident demonstrates that vulnerabilities in major financial platforms can lead to massive financial losses and underscores the critical need for continuous security monitoring and rapid patching cycles in cryptocurrency exchanges. It serves as a stark reminder that even established, regulated platforms require robust vulnerability management and incident response capabilities to protect use",
+      "image": null,
+      "processedAt": "2026-12-26T21:08:48.175349+00:00"
+    },
+    {
+      "id": "art-679c1c2e",
+      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+      "source": "BleepingComputer",
+      "publishedDate": "2026-12-26",
+      "originalUrl": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+      "summary": "Kali Linux has released version 2026.4, the final update of the year, which brings five new penetration testing tools and upgrades to the GNOME 51 desktop environment. The release includes multiple security patches and enhancements to Kali NetHunter for smartwatch compatibility. This update provides security professionals with improved capabilities for authorized testing and vulnerability assessment.",
+      "category": "Patching and Updates",
+      "severity": "Low",
+      "tags": [
+        "kali-linux",
+        "security-tools",
+        "penetration-testing",
+        "system-update",
+        "gnome-51"
+      ],
+      "whyItMatters": "Kali Linux is a primary tool for authorized security testing and vulnerability research, so regular updates with new tools and security patches help cybersecurity professionals stay current with evolving threats and testing methodologies. The addition of new hacking tools and improved smartwatch support expands the platform's versatility for conducting comprehensive security assessments in diverse",
+      "image": null,
+      "processedAt": "2026-12-26T21:08:50.405474+00:00"
+    },
+    {
+      "id": "art-798cb9f3",
+      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+      "source": "BleepingComputer",
+      "publishedDate": "2026-12-23",
+      "originalUrl": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+      "summary": "Casio experienced a significant data breach through its third-party service provider Yotpo, compromising personal information of approximately 1.35 million customers. The breach highlights the risks associated with relying on external vendors for business operations, as security vulnerabilities in partner systems can directly expose customer data. This incident demonstrates that companies are only as secure as their weakest third-party connections.",
+      "category": "Data Breaches",
+      "severity": "High",
+      "tags": [
+        "data-breach",
+        "third-party-risk",
+        "customer-data",
+        "vendor-security",
+        "1-35-million-records"
+      ],
+      "whyItMatters": "Third-party breaches like this demonstrate that organizations must implement strict vendor security assessments and monitoring, as external partners often have direct access to sensitive customer data. For individuals affected, this breach emphasizes the importance of monitoring accounts and credit for unauthorized activity, while businesses must recognize that supply chain security is a critical ",
+      "image": null,
+      "processedAt": "2026-12-26T21:08:53.026056+00:00"
+    },
+    {
+      "id": "art-b8c48e44",
+      "title": "Australian agencies pause online services over holidays to thwart hackers",
+      "source": "BleepingComputer",
+      "publishedDate": "2026-12-23",
+      "originalUrl": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+      "summary": "Australian federal agencies are shutting down certain online services during the Christmas and New Year holiday period as a defensive cybersecurity measure. This strategy reduces the attack surface and limits potential exposure when staff levels are reduced and response capabilities are diminished. By taking systems offline proactively, agencies aim to prevent hackers from exploiting the holiday downtime when monitoring and incident response teams may be understaffed.",
+      "category": "Network Security",
+      "severity": "Medium",
+      "tags": [
+        "holiday-security",
+        "defensive-strategy",
+        "government-services",
+        "incident-prevention",
+        "cyber-resilience"
+      ],
+      "whyItMatters": "This demonstrates a practical risk management approach that organizations should consider—attackers often target periods of reduced staffing and attention to maximize impact. By understanding how critical infrastructure providers balance availability with security during vulnerable periods, cybersecurity professionals can apply similar defensive strategies to their own operations.",
+      "image": null,
+      "processedAt": "2026-12-26T21:08:55.711263+00:00"
+    },
     {
       "id": "art-87b57e10",
       "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
@@ -826,213 +1031,6 @@
       "whyItMatters": "This case highlights a critical vulnerability in victim behavior: desperate organizations paying for fake recovery services, and demonstrates that criminals can exploit the ransomware crisis by impersonating legitimate security firms. It underscores the importance of verifying credentials and understanding that legitimate decryption often requires paying attackers directly—a reality that bad actor",
       "image": null,
       "processedAt": "2026-12-24T22:16:50.742962+00:00"
-    },
-    {
-      "id": "art-763443e4",
-      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-      "source": "The Hacker News",
-      "publishedDate": "2026-12-24",
-      "originalUrl": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
-      "summary": "Researchers at JFrog discovered a coordinated campaign using over 40 Hugging Face repositories to test and develop attacks against AI infrastructure. The malicious repositories contained dangerous payloads like poisoned pickle files, compromised model files, and malformed SafeTensors objects designed to probe AI systems for weaknesses. This reveals how attackers are actively experimenting with methods to compromise AI model platforms and their underlying infrastructure.",
-      "category": "AI Security",
-      "severity": "High",
-      "tags": [
-        "ai-security",
-        "hugging-face",
-        "malicious-models",
-        "infrastructure-attack",
-        "threat-research",
-        "attack-testing"
-      ],
-      "whyItMatters": "This campaign demonstrates that attackers are systematically developing and testing attack vectors specifically targeting AI platforms, which could lead to compromised models being distributed to organizations worldwide. As AI adoption accelerates, poisoned model repositories pose a significant supply-chain risk that affects any developer or company using Hugging Face or similar platforms. Underst",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgf3vssbBX93M_FaTd-YThGeLxMkWKkykTg22m0Km31x26Sa13DPsc9kFyfjnJCyUXXUHyg5ifloutC3BeHZLe0wzezxh_vA48Mgg4mfaYgy_VOK_0IM_ses76_wc2fCnZ816z3n4Z_Emw_K09wIRoPtZFnqxwcgEQOfbXY0kjnzX0JxloX9j9cDjIZCetW/s1600/hug-ai.jpg",
-      "processedAt": "2026-12-24T13:32:40.888536+00:00"
-    },
-    {
-      "id": "art-c39d4c2b",
-      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-      "source": "The Hacker News",
-      "publishedDate": "2026-12-24",
-      "originalUrl": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
-      "summary": "Trellix HX appliances are under active attack due to multiple critical vulnerabilities, with at least one flaw allowing attackers to bypass authentication and access protected data. European cybersecurity agencies have issued warnings about these exploits, indicating that threat actors are already weaponizing these security flaws in real-world attacks.",
-      "category": "Vulnerabilities",
-      "severity": "Critical",
-      "tags": [
-        "trellix-hx",
-        "authentication-bypass",
-        "active-exploitation",
-        "critical-vulnerabilities",
-        "patch-urgent"
-      ],
-      "whyItMatters": "Organizations using Trellix HX appliances face immediate risk from active exploitation of these flaws, making urgent patching essential to prevent unauthorized access and data compromise. The involvement of European agencies signals coordinated threat activity, suggesting this is a widespread campaign affecting multiple victims.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYVVMKV3BW5gdqSApL-NrHTGZ2vYMWhWORGAk02NGkVl5Ia8HYcDY5jA-AbCh5kAwd2mJ8tm1U9bUZW25L1OF7p9cNf-lQH4uoGnUJ3AJvM4PvSfHDfEEQjH-Gr58KEWP5OSgWyHcNZL8iYryieXb_jfc0ziqGX_mjleL-geco5YXZuc0FC3HekgaNSjxK/s1600/trellix.jpg",
-      "processedAt": "2026-12-24T13:32:43.264545+00:00"
-    },
-    {
-      "id": "art-fa4a7693",
-      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
-      "source": "The Hacker News",
-      "publishedDate": "2026-12-24",
-      "originalUrl": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
-      "summary": "Microsoft has identified an unpatched vulnerability in Windows 11 and Windows Server that weakens SMB signing, a security feature designed to protect file-sharing communications. Attackers who intercept sessions using AES-GMAC encryption can forge traffic and manipulate files without needing valid server credentials, putting any user's data at risk.",
-      "category": "Vulnerabilities",
-      "severity": "Critical",
-      "tags": [
-        "smb-vulnerability",
-        "windows-11",
-        "unpatched-flaw",
-        "file-sharing-security",
-        "aes-gmac"
-      ],
-      "whyItMatters": "This vulnerability directly threatens the integrity of file transfers across Windows networks, allowing unauthorized file manipulation without authentication. Organizations relying on SMB signing for secure internal communications face immediate risk and should prepare mitigation strategies while awaiting an official patch.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjixtVS-S8PMc0nVQ04Htqshse1AlakB-hd0dax2NEHLVX5CsB-_l0Be57NO_PdTdC12VvJym4NyjjNBAkoJjUHI-2nmewYOOVKDwi7s2RLDRQeeTgeonzbR3HEZKEXHM2Xu6yQgxRGh7J_OtR2GdCG8GCIud-3nnX1zas4sYtiCeuqwCDnUwZ4er4obSk/s1600/windows-smb.jpg",
-      "processedAt": "2026-12-24T13:32:45.597848+00:00"
-    },
-    {
-      "id": "art-d72f9f20",
-      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-      "source": "The Hacker News",
-      "publishedDate": "2026-12-24",
-      "originalUrl": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-      "summary": "CISA added four critical vulnerabilities to its Known Exploited Vulnerabilities catalog, including two zero-day flaws in Quantum CatDV Server that allow attackers to bypass authentication and gain unauthorized admin access. The CVE-2026-156441 vulnerability has a severe CVSS score of 9.1 and enables attackers to execute critical functions without proper credentials. These vulnerabilities are already being actively exploited in the wild, posing an immediate risk to organizations using the affected software.",
-      "category": "Zero-Day Exploits",
-      "severity": "Critical",
-      "tags": [
-        "zero-day",
-        "quantum-catdv",
-        "authentication-bypass",
-        "active-exploitation",
-        "admin-access",
-        "cisa-kev"
-      ],
-      "whyItMatters": "Active exploitation of these zero-days means attackers are already compromising systems in real-time, making immediate patching essential for any organization running affected software. The ability to create admin accounts and write files gives attackers complete control over vulnerable systems, potentially leading to data theft, malware deployment, or complete system compromise. Organizations nee",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiccndprJOyMDa3BrHE-Cs9_U9-k6j-BcCb8noZVao6gX0kzdOhBfi4TFTQYALxXlmSY9UxH5-QM1jvuPyQGWsYhi9pHJcrWRbXKRrI3F-facr8NsEbAwkvBj_Mhke88I11NOXjsZ5VI3u3LhntpLiuD-GSvvmG3AcKoTP9ZoSErIR6zWaEJKqG26KF3BRo/s1600/dv.jpg",
-      "processedAt": "2026-12-24T13:32:48.499823+00:00"
-    },
-    {
-      "id": "art-fb3d816a",
-      "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
-      "source": "The Hacker News",
-      "publishedDate": "2026-12-23",
-      "originalUrl": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
-      "summary": "An attacker regained access to Scylla Cloud using stolen credentials that ScyllaDB had already removed from their Jenkins build server. Despite the credentials being deleted from Jenkins, the services that originally issued them continued to accept them, allowing the attacker to re-enter the system. This incident demonstrates a critical gap in credential management and access control across connected systems.",
-      "category": "Cloud Security",
-      "severity": "Critical",
-      "tags": [
-        "credential-compromise",
-        "cloud-security",
-        "access-control",
-        "incident-response",
-        "jenkins-security",
-        "privilege-escalation"
-      ],
-      "whyItMatters": "This incident reveals a dangerous practice where deleting credentials from one system doesn't revoke them across all dependent services, creating persistent backdoors for attackers. Organizations must implement centralized credential management and ensure that credential revocation is applied universally across all integrated systems. This case emphasizes that partial security measures can leave s",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9BYLKcoVpejTNfxdyqTT0AvgH-HdJC_5lS5ovRqLran5O-mUfHlcgdN47BL6fZ1wAGQKzg8ldHT2nmlQqpOQqlTxGGV4_PSlNa3At9Yhya2ZAQXUmF32snkseGbI02pJaA8z_3m7tVHbbkqnBy7QEUz3y6Nv8SX6omlPekafj8LdKeCuoV7fvOY-3Pps/s1600/scylladb.jpg",
-      "processedAt": "2026-12-24T13:32:51.310085+00:00"
-    },
-    {
-      "id": "art-725ea100",
-      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-12-24",
-      "originalUrl": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-      "summary": "PaperCut, a major printing software provider, has discovered that attackers are exploiting multiple vulnerabilities in their NG and MF server products through AI-assisted techniques. These attacks target internet-facing servers and chain together several security flaws to gain unauthorized access. The company is warning users about these zero-day vulnerabilities that are actively being exploited in the wild.",
-      "category": "Zero-Day Exploits",
-      "severity": "Critical",
-      "tags": [
-        "papercut",
-        "zero-day",
-        "ai-assisted-attacks",
-        "server-vulnerability",
-        "exploit-chain",
-        "patch-urgent"
-      ],
-      "whyItMatters": "This threat is critical because attackers are actively exploiting unpatched vulnerabilities in widely-used printing infrastructure using AI tools, which could affect thousands of organizations. The use of AI to orchestrate complex attack chains represents an escalation in threat sophistication and demonstrates how automation can accelerate exploitation speed. Organizations running PaperCut NG or M",
-      "image": null,
-      "processedAt": "2026-12-24T13:32:54.143267+00:00"
-    },
-    {
-      "id": "art-e1c8bdf5",
-      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-12-24",
-      "originalUrl": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-      "summary": "Microsoft has identified a critical unpatched vulnerability in the Server Message Block (SMB) protocol that allows attackers to access, modify, or delete files on network shares without needing valid login credentials. The company has released mitigation strategies for customers while a permanent patch is being developed. This flaw poses a significant risk to organizations that rely on SMB for file sharing across their networks.",
-      "category": "Vulnerabilities",
-      "severity": "Critical",
-      "tags": [
-        "smb-vulnerability",
-        "unpatched-flaw",
-        "network-security",
-        "file-sharing-risk",
-        "credential-bypass"
-      ],
-      "whyItMatters": "This unpatched SMB vulnerability creates an immediate risk for organizations since attackers can bypass authentication to access or modify critical shared files, potentially leading to data theft, corruption, or ransomware deployment. Until Microsoft releases an official patch, organizations must implement the recommended mitigations to protect their file-sharing infrastructure from exploitation.",
-      "image": null,
-      "processedAt": "2026-12-24T13:32:56.566252+00:00"
-    },
-    {
-      "id": "art-78843792",
-      "title": "MongoDB warns of critical flaw enabling admin password resets",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-12-24",
-      "originalUrl": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-      "summary": "MongoDB has disclosed a critical vulnerability in its Ops Manager software that could allow attackers to reset the Global Owner account password without authorization. By exploiting this flaw, malicious actors could gain complete administrative privileges and control over MongoDB deployments. Organizations using MongoDB Ops Manager need to apply security patches immediately to prevent potential unauthorized access.",
-      "category": "Vulnerabilities",
-      "severity": "Critical",
-      "tags": [
-        "mongodb",
-        "critical-vulnerability",
-        "admin-access",
-        "privilege-escalation",
-        "patch-urgent",
-        "cloud-security"
-      ],
-      "whyItMatters": "This vulnerability poses an immediate and severe risk because it directly compromises the highest level of access in MongoDB Ops Manager—the Global Owner account. Attackers exploiting this flaw could bypass all authentication controls and gain complete administrative authority, potentially leading to data theft, system compromise, or operational disruption across entire database infrastructure. Or",
-      "image": null,
-      "processedAt": "2026-12-24T13:32:58.996117+00:00"
-    },
-    {
-      "id": "art-88a41a0e",
-      "title": "Game marketplace itch.io discloses data breach affecting early users",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-12-23",
-      "originalUrl": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
-      "summary": "Indie game platform itch.io suffered a data breach exposing user information from accounts created before April 2015, along with source code from an older server. The incident highlights how even niche platforms can be targeted by hackers and that historical account data remains at risk even after years of inactivity. Users who registered during itch.io's early years should take precautions if they reused credentials across other services.",
-      "category": "Data Breaches",
-      "severity": "High",
-      "tags": [
-        "data-breach",
-        "itch-io",
-        "account-compromise",
-        "source-code-leak",
-        "legacy-systems",
-        "credential-exposure"
-      ],
-      "whyItMatters": "This breach demonstrates that companies must secure and eventually retire old infrastructure, as legacy systems can become attack vectors years later. Users with early accounts need to review their security practices, especially if they reused passwords, as exposed credentials can enable credential-stuffing attacks on other platforms. The leak of source code may also reveal additional vulnerabilit",
-      "image": null,
-      "processedAt": "2026-12-24T13:33:02.058189+00:00"
-    },
-    {
-      "id": "art-070caba3",
-      "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
-      "source": "Krebs on Security",
-      "publishedDate": "2026-12-11",
-      "originalUrl": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
-      "summary": "Cryptomus, a cryptocurrency exchange sanctioned by the UK for facilitating billions in transactions linked to Russian banks, is rebranding to Enigmoss and implementing a botnet-like infrastructure to evade future sanctions and domain seizures. This new model allows the exchange to rapidly swap out its public-facing identity while maintaining its underlying criminal operations. The move demonstrates how cybercriminals are adapting to law enforcement pressure by adopting decentralized, resilient infrastructure tactics.",
-      "category": "Cybercrime",
-      "severity": "High",
-      "tags": [
-        "cryptocurrency-exchange",
-        "sanctions-evasion",
-        "botnet-infrastructure",
-        "money-laundering",
-        "russian-banks",
-        "rebranding"
-      ],
-      "whyItMatters": "This demonstrates an escalating threat where sanctioned criminal infrastructure operators are adopting sophisticated resilience tactics typically seen in malware networks, making them harder for governments and regulators to shut down. The ability to rapidly rebrand and redeploy infrastructure poses ongoing risks to financial stability and sanctions enforcement. Organizations handling cryptocurren",
-      "image": null,
-      "processedAt": "2026-12-24T13:33:05.191493+00:00"
     }
   ]
 }
