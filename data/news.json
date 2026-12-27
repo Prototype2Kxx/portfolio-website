@@ -1,7 +1,212 @@
 {
-  "lastUpdated": "2026-12-26T21:08:55.711401+00:00",
+  "lastUpdated": "2026-12-27T12:54:38.023382+00:00",
   "totalArticles": 50,
   "articles": [
+    {
+      "id": "art-20788db0",
+      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-24",
+      "originalUrl": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+      "summary": "Cybersecurity researchers at JFrog discovered a coordinated campaign exploiting over 40 Hugging Face repositories to test and develop attacks against AI infrastructure. The attackers used malicious code payloads, compromised model files, and other techniques to probe AI systems for vulnerabilities. This represents a systematic effort to identify and exploit weaknesses in AI model deployment environments.",
+      "category": "AI Security",
+      "severity": "High",
+      "tags": [
+        "ai-security",
+        "malicious-repositories",
+        "model-poisoning",
+        "infrastructure-targeting",
+        "vulnerability-research"
+      ],
+      "whyItMatters": "This campaign demonstrates how attackers are actively developing and testing attack methods against AI infrastructure at scale, using legitimate platforms as staging grounds. Organizations relying on Hugging Face and similar model repositories need to implement stronger validation and security practices to prevent compromised models from entering their systems.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgf3vssbBX93M_FaTd-YThGeLxMkWKkykTg22m0Km31x26Sa13DPsc9kFyfjnJCyUXXUHyg5ifloutC3BeHZLe0wzezxh_vA48Mgg4mfaYgy_VOK_0IM_ses76_wc2fCnZ816z3n4Z_Emw_K09wIRoPtZFnqxwcgEQOfbXY0kjnzX0JxloX9j9cDjIZCetW/s1600/hug-ai.jpg",
+      "processedAt": "2026-12-27T12:54:12.929432+00:00"
+    },
+    {
+      "id": "art-9e953162",
+      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-24",
+      "originalUrl": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+      "summary": "Attackers are actively exploiting three critical vulnerabilities in Trellix HX appliances, with one flaw achieving a perfect CVSS score of 10.0 for remote command execution. European cybersecurity agencies have warned organizations about these flaws, with one vulnerability allowing attackers to bypass authentication through host header injection and gain unauthorized access to sensitive data. Organizations using Trellix HX systems need to apply patches urgently to prevent compromise.",
+      "category": "Vulnerabilities",
+      "severity": "Critical",
+      "tags": [
+        "trellix-hx",
+        "command-execution",
+        "authentication-bypass",
+        "active-exploitation",
+        "cvss-10",
+        "critical-patch"
+      ],
+      "whyItMatters": "A CVSS 10.0 vulnerability with active exploitation represents the highest severity threat level, requiring immediate patching to prevent complete system compromise. Organizations running Trellix HX appliances face imminent risk of unauthorized access and data theft if they don't address these flaws quickly. This situation demonstrates why monitoring official security advisories and maintaining rap",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYVVMKV3BW5gdqSApL-NrHTGZ2vYMWhWORGAk02NGkVl5Ia8HYcDY5jA-AbCh5kAwd2mJ8tm1U9bUZW25L1OF7p9cNf-lQH4uoGnUJ3AJvM4PvSfHDfEEQjH-Gr58KEWP5OSgWyHcNZL8iYryieXb_jfc0ziqGX_mjleL-geco5YXZuc0FC3HekgaNSjxK/s1600/trellix.jpg",
+      "processedAt": "2026-12-27T12:54:15.804977+00:00"
+    },
+    {
+      "id": "art-f117dbef",
+      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-24",
+      "originalUrl": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+      "summary": "Microsoft has identified an unpatched vulnerability in Windows 11 and Windows Server that weakens SMB signing, a security feature designed to protect file-sharing traffic. Attackers who intercept sessions using AES-GMAC encryption can forge traffic and manipulate files accessible to legitimate users, all without needing valid server credentials. This flaw allows unauthorized access to read, modify, or delete sensitive data across affected systems.",
+      "category": "Vulnerabilities",
+      "severity": "Critical",
+      "tags": [
+        "smb-signing",
+        "unpatched-vulnerability",
+        "windows-11",
+        "windows-server",
+        "file-sharing-security",
+        "session-hijacking"
+      ],
+      "whyItMatters": "This vulnerability is critical because it undermines a core Windows security mechanism that organizations rely on to protect file transfers, leaving systems vulnerable to unauthorized data access and manipulation without requiring attacker credentials. The lack of a patch means organizations cannot immediately remediate the risk, making this a pressing concern for IT teams managing Windows environ",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjixtVS-S8PMc0nVQ04Htqshse1AlakB-hd0dax2NEHLVX5CsB-_l0Be57NO_PdTdC12VvJym4NyjjNBAkoJjUHI-2nmewYOOVKDwi7s2RLDRQeeTgeonzbR3HEZKEXHM2Xu6yQgxRGh7J_OtR2GdCG8GCIud-3nnX1zas4sYtiCeuqwCDnUwZ4er4obSk/s1600/windows-smb.jpg",
+      "processedAt": "2026-12-27T12:54:18.700878+00:00"
+    },
+    {
+      "id": "art-b0d90e35",
+      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-24",
+      "originalUrl": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+      "summary": "CISA has officially documented four security vulnerabilities affecting Quantum CatDV Server and Six Apart Movable Type that are already being actively exploited by hackers in the wild. One particularly dangerous flaw in Quantum CatDV (CVE-2026-156441) allows attackers to bypass authentication and gain unauthorized admin access to create accounts and modify files on affected systems. These vulnerabilities demonstrate the real-world risk posed by unpatched software and highlight the need for organizations to update their systems immediately.",
+      "category": "Zero-Day Exploits",
+      "severity": "Critical",
+      "tags": [
+        "zero-day",
+        "quantum-catdv",
+        "authentication-bypass",
+        "active-exploitation",
+        "cisa-kev",
+        "admin-access"
+      ],
+      "whyItMatters": "This matters because attackers are actively exploiting these flaws right now, meaning organizations running vulnerable versions face immediate compromise risk. The ability to create admin accounts and write files gives attackers complete control over affected systems, potentially leading to data theft, system manipulation, or further network penetration. CISA's official documentation signals that ",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiccndprJOyMDa3BrHE-Cs9_U9-k6j-BcCb8noZVao6gX0kzdOhBfi4TFTQYALxXlmSY9UxH5-QM1jvuPyQGWsYhi9pHJcrWRbXKRrI3F-facr8NsEbAwkvBj_Mhke88I11NOXjsZ5VI3u3LhntpLiuD-GSvvmG3AcKoTP9ZoSErIR6zWaEJKqG26KF3BRo/s1600/dv.jpg",
+      "processedAt": "2026-12-27T12:54:21.609161+00:00"
+    },
+    {
+      "id": "art-26a6b67d",
+      "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-23",
+      "originalUrl": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+      "summary": "Redis experienced a breach of its development systems that exposed credentials, which attackers have already begun using to gain unauthorized access to their infrastructure. The company has taken steps to restrict the compromised access and continues to monitor for further attempts using the stolen credentials. Redis reports that no additional customers have been affected so far, though investigations into which specific systems were accessed and the identity of the attackers remain ongoing.",
+      "category": "Data Breaches",
+      "severity": "High",
+      "tags": [
+        "data-breach",
+        "credential-compromise",
+        "unauthorized-access",
+        "incident-response"
+      ],
+      "whyItMatters": "This breach demonstrates how stolen credentials from development environments can be weaponized for real unauthorized access, not just theoretical risk. Organizations relying on Redis need to monitor their systems for suspicious activity and understand that breach notifications require immediate credential rotation and access reviews. The incident highlights the importance of segmenting developmen",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhwu9JBtJ4Zy24fZbnYtgzJjOPoUXvEjB72KAFKGaYOm2EtXFyxYXH2QJ39-_4wSjsFICl7NrRAJz0oXR8qBYc233EeXTOZmXL_lSxMEEl45LBqfCMMgcjXtX49OpUekrjff-_CNsD7Zq9gGhU2GdszlCVwSWYr-OwXlE9vRYDxRtBDU-P1mUsWbnLPpOQ/s1600/redis-hack.jpg",
+      "processedAt": "2026-12-27T12:54:24.239687+00:00"
+    },
+    {
+      "id": "art-bdd37ba0",
+      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+      "source": "BleepingComputer",
+      "publishedDate": "2026-12-24",
+      "originalUrl": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+      "summary": "PaperCut, a major printing software provider, has disclosed that attackers are exploiting zero-day vulnerabilities in its NG and MF server products using AI-powered tools to chain multiple weaknesses together. These internet-facing servers are at risk of compromise through coordinated attacks that leverage artificial intelligence to identify and exploit complex vulnerability chains. Organizations using PaperCut servers should treat this as an urgent threat requiring immediate patching and network hardening.",
+      "category": "Zero-Day Exploits",
+      "severity": "Critical",
+      "tags": [
+        "zero-day",
+        "papercut",
+        "ai-assisted-attacks",
+        "server-vulnerability",
+        "patch-urgent",
+        "vulnerability-chain"
+      ],
+      "whyItMatters": "This attack demonstrates how AI tools are being weaponized to discover and exploit complex vulnerability chains in widely-used enterprise software, making traditional security defenses less effective. PaperCut servers are internet-facing systems in many organizations, creating widespread exposure across businesses that rely on this printing infrastructure. The combination of zero-day vulnerabiliti",
+      "image": null,
+      "processedAt": "2026-12-27T12:54:27.350193+00:00"
+    },
+    {
+      "id": "art-57a8462f",
+      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+      "source": "BleepingComputer",
+      "publishedDate": "2026-12-24",
+      "originalUrl": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+      "summary": "Microsoft has identified a currently unpatched vulnerability in Windows SMB (Server Message Block) that allows attackers to access, modify, and delete files on shared network drives without needing valid login credentials. The company has released mitigation strategies to help organizations protect themselves while a permanent patch is being developed. This flaw poses a significant risk to any organization relying on Windows file-sharing services.",
+      "category": "Vulnerabilities",
+      "severity": "Critical",
+      "tags": [
+        "smb-vulnerability",
+        "windows-security",
+        "unpatched-flaw",
+        "file-sharing-risk",
+        "network-security",
+        "credential-bypass"
+      ],
+      "whyItMatters": "This unpatched SMB vulnerability is critical because it enables attackers to bypass authentication entirely and compromise sensitive files across networks without detection, putting organizations at immediate risk until Microsoft releases an official patch. The lack of available patches makes this especially dangerous, as organizations must rely on workarounds rather than permanent fixes. Any orga",
+      "image": null,
+      "processedAt": "2026-12-27T12:54:30.295772+00:00"
+    },
+    {
+      "id": "art-767e3d82",
+      "title": "MongoDB warns of critical flaw enabling admin password resets",
+      "source": "BleepingComputer",
+      "publishedDate": "2026-12-24",
+      "originalUrl": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+      "summary": "MongoDB has identified a critical vulnerability in its Ops Manager software that allows attackers to reset the Global Owner account password and obtain full administrative access. This flaw represents a serious threat to organizations using MongoDB's management platform, as compromised admin credentials could lead to complete system takeover and data exposure.",
+      "category": "Vulnerabilities",
+      "severity": "Critical",
+      "tags": [
+        "mongodb",
+        "privilege-escalation",
+        "admin-access",
+        "ops-manager",
+        "authentication-bypass",
+        "patch-urgent"
+      ],
+      "whyItMatters": "This vulnerability is critical because it directly threatens administrative access controls, which are the final line of defense in database security. Organizations using MongoDB Ops Manager need to apply patches immediately, as attackers exploiting this flaw could gain unrestricted control over databases containing sensitive business data.",
+      "image": null,
+      "processedAt": "2026-12-27T12:54:32.465288+00:00"
+    },
+    {
+      "id": "art-45c9c44b",
+      "title": "W3C resets all account passwords after hackers breach its systems",
+      "source": "BleepingComputer",
+      "publishedDate": "2026-12-23",
+      "originalUrl": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+      "summary": "The World Wide Web Consortium (W3C) experienced a significant security breach that compromised user account credentials, internal databases, email communications, confidential documents, and source code repositories. In response to the incident, W3C reset all user account passwords to prevent unauthorized access and mitigate further damage. This breach highlights vulnerabilities even in organizations responsible for establishing web security standards.",
+      "category": "Data Breaches",
+      "severity": "Critical",
+      "tags": [
+        "data-breach",
+        "credential-compromise",
+        "source-code-exposure",
+        "account-security",
+        "w3c-incident"
+      ],
+      "whyItMatters": "A breach of the W3C—an organization that sets critical web standards and protocols—undermines trust in fundamental internet infrastructure and suggests that even high-profile security-focused organizations can be compromised. The exposure of source code and confidential documents could provide attackers with valuable intelligence for targeting other systems, while compromised credentials pose imme",
+      "image": null,
+      "processedAt": "2026-12-27T12:54:35.209453+00:00"
+    },
+    {
+      "id": "art-66efff60",
+      "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+      "source": "BleepingComputer",
+      "publishedDate": "2026-12-23",
+      "originalUrl": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+      "summary": "Attackers compromised third-party scripts used by major companies like DigiCert and Barnes & Noble to inject malicious code that harvested credit card information from customers. By targeting the scripts that these legitimate businesses relied on, the hackers were able to steal payment data without directly breaking into the companies' main systems. This attack demonstrates how vulnerabilities in third-party dependencies can expose even well-known, trusted companies to significant fraud risks.",
+      "category": "Malware",
+      "severity": "Critical",
+      "tags": [
+        "third-party-compromise",
+        "payment-card-theft",
+        "supply-chain-attack",
+        "malicious-code-injection",
+        "credit-card-fraud"
+      ],
+      "whyItMatters": "This incident highlights the critical risk of third-party script dependencies in e-commerce and digital services. Organizations must implement strict controls over external code and dependencies to prevent attackers from using trusted scripts as delivery mechanisms for payment-stealing malware, as a single compromised third party can expose multiple major companies and millions of customers simult",
+      "image": null,
+      "processedAt": "2026-12-27T12:54:38.023207+00:00"
+    },
     {
       "id": "art-31a2995c",
       "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
@@ -824,213 +1029,6 @@
       "whyItMatters": "Organizations often chase advanced security solutions while neglecting basic hygiene, yet most breaches exploit preventable weaknesses in fundamental practices. Understanding that boring, consistent security routines are more effective than complex tools helps teams allocate resources wisely and build sustainable defense strategies.",
       "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltc7b6e3fa835daba6/6b2c208f41cbf41d5ea3816e/boring-easy-freshsplash-getty-1496098052.jpg?width=720&quality=80&disable=upscale",
       "processedAt": "2026-12-25T13:24:11.763055+00:00"
-    },
-    {
-      "id": "art-e9ef99f6",
-      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-      "source": "The Hacker News",
-      "publishedDate": "2026-12-24",
-      "originalUrl": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-      "summary": "PaperCut, a popular print management software, is currently under active attack from threat actors who are exploiting multiple previously unknown security flaws in internet-facing servers. The company has been alerted by security researchers that these attacks are sophisticated and involve AI-generated multi-step techniques. Organizations using unpatched versions of PaperCut NG/MF software are at immediate risk and need to take urgent action.",
-      "category": "Zero-Day Exploits",
-      "severity": "Critical",
-      "tags": [
-        "zero-day",
-        "active-exploitation",
-        "papercut",
-        "print-management",
-        "patch-urgently",
-        "ai-generated-attacks"
-      ],
-      "whyItMatters": "This represents an active, real-world threat to organizations using PaperCut software, particularly those with internet-exposed systems. The use of AI-generated attack techniques demonstrates evolving attacker sophistication, and the multiple unpatched flaws create an urgent need for immediate remediation to prevent widespread compromise of print infrastructure and potential lateral movement withi",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjz_wp6YBKMmPFAlc5eY-ARBE8WqhQZfFZbLPD79F-ICwpld3yoKvdQLNRiQViVNnacc-spyF9dgHw5S2iTuONAyDifHff5Svq6KYrcGpdov-dX3-HhafdHhg46LpVhwERN7eMPXHXqFVEBvC2mLuCUV0IwsAAyC8BvaoB0OYBK1AbE466nA032X4tlkb5O/s1600/papercut-hacks.jpg",
-      "processedAt": "2026-12-24T22:16:26.626630+00:00"
-    },
-    {
-      "id": "art-ddd0aa9a",
-      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
-      "source": "The Hacker News",
-      "publishedDate": "2026-12-24",
-      "originalUrl": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
-      "summary": "Hackers have deployed card-skimming malware across over 300 payment pages in eight countries, targeting sensitive sites like government tax portals, social security systems, and utility payment platforms. This sophisticated operation was discovered after similar malware was found on U.S. newspaper websites last month. The widespread nature of the attack suggests an organized cybercrime campaign with access to numerous high-traffic payment systems.",
-      "category": "Malware",
-      "severity": "Critical",
-      "tags": [
-        "card-skimming",
-        "malware",
-        "payment-fraud",
-        "government-portals",
-        "widespread-attack",
-        "cybercrime"
-      ],
-      "whyItMatters": "This attack directly threatens millions of users across multiple countries who access legitimate government and utility payment services, putting their financial data and personal information at immediate risk. The targeting of official portals for taxes and social security increases the attack's credibility and likelihood of success, making it a critical threat to public infrastructure security. ",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhaYXd2E1EcP8_1r5lOWK0Ju6qGo_Q7Be2_BqYeI96O0JtIdzmKlLxWD0qcIZdzTfaB9Oc7-E7RpQa8IlRbylpmKrmXz_w7nbczXdacm45U7gwJtKKO14vWCPeryNsPwC3LmYJUvDSj0RhJ_ol1WCcOQt7PjSwl_HNv8jpdufvjiGJNv-8nP1exU_NVrFZz/s1600/payment-skimmer.jpg",
-      "processedAt": "2026-12-24T22:16:29.643130+00:00"
-    },
-    {
-      "id": "art-68384b2a",
-      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
-      "source": "The Hacker News",
-      "publishedDate": "2026-12-24",
-      "originalUrl": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
-      "summary": "This article discusses multiple cybersecurity incidents including a compromised Signal tip line used by news organizations, the discovery of malicious AI models in repositories, and detection of a botnet spanning 83 countries. Researchers were able to track the attackers' time zone and work patterns through their response times, revealing operational details that helped with investigation and attribution.",
-      "category": "Cybercrime",
-      "severity": "High",
-      "tags": [
-        "tip-line-hijacking",
-        "malicious-ai-models",
-        "botnet",
-        "operational-security",
-        "threat-attribution"
-      ],
-      "whyItMatters": "These incidents highlight how attackers can compromise trusted communication channels (like newsroom tip lines), how malicious code can be distributed through seemingly legitimate AI repositories, and demonstrate the importance of monitoring adversary behavior patterns for attribution. Understanding attacker operational security mistakes helps defenders identify, track, and ultimately stop sophist",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgedg8ykBoqnn0qPRnIXEJmTrq3u_WXwrjYSUB7-65yawtiIkvBOTkbojHlQ_91Li0yX14ktlxyOGTFLEQHCAg8tXVQluHDcgigRg-KsZYFmia3uNwyBCaHHGkf8AwZtk7FP8XXlN6XDN2A4dLJs6ciWjkF-OUpKAjL-Ca33UqSt1D5jNiQ4cuv2A7CPuDc/s1600/thday.png",
-      "processedAt": "2026-12-24T22:16:32.125178+00:00"
-    },
-    {
-      "id": "art-ece763d6",
-      "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
-      "source": "The Hacker News",
-      "publishedDate": "2026-12-23",
-      "originalUrl": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
-      "summary": "WhatsApp is deploying hybrid post-quantum encryption to protect one-on-one chats, combining current encryption methods with quantum-resistant algorithms. This upgrade addresses the future threat of quantum computers decrypting messages that have been recorded today. The rollout is available on both mobile and web platforms.",
-      "category": "Privacy",
-      "severity": "Medium",
-      "tags": [
-        "post-quantum-cryptography",
-        "end-to-end-encryption",
-        "whatsapp",
-        "quantum-computing",
-        "privacy-protection"
-      ],
-      "whyItMatters": "As quantum computing technology advances, adversaries may eventually decrypt historical encrypted data using quantum computers—a threat known as 'harvest now, decrypt later.' WhatsApp's proactive implementation of post-quantum encryption demonstrates a critical industry shift toward future-proofing communications infrastructure before quantum threats materialize.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi41Fie7giF0gQcCBsD6SHEX8JINQtaXBKyC_u3eSP5RnhttKzW4PXKJy21t3cFTjAaG-y9iXNksx6AM9fSodHXGYQPiWwVc14c63HxPfzRtOkNkivuDz-OQIMmpsND7_De2dTb5IYeyPfbIrCpmP_21EU-KZkawQsBiyf9A2Nm8-qmHe2caFs8ufwUtOc/s1600/whatsapp-post-quantum.jpg",
-      "processedAt": "2026-12-24T22:16:34.471493+00:00"
-    },
-    {
-      "id": "art-72f711e9",
-      "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
-      "source": "The Hacker News",
-      "publishedDate": "2026-12-23",
-      "originalUrl": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
-      "summary": "Attackers exploited stolen Ivanti credentials to access Microsoft environments and created their own application secrets to maintain persistent access. This technique means that simply resetting the original stolen credentials won't remove the attackers' ability to return, as they've established alternative entry points within the systems. Organizations need to conduct thorough audits beyond credential replacement to identify and remove these backdoors.",
-      "category": "Cloud Security",
-      "severity": "Critical",
-      "tags": [
-        "cloud-security",
-        "credential-theft",
-        "persistent-access",
-        "microsoft-azure",
-        "ivanti-breach",
-        "privilege-escalation"
-      ],
-      "whyItMatters": "This attack pattern demonstrates a sophisticated post-breach persistence technique where attackers create hidden backdoors that survive credential rotation, potentially allowing long-term unauthorized access to critical cloud environments. Organizations relying on Ivanti and Microsoft services must move beyond basic credential resets and implement forensic investigation to detect unauthorized appl",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVun_beq5IZAYU_P78Bku1Us-xrBv17HsAPif8v_BQN1rHLAUcpY-QJVrPYQv5zsHqbPN-bs0IDlSbyheKCHR1vdAHE3bQ-VpdMl6dIoynj-ozMPSsFGXw4J__l55GLTKtwRuFxbXnRukwSYm3OsJ8VeFcg0LN1sG1BYfzCAPXCNXTPkXLuGeu7eTBPZ0/s1600/ivanti-ms.jpg",
-      "processedAt": "2026-12-24T22:16:37.325114+00:00"
-    },
-    {
-      "id": "art-24a2d8e9",
-      "title": "Singapore healthcare data breach impacts 1.1 million people",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-12-24",
-      "originalUrl": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-      "summary": "Singapore's NHG Health experienced a significant data breach compromising personal information of approximately 1.1 million individuals. Health officials have noted that the attackers may have leveraged artificial intelligence tools to execute the attack, suggesting an evolving threat landscape. This incident highlights how healthcare organizations are vulnerable to sophisticated cyberattacks that employ emerging technologies.",
-      "category": "Data Breaches",
-      "severity": "Critical",
-      "tags": [
-        "healthcare-breach",
-        "data-breach",
-        "ai-assisted-attack",
-        "singapore",
-        "mass-exposure",
-        "ai-security"
-      ],
-      "whyItMatters": "This breach demonstrates that healthcare systems face critical risks from attackers using AI-enhanced techniques, impacting over a million patients' sensitive health records. The scale and sophistication of this attack signal that organizations must upgrade defenses against AI-powered threats and that regulators need to accelerate security requirements in the healthcare sector.",
-      "image": null,
-      "processedAt": "2026-12-24T22:16:40.021457+00:00"
-    },
-    {
-      "id": "art-454091a0",
-      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-12-24",
-      "originalUrl": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
-      "summary": "KFC Japan experienced a significant data breach affecting approximately 17.45 million customers through a compromised third-party cloud-based data analytics service. Hackers gained access to personal information from KFC app users by exploiting the vulnerable analytics platform. This incident highlights how companies can be exposed to security risks even when using trusted external vendors for data management.",
-      "category": "Data Breaches",
-      "severity": "Critical",
-      "tags": [
-        "data-breach",
-        "cloud-security",
-        "third-party-risk",
-        "customer-data",
-        "analytics-platform",
-        "privacy-incident"
-      ],
-      "whyItMatters": "This breach demonstrates the critical importance of vendor security management and third-party risk assessment in supply chains. Organizations must realize that outsourcing services doesn't eliminate security responsibility, and millions of users are now at risk for identity theft, fraud, and targeted phishing attacks. The scale and sensitivity of personal data exposed underscore why companies nee",
-      "image": null,
-      "processedAt": "2026-12-24T22:16:42.879214+00:00"
-    },
-    {
-      "id": "art-2747254d",
-      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
-      "source": "Krebs on Security",
-      "publishedDate": "2026-12-09",
-      "originalUrl": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
-      "summary": "Microsoft released patches for over 1,300 security vulnerabilities across Windows and related products in one of its largest Patch Tuesday updates. The company also disclosed a critical unpatched zero-day vulnerability in Outlook Web Access that attackers are actively exploiting to access and manipulate emails in Exchange Server mailboxes. Organizations need to prioritize applying these updates and securing their Exchange systems immediately.",
-      "category": "Zero-Day Exploits",
-      "severity": "Critical",
-      "tags": [
-        "zero-day",
-        "exchange-server",
-        "outlook-web-access",
-        "patch-tuesday",
-        "active-exploitation",
-        "email-security"
-      ],
-      "whyItMatters": "Active zero-day exploitation in Exchange Server poses an immediate threat to organizations' email security and data confidentiality. The massive volume of patches (1,300+) reflects widespread vulnerabilities that attackers actively target, making rapid deployment essential to prevent breaches and unauthorized access to sensitive communications.",
-      "image": null,
-      "processedAt": "2026-12-24T22:16:45.434657+00:00"
-    },
-    {
-      "id": "art-2938b10d",
-      "title": "Lawmakers Probe Data Security at ID Verification Firms",
-      "source": "Krebs on Security",
-      "publishedDate": "2026-12-02",
-      "originalUrl": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
-      "summary": "U.S. lawmakers are investigating how ID verification companies protect personal data after a major breach at IDScan.net exposed digital copies of over 153 million driver's licenses from the U.S. and Canada. A recent study found that many ID verification vendors lack clear policies about how they store and handle sensitive identity documents, leaving these decisions to individual businesses. These findings highlight serious gaps in security standards across the entire ID verification industry.",
-      "category": "Data Breaches",
-      "severity": "Critical",
-      "tags": [
-        "data-breach",
-        "identity-theft",
-        "regulatory-investigation",
-        "privacy",
-        "id-verification",
-        "data-protection"
-      ],
-      "whyItMatters": "This breach and regulatory scrutiny expose a critical vulnerability in identity verification infrastructure used by countless organizations, putting 153+ million people at direct risk of identity theft. The lack of standardized security practices across vendors means sensitive biometric and identification data may be inadequately protected industry-wide. Companies relying on ID verification servic",
-      "image": null,
-      "processedAt": "2026-12-24T22:16:48.286958+00:00"
-    },
-    {
-      "id": "art-1e10b48a",
-      "title": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
-      "source": "Krebs on Security",
-      "publishedDate": "2026-11-21",
-      "originalUrl": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
-      "summary": "The CTO of RansomwareHelp, a Florida-based company claiming to decrypt ransomware-locked data, has been indicted for wire fraud. An FBI investigation revealed the company was simply buying decryption keys from attackers and reselling them to victims at inflated prices without performing any actual recovery work. This scheme defrauded people already victimized by ransomware attacks.",
-      "category": "Cybercrime",
-      "severity": "High",
-      "tags": [
-        "ransomware",
-        "wire-fraud",
-        "scam",
-        "fbi-investigation",
-        "victim-exploitation"
-      ],
-      "whyItMatters": "This case highlights a critical vulnerability in victim behavior: desperate organizations paying for fake recovery services, and demonstrates that criminals can exploit the ransomware crisis by impersonating legitimate security firms. It underscores the importance of verifying credentials and understanding that legitimate decryption often requires paying attackers directly—a reality that bad actor",
-      "image": null,
-      "processedAt": "2026-12-24T22:16:50.742962+00:00"
     }
   ]
 }
