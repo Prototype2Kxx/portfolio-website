@@ -357,7 +357,13 @@ def main():
     # Save to disk
     updated_data = save_articles(existing_articles)
 
-    # SFTP upload to IONOS
+    # SFTP upload to IONOS. Skipped once the FTP_HOST secret is removed:
+    # Cloudflare Pages publishes news.json from the commit instead.
+    if not os.environ.get("FTP_HOST"):
+        log("FTP_HOST is not set, skipping the IONOS upload.")
+        log("═══ Done ═══")
+        return
+
     json_bytes = json.dumps(updated_data, indent=2, ensure_ascii=False).encode("utf-8")
     try:
         sftp_upload(json_bytes)
