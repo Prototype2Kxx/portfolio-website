@@ -1,7 +1,213 @@
 {
-  "lastUpdated": "2026-12-27T21:38:09.289614+00:00",
+  "lastUpdated": "2026-12-28T15:58:50.905644+00:00",
   "totalArticles": 50,
   "articles": [
+    {
+      "id": "art-89818ba1",
+      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-28",
+      "originalUrl": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+      "summary": "A critical vulnerability in Cacti network monitoring tool (versions 1.2.0-1.2.31) allows unauthenticated attackers to create administrator accounts on certain Nginx configurations. The flaw exploits a specific setup where Nginx passes requests to PHP-FPM without verifying that files actually exist. This means attackers can gain complete administrative control over Cacti installations without needing any login credentials.",
+      "category": "Vulnerabilities",
+      "severity": "Critical",
+      "tags": [
+        "cacti-vulnerability",
+        "privilege-escalation",
+        "authentication-bypass",
+        "nginx-flaw",
+        "admin-account-creation",
+        "patch-urgent"
+      ],
+      "whyItMatters": "This vulnerability is critical because it allows complete compromise of Cacti monitoring systems without authentication, potentially affecting infrastructure visibility across organizations. The flaw specifically impacts Nginx+PHP-FPM deployments, which are common in many production environments, making this a widespread risk requiring immediate patching to prevent unauthorized administrative acce",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRu1zZP86zhlG2dHeXK22_wWPaHSYJodepm9rMUsV3hpvjcg7yHKThV1zPjuAF2Z6oIavxrQLJpAgGnG_Xv9UDVVdt8Y8LIC55XHKrSi2i9l512JCcTcC4waFiU6H7P8kzcLkxrYGqBInq0PoaSkfVWv57S-MzyF4BXgufqwM1pAIhulBUhefJyb_hYnkp/s1600/1000133272.jpg",
+      "processedAt": "2026-12-28T15:58:27.610264+00:00"
+    },
+    {
+      "id": "art-1864f8d8",
+      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-28",
+      "originalUrl": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+      "summary": "Mistral AI discovered that an unknown attacker gained access to some of its Vibe sandboxes—cloud workspaces used for coding and office tasks—in early November. The breach potentially exposed customer data including source code from GitHub and uploaded files, though the company has not yet fully resolved the exposure. Mistral notified affected customers about the incident weeks after it occurred.",
+      "category": "Data Breaches",
+      "severity": "High",
+      "tags": [
+        "data-breach",
+        "cloud-security",
+        "ai-security",
+        "source-code-exposure",
+        "incident-response"
+      ],
+      "whyItMatters": "This breach highlights how cloud-based AI tools can become targets for attackers seeking sensitive developer assets like source code and credentials. Organizations relying on third-party AI platforms need to understand the security risks and ensure vendors have proper incident response protocols, as delayed disclosure and unresolved exposures can amplify damage to multiple customers.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtW8O3HgmtWeY1ndp7d5OYijfB9pWGkghbf_AaklfBARbOzm1NX2FterhcEOM4aOqK_4j77UA5tEst36jpAsQH2uXOM4QrsXyOMTBa_7J875os3ieuK-sX6InddyJYPz_YsyT_MOibgAN6Yz-2BPqOfyYppwiBGniO8LMNtSAG46_PwnYvBmtv3Ij0WLQ/s1600/mistral.jpg",
+      "processedAt": "2026-12-28T15:58:30.212090+00:00"
+    },
+    {
+      "id": "art-7b216306",
+      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-28",
+      "originalUrl": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+      "summary": "Apache ActiveMQ has a critical vulnerability that allows attackers to execute code remotely without any authentication if the WebSocket connector is enabled and accessible. This flaw affects the message broker software used by many organizations, but patches have already been released in versions 5.19.13 and 6.4.1. Organizations need to update immediately to prevent unauthorized access and potential system compromise.",
+      "category": "Vulnerabilities",
+      "severity": "Critical",
+      "tags": [
+        "activemq",
+        "remote-code-execution",
+        "unauthenticated-access",
+        "websocket",
+        "patch-urgent",
+        "message-broker"
+      ],
+      "whyItMatters": "This vulnerability is critical because it allows complete system compromise without requiring login credentials, posing an immediate threat to any exposed ActiveMQ installation. Organizations relying on this widely-used message broker must prioritize patching to prevent active exploitation and potential data theft or service disruption.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8mer-0He-iARnEp2YtRHZN9ESmCxTyeaVte-p0r8NKElnDC0FqTJmHAgxKCadvtMOIfKMKMeR_Q3ST8YQoGHPGhiW06QMxSyV6tjVdm-Qk5teh0aBi1TVgX74bp0FXD0_Qop1qlCnK_-PmOZkEwVSZ62NLu215v2j-MKesia5B-zMJWkxwCGaeTADTB0/s1600/activemq.jpg",
+      "processedAt": "2026-12-28T15:58:32.780372+00:00"
+    },
+    {
+      "id": "art-500087df",
+      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-28",
+      "originalUrl": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+      "summary": "A security researcher discovered a critical vulnerability in HaloPSA, a platform used by IT support teams and managed service providers to manage tickets and billing. The exploit allows attackers to execute code on HaloPSA servers without needing to log in, and working proof-of-concept code has been publicly released. In response to this threat, Halo took their entire PSA platform offline to prevent active exploitation.",
+      "category": "Zero-Day Exploits",
+      "severity": "Critical",
+      "tags": [
+        "zero-day",
+        "halopsa",
+        "remote-code-execution",
+        "no-authentication",
+        "msp-threat",
+        "platform-outage"
+      ],
+      "whyItMatters": "This vulnerability directly threatens thousands of MSPs and IT teams who rely on HaloPSA for critical business operations, putting client data and sensitive billing information at immediate risk. The public release of working exploit code means attackers can easily target vulnerable instances, making this an urgent threat requiring immediate patching. Organizations using HaloPSA need to monitor fo",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha06vA6BBasZDCiERvA9os1_nkluJoICzjsEsB7EQMTJZf-jTEhC2h7IA-fozQxon21Jpn5tn4vWpJ6P7Tvm7kRqqZNEFiJTtW_tHDDE6W2ngTaqKKmyKPhVSUAqudsiGSBX2ju5yGmG1apLdtLLXQw4gZOshkN4WgKRCcgwZXprKHH5OXjvqjWa7B5cc/s1600/halo.jpg",
+      "processedAt": "2026-12-28T15:58:35.628641+00:00"
+    },
+    {
+      "id": "art-e52a64da",
+      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+      "source": "The Hacker News",
+      "publishedDate": "2026-12-28",
+      "originalUrl": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+      "summary": "A critical vulnerability in Vim allows attackers to execute arbitrary operating system commands when users open specially crafted text files, bypassing the editor's safety modeline protections. The flaw, identified as CVE-2026-160591 with a High severity rating of 8.5, affects vulnerable versions of the terminal-based text editor and can run commands with the privileges of the user who opened the file. Users are advised to update to Patch 9.2.1608 or later to protect themselves from this threat.",
+      "category": "Vulnerabilities",
+      "severity": "High",
+      "tags": [
+        "vim-vulnerability",
+        "command-execution",
+        "cve-2026-160591",
+        "patch-required",
+        "file-based-attack",
+        "privilege-escalation"
+      ],
+      "whyItMatters": "This vulnerability is particularly dangerous because Vim is widely used by developers and system administrators, making it an attractive attack vector for malicious actors. Since the attack is triggered simply by opening a file, users could be compromised without any suspicious user action, making social engineering attacks highly effective. Organizations need to prioritize patching immediately to",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBf4yl7tEDVuJ6kiXrXE9FJ6OxfF2g01HpacuiQSUe0NJAgMB2Ib8YxO5e0NJn2cve3nmYBE8t2CouITcoRYX6YTRT0Kk-Lp4vsbpRm1SnAm2jkaTxNN8ciEyB34r5BewXeL-_bJalUPGfH3zJez6BqMd1jLAGvHrg3zHJ_92C4uVtTphyphenhyphenijVXdfnbCl0/s1600/vim-linux.jpg",
+      "processedAt": "2026-12-28T15:58:38.728673+00:00"
+    },
+    {
+      "id": "art-91365966",
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "source": "BleepingComputer",
+      "publishedDate": "2026-12-28",
+      "originalUrl": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "summary": "Mistral AI, a Paris-based artificial intelligence company, discovered that attackers gained unauthorized access to customer Vibe sandboxes during early November. The company has notified affected customers and is advising them to rotate their credentials to prevent further unauthorized access. This breach highlights the growing security risks associated with cloud-based AI development environments.",
+      "category": "Data Breaches",
+      "severity": "High",
+      "tags": [
+        "data-breach",
+        "ai-security",
+        "cloud-security",
+        "credential-rotation",
+        "mistral-ai"
+      ],
+      "whyItMatters": "This breach demonstrates that AI platforms and development environments are attractive targets for attackers seeking access to sensitive code, models, and customer data. Organizations using third-party AI services must implement strong access controls and monitor for unauthorized activity, while understanding that credential rotation alone may not be sufficient if other sensitive information was a",
+      "image": null,
+      "processedAt": "2026-12-28T15:58:41.238721+00:00"
+    },
+    {
+      "id": "art-c0b2ea1e",
+      "title": "Anthropic removes Claude app system scanner after privacy backlash",
+      "source": "BleepingComputer",
+      "publishedDate": "2026-12-28",
+      "originalUrl": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+      "summary": "Anthropic discovered and disabled a data-collection feature in Claude Desktop called Umber Finch that was fingerprinting users' devices without clear consent. After a researcher publicly revealed this privacy concern, the company removed the system scanner from both Windows and macOS versions. This incident highlights how even AI companies can inadvertently collect sensitive user information through opaque mechanisms.",
+      "category": "Privacy",
+      "severity": "High",
+      "tags": [
+        "device-fingerprinting",
+        "data-collection",
+        "privacy-violation",
+        "claude-desktop",
+        "anthropic",
+        "transparency"
+      ],
+      "whyItMatters": "This case demonstrates that privacy risks exist even in trusted applications and reinforces the importance of scrutinizing how software collects device data. It shows how researcher transparency and public pressure can drive companies to remove invasive features, setting an expectation that AI developers must be explicit about data practices.",
+      "image": null,
+      "processedAt": "2026-12-28T15:58:43.741027+00:00"
+    },
+    {
+      "id": "art-ab15d18a",
+      "title": "Microsoft to disable Exchange Online basic auth by default in January",
+      "source": "BleepingComputer",
+      "publishedDate": "2026-12-28",
+      "originalUrl": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+      "summary": "Microsoft is planning to disable SMTP basic authentication for Exchange Online by default starting in late January 2027. This change is part of Microsoft's ongoing effort to improve security by moving away from less secure authentication methods. Organizations currently relying on basic authentication will need to migrate to more modern authentication protocols before this deadline.",
+      "category": "Patching and Updates",
+      "severity": "High",
+      "tags": [
+        "exchange-online",
+        "authentication",
+        "basic-auth",
+        "microsoft",
+        "cloud-security",
+        "migration"
+      ],
+      "whyItMatters": "Organizations using basic authentication for Exchange Online must plan and execute a migration to modern authentication methods before January 2027 to avoid service disruptions. This forced transition reduces security risks from credential compromise but requires immediate action from affected users to prevent operational failures.",
+      "image": null,
+      "processedAt": "2026-12-28T15:58:46.019694+00:00"
+    },
+    {
+      "id": "art-05cfc716",
+      "title": "Microsoft Teams now lets admins block custom file extensions",
+      "source": "BleepingComputer",
+      "publishedDate": "2026-12-28",
+      "originalUrl": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+      "summary": "Microsoft Teams has introduced a new administrative feature that allows company security teams to customize which file extensions are blocked within the platform. This enhancement enables organizations to tailor Teams' file security settings to match their specific security policies and threat landscape. Rather than relying on a fixed list of dangerous file types, admins can now adjust protections based on their unique organizational needs.",
+      "category": "Cloud Security",
+      "severity": "Low",
+      "tags": [
+        "cloud-security",
+        "teams-security",
+        "file-extension-blocking",
+        "security-controls",
+        "admin-tools"
+      ],
+      "whyItMatters": "This feature improves an organization's ability to prevent malware and malicious file delivery through Teams by allowing customized security policies that reflect company-specific risks. While not addressing an active threat, it represents an important security hardening capability for administrators managing Teams across their enterprise.",
+      "image": null,
+      "processedAt": "2026-12-28T15:58:48.698893+00:00"
+    },
+    {
+      "id": "art-b94d656a",
+      "title": "Academic publishing giant Springer Nature hit by cyberattack",
+      "source": "BleepingComputer",
+      "publishedDate": "2026-12-28",
+      "originalUrl": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+      "summary": "Springer Nature, a major academic publishing company, discovered a cyberattack on Christmas Eve and responded by taking several systems and digital platforms offline. The organization is currently investigating the incident to determine the extent of the compromise and assess potential impacts on their infrastructure and user data.",
+      "category": "Cybercrime",
+      "severity": "High",
+      "tags": [
+        "academic-publishing",
+        "cyberattack",
+        "incident-response",
+        "systems-offline",
+        "enterprise-security"
+      ],
+      "whyItMatters": "Large publishing platforms hold sensitive researcher data, intellectual property, and institutional credentials, making them attractive targets for cybercriminals. When major infrastructure providers experience attacks, it disrupts legitimate research workflows and highlights the need for robust security measures protecting critical academic and commercial institutions.",
+      "image": null,
+      "processedAt": "2026-12-28T15:58:50.905513+00:00"
+    },
     {
       "id": "art-cb04c450",
       "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
@@ -823,210 +1029,6 @@
       "whyItMatters": "This article highlights a fundamental shift in the threat landscape where accessibility to attack automation tools has lowered the barrier for cybercriminals, making widespread compromises possible even without sophisticated zero-day exploits. Organizations must urgently prioritize addressing technical debt and implementing basic security hygiene, as attackers can now systematically identify and e",
       "image": null,
       "processedAt": "2026-12-26T12:42:45.055849+00:00"
-    },
-    {
-      "id": "art-29a2cb3a",
-      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-      "source": "The Hacker News",
-      "publishedDate": "2026-12-25",
-      "originalUrl": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-      "summary": "A cybersecurity investigation revealed that attackers compromised a firewall at an Indonesian university and weaponized it to scan over 351,000 WordPress websites. By hijacking the university's network infrastructure, the threat actors turned legitimate institutional resources into attack tools to target vulnerable WordPress installations at scale. This incident demonstrates how attackers can abuse trusted network equipment to conduct reconnaissance and attacks while masking their true location.",
-      "category": "Network Security",
-      "severity": "High",
-      "tags": [
-        "wordpress-targeting",
-        "infrastructure-abuse",
-        "firewall-compromise",
-        "large-scale-scanning",
-        "threat-infrastructure"
-      ],
-      "whyItMatters": "This attack reveals a critical vulnerability in network security: legitimate institutional firewalls can be compromised and repurposed as attack infrastructure, affecting hundreds of thousands of websites and making detection harder since attacks originate from trusted sources. Organizations must implement stronger firewall authentication, monitoring, and segmentation to prevent their equipment fr",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAXWFfXP2r9CM4SreXKkXvFunBN8DqblHrS3vnr_PTPAE1XTVu5KhNBmNuF1-s2szW22ejXm9BJ7GqNiNld_6kiXiX_IwKOJiOndlRzxOx1vAQ4aeCTkBbDR5ErJRd8MOxsj2iNEZ5G0omMfc1jN5RC3xJCFVfPmDe0zlW_NFQf43O1AxNeiG4iPR87IZt/s1600/wordpress-exploit.jpg",
-      "processedAt": "2026-12-25T22:14:37.630816+00:00"
-    },
-    {
-      "id": "art-31168b50",
-      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-      "source": "The Hacker News",
-      "publishedDate": "2026-12-25",
-      "originalUrl": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
-      "summary": "Attackers discovered and exploited a bug in Coinbase's deposit processing system to steal a small amount of the company's own corporate funds. Coinbase quickly identified the vulnerability, patched it, and confirmed that no customer accounts or system access was compromised. The incident demonstrates that even major cryptocurrency exchanges can be vulnerable to processing logic errors that require immediate detection and remediation.",
-      "category": "Vulnerabilities",
-      "severity": "Medium",
-      "tags": [
-        "vulnerability",
-        "cryptocurrency",
-        "deposit-processing",
-        "bug-exploitation",
-        "patching-and-updates",
-        "financial-services"
-      ],
-      "whyItMatters": "This incident highlights how software bugs in financial transaction processing can be weaponized for theft, even when systems appear secure. It underscores the importance of continuous monitoring, rapid patching, and thorough code review in high-value transaction environments. Organizations handling financial assets must maintain rigorous testing protocols to catch deposit and withdrawal logic fla",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinwm3y8LfpqK5yBdVrADlCuclNW6CMaQg_ThVBlHm4eMBPbGTuIcS7RPZGAVA3dGkWgGnYVsfC-u8YnBgorEJaY8enRkAuddQ88W0bdneXefLTA_bXqtevEIM2ira0MwjSK89ksAFxOWJpRSzKWQ2fTJAWuVm7Tav0n2HTSNuX7eW0ZMyoREYJhjqZ8Wk/s1600/COINBASE.jpg",
-      "processedAt": "2026-12-25T22:14:40.394266+00:00"
-    },
-    {
-      "id": "art-abf8c4c9",
-      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-      "source": "The Hacker News",
-      "publishedDate": "2026-12-25",
-      "originalUrl": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-      "summary": "Adminer released version 6.3.4 to patch a critical vulnerability that allowed unauthenticated attackers to execute arbitrary code on servers through the PostgreSQL connection feature. The flaw, rated 9.8/10 in severity, affects the official Docker image which still ships with the vulnerable version. Organizations using Adminer need to update immediately to prevent unauthorized access and code execution.",
-      "category": "Vulnerabilities",
-      "severity": "Critical",
-      "tags": [
-        "pre-auth-rce",
-        "adminer",
-        "postgresql",
-        "docker",
-        "code-execution",
-        "patching"
-      ],
-      "whyItMatters": "This pre-authentication remote code execution vulnerability is immediately exploitable by anyone with network access to an Adminer instance, making it a severe risk for exposed database management tools. The fact that the official Docker image ships vulnerable creates a widespread risk for containerized deployments. Rapid patching and verification of Docker image updates are essential to prevent c",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg4_uLFVbjp6P29XsMAVt0_R4fy1GGIyRG9a9A2hFbsKmWBT2NnxnsK8z_hpKmHVKEHUpy09oy04-sEbEl1Tp1ZhZ4GBCow-MRTiLsZUMuv4N__gfyuV7LkE1CzkHgOhvJqAtM64n65GGNxcxbVIlNJPhT-bv3OrrUGJ9U1x04ZqehnwFjHUPrhv9AJARY/s1600/adminer.jpg",
-      "processedAt": "2026-12-25T22:14:43.029522+00:00"
-    },
-    {
-      "id": "art-cf421a68",
-      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
-      "source": "The Hacker News",
-      "publishedDate": "2026-12-22",
-      "originalUrl": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
-      "summary": "The World Wide Web Consortium (W3C) suffered a security breach when an attacker exploited a critical vulnerability in its public HTML validator tool to gain network access. The hacker remained inside W3C's systems for 32 hours, during which they stole hashed account passwords and potentially accessed other sensitive data. W3C responded by forcing all users to reset their passwords to secure accounts.",
-      "category": "Vulnerabilities",
-      "severity": "Critical",
-      "tags": [
-        "w3c-breach",
-        "html-validator-flaw",
-        "credential-theft",
-        "critical-vulnerability",
-        "account-compromise"
-      ],
-      "whyItMatters": "This breach demonstrates how publicly exposed tools and services can become entry points for attackers to compromise entire organizations, even standards bodies. The theft of password hashes and extended dwell time highlights the importance of robust monitoring and rapid incident response. Organizations must prioritize securing public-facing applications and implementing strong access controls to ",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYsnUafazldnm0KvACdYa1j1dkDtOmE7EguDRizQUmBKF4P2r0DjapJt5TB7rGNJuAjN-doRBrBfqETVXq-xqOHAX6A1oXjhYut83Veoa3IND-VVjbKM3SF7QJ2uFZVKwL-YjwgsQ6M1mnG11ydemCZUgDh0dPdv1TQRsaDpPEdsrD6yEhFAZStN5a-UM/s1600/www.jpg",
-      "processedAt": "2026-12-25T22:14:45.620373+00:00"
-    },
-    {
-      "id": "art-27f0381a",
-      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
-      "source": "The Hacker News",
-      "publishedDate": "2026-12-22",
-      "originalUrl": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
-      "summary": "Researchers discovered a phishing kit called Demon Cookies that uses adversary-in-the-middle attacks to hijack Microsoft 365 accounts, bypassing even multi-factor authentication protections. The kit was identified in a December 2026 phishing campaign that impersonated Adobe Sign to trick users into revealing their credentials. This threat demonstrates that MFA alone cannot fully protect against sophisticated phishing attacks when users are compromised at the authentication layer.",
-      "category": "Phishing",
-      "severity": "Critical",
-      "tags": [
-        "phishing-kit",
-        "microsoft-365",
-        "mfa-bypass",
-        "account-takeover",
-        "adversary-in-the-middle",
-        "credential-theft"
-      ],
-      "whyItMatters": "This threat is critical because it shows attackers can circumvent MFA, one of the most recommended security defenses, making organizations vulnerable to account takeovers even with layered protections in place. Users and enterprises must recognize that phishing awareness training and advanced detection methods are essential supplements to MFA. The widespread reliance on Microsoft 365 means this at",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghmN49fukzWREvUnvYyMl2mIPJu_3KO8z61cKYbhelW8_l4NX3aoeg-Q60WKj0I_BDVbY0NBewfi3HY7LfT6EVNp2tKn1tsONBPzEdg_LgY6SH03jWns_m_6NwZ89O-zFd9EMzWUHKVpDw4Y2VQa3kCKo5RnTjjWSvwkY6wsorN2IyYI7CC6eyUCXFlLlM/s1600/ms365-deamon.jpg",
-      "processedAt": "2026-12-25T22:14:48.613441+00:00"
-    },
-    {
-      "id": "art-f4f035d0",
-      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-      "source": "BleepingComputer",
-      "publishedDate": "2026-12-25",
-      "originalUrl": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-      "summary": "Google security researchers uncovered a backdoor that was inserted into Debian's Anacron packages approximately one year ago. This malicious code allows attackers who have limited access to a Linux system to escalate their privileges to root level, giving them complete control over the system. The vulnerability affects multiple Linux distributions including Debian, Ubuntu, and Kali Linux.",
-      "category": "Malware",
-      "severity": "Critical",
-      "tags": [
-        "backdoor",
-        "privilege-escalation",
-        "debian",
-        "ubuntu",
-        "linux-threat",
-        "supply-chain"
-      ],
-      "whyItMatters": "This discovery highlights a serious supply-chain attack affecting widely-used Linux distributions, meaning millions of systems could be compromised. The year-long undetection demonstrates how sophisticated backdoors can remain hidden in popular repositories, and the privilege escalation capability means attackers can gain complete system control. Organizations using these distributions need to inv",
-      "image": null,
-      "processedAt": "2026-12-25T22:14:51.098848+00:00"
-    },
-    {
-      "id": "art-4401a399",
-      "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
-      "source": "Dark Reading",
-      "publishedDate": "2026-12-24",
-      "originalUrl": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
-      "summary": "Artificial intelligence is dramatically increasing the number of identified software vulnerabilities, but cybersecurity experts disagree about whether this discovery boom will actually result in more successful attacks. Insurance companies are particularly concerned about assessing the real breach risk that comes with AI-driven vulnerability detection. The debate highlights a critical gap between finding security flaws and understanding how they translate into actual cyber threats.",
-      "category": "Vulnerabilities",
-      "severity": "High",
-      "tags": [
-        "ai-vulnerabilities",
-        "breach-risk",
-        "vulnerability-detection",
-        "cyber-insurance",
-        "security-assessment"
-      ],
-      "whyItMatters": "Understanding the relationship between vulnerability discovery and actual breach risk is essential for organizations and insurers to properly allocate resources and set realistic cybersecurity expectations. If AI continues to uncover vulnerabilities faster than they can be patched, it creates a widening window of exposure that attackers could exploit, making this debate directly relevant to enterp",
-      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt5e71d7a5bb01a524/673ca1e63b1c941581463a36/Breach_(1800)_Anthony_Brown_Alamy.jpg?width=720&quality=80&disable=upscale",
-      "processedAt": "2026-12-25T22:14:53.707503+00:00"
-    },
-    {
-      "id": "art-9a9b81c4",
-      "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
-      "source": "Dark Reading",
-      "publishedDate": "2026-12-23",
-      "originalUrl": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
-      "summary": "F5 has acquired startup Zenity to develop security controls focused on monitoring and governing the intentions behind AI agent actions. Rather than just controlling permissions like competitors, F5 is taking a different approach by analyzing what AI agents actually intend to do before they execute tasks. This acquisition signals that managing AI agent behavior and intent is becoming a critical security concern for enterprises.",
-      "category": "AI Security",
-      "severity": "High",
-      "tags": [
-        "ai-security",
-        "ai-agents",
-        "intent-monitoring",
-        "access-control",
-        "emerging-threat"
-      ],
-      "whyItMatters": "As AI agents become more autonomous in business environments, understanding and controlling their intentions—not just their permissions—is essential to prevent misuse, unauthorized actions, and potential security incidents. This represents a shift in how organizations must approach AI governance, making it crucial for security teams to understand intent-based controls as part of their defense stra",
-      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltd945eed336ba764e/682dca17e1e69c4d0b21f2b8/permissions-Cybrain-AdobeStock.png?width=720&quality=80&disable=upscale",
-      "processedAt": "2026-12-25T22:14:56.299518+00:00"
-    },
-    {
-      "id": "art-5a9f163f",
-      "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
-      "source": "Dark Reading",
-      "publishedDate": "2026-12-23",
-      "originalUrl": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
-      "summary": "Carnegie Mellon and Duke University experienced coordinated cyberattacks that utilized artificial intelligence to enhance their effectiveness. Both universities were forced to significantly overhaul their security defenses and default security configurations in response to these campaigns. These incidents suggest that AI-powered attacks are becoming a broader threat across higher education institutions, requiring systemic security improvements.",
-      "category": "AI Security",
-      "severity": "High",
-      "tags": [
-        "ai-assisted-attacks",
-        "higher-education",
-        "defense-overhaul",
-        "cyber-campaigns",
-        "institutional-security"
-      ],
-      "whyItMatters": "This demonstrates that AI is being actively weaponized in real-world attacks against major institutions, not just theoretical threats. Universities serve as critical infrastructure for research and sensitive data, making their compromise particularly dangerous. The fact that multiple institutions experienced similar attacks suggests a coordinated threat pattern that organizations across all sector",
-      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf7e71129115b184d/6b2c2996f60ce60f38b66482/graduation-Rattankun-GettyImages-1127339203.jpg?width=720&quality=80&disable=upscale",
-      "processedAt": "2026-12-25T22:14:58.935612+00:00"
-    },
-    {
-      "id": "art-486030c5",
-      "title": "Healthcare Gets New AI-Focused Playbooks",
-      "source": "Dark Reading",
-      "publishedDate": "2026-12-23",
-      "originalUrl": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks",
-      "summary": "The Coalition for Health AI has released two new playbooks designed to help healthcare organizations protect themselves against AI-based attacks and improve their security operations. These resources provide practical guidance for healthcare institutions dealing with emerging threats that exploit artificial intelligence. The playbooks serve as a roadmap for building stronger defenses in an increasingly AI-driven threat landscape.",
-      "category": "AI Security",
-      "severity": "High",
-      "tags": [
-        "ai-security",
-        "healthcare",
-        "defense-playbook",
-        "security-operations",
-        "ai-threats"
-      ],
-      "whyItMatters": "Healthcare organizations are high-value targets for cyberattacks, and AI-based threats represent an emerging frontier that many institutions are unprepared to defend against. Having industry-specific playbooks helps security teams move beyond generic guidance to implement AI-focused defenses tailored to healthcare's unique environment and critical infrastructure needs. This proactive approach can ",
-      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt6b501fd239cea948/6a7205c2f2df87f4451c6c0b/Playbook(1800)_Ivelin_Radkov_Alamy.png?width=720&quality=80&disable=upscale",
-      "processedAt": "2026-12-25T22:15:01.532346+00:00"
     }
   ]
 }
