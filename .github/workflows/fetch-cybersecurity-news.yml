@@ -50,6 +50,7 @@ jobs:
       # 5. Commit the updated news.json back to the repo
       #    (so the next run can read it for deduplication)
       - name: Commit updated news.json
+        if: always()   # Publish the news even if the IONOS upload fails
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

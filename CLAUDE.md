@@ -4,7 +4,14 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Deployment
 
-**Always deploy by uploading files directly to IONOS** via FTP or the IONOS File Manager. Do not use GitHub Pages, GitHub Actions deploy workflows, or any CI/CD push-to-host pipeline. The repository exists for version control only — publishing to production is a manual upload step.
+The site is moving from IONOS to **Cloudflare Pages**, connected to this repository. Every push to `main` publishes the site.
+
+- Build command: `bash scripts/build-cloudflare.sh`
+- Output directory: `dist`
+- Response headers: `_headers` (replaces `.htaccess`, which only IONOS reads)
+- Cloudflare rejects files over 25 MiB, so compress videos before committing them
+
+Until the IONOS hosting is cancelled, `.github/workflows/deploy-to-ionos.yml` also uploads the site there. After that, delete that workflow, `.github/scripts/deploy_site.py`, `.htaccess` and the `FTP_*` repository secrets.
 
 ## Running the Site
 
@@ -74,7 +81,6 @@ The Python script requires: `pip install feedparser anthropic`. GitHub Secrets n
 ## Known Issues / Things to Be Aware Of
 
 - **Formspree placeholder**: `contact.html` action is `https://formspree.io/f/your_form_id` — the `your_form_id` part must be replaced with a real Formspree endpoint before the form actually submits.
-- **MKV files served as MP4**: `scamazon-website.html` uses `.mkv` video files but declares `type="video/mp4"`. Browsers may not play MKV natively; converting to `.mp4` would improve compatibility.
 - **Navbar brand inconsistency**: `index.html` uses "George Condrea" as the brand; all other pages use "My Portfolio".
 - **No CSS file**: All custom styles are inline per-page. When adding styles that need to appear on multiple pages, they must be duplicated manually.
 - **Platformer game iframe**: `platformer.html` embeds the game via `<iframe src="https://animated-unicorn-2bde72.netlify.app">` — this is an external Netlify deployment and is not part of this repository.
